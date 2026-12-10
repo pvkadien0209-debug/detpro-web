@@ -1,0 +1,2477 @@
+[
+ {
+  "id": "c1000-12-1",
+  "ListenList": [],
+  "typeSets": [
+   "A1"
+  ],
+  "SEO": {
+   "seo": {
+    "metaTitle": "Bảng 1 · Động vật có vú",
+    "metaDescription": "1000 câu: nghe tiếng Việt, nói tiếng Anh",
+    "keywords": [
+     "1000 câu tiếng Anh"
+    ]
+   }
+  },
+  "HDTB": {
+   "IF": {
+    "IFname": "Bảng 1 · Động vật có vú",
+    "IFdes": "Bài 12 · Động vật & thực vật",
+    "IF-audiocode": "C1000_12-1"
+   },
+   "HD": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 1 · Động vật có vú",
+     "HD-03": "Bài 12 · Động vật & thực vật",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Động vật có vú là loài máu nóng và nuôi con bằng sữa.",
+     "HD-03": "Mammals are warm-blooded and feed their babies with milk.",
+     "HD-04": "/ˈmæməlz ər wɔrmˈblədɪd ənd fid ðɛr ˈbeɪbiz wɪθ mɪlk/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Cá voi xanh là loài động vật lớn nhất từng sống trên Trái Đất.",
+     "HD-03": "The blue whale is the largest animal that has ever lived on Earth.",
+     "HD-04": "/ðə blu weɪl ɪz ðə ˈlɑrʤəst ˈænəməl ðət həz ˈɛvər lɪvd ɔn ərθ/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Cá voi và cá heo là động vật có vú nên chúng phải thở bằng không khí.",
+     "HD-03": "Whales and dolphins are mammals, so they must breathe air.",
+     "HD-04": "/weɪlz ənd ˈdɑlfənz ər ˈmæməlz, soʊ ðeɪ məst brið ɛr/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Báo săn là loài động vật trên cạn nhanh nhất thế giới.",
+     "HD-03": "The cheetah is the fastest land animal in the world.",
+     "HD-04": "/ðə ˈʧitə ɪz ðə ˈfæstəst lænd ˈænəməl ɪn ðə wərld/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Dơi là loài động vật có vú duy nhất thực sự biết bay.",
+     "HD-03": "Bats are the only mammals that can truly fly.",
+     "HD-04": "/bæts ər ðə ˈoʊnli ˈmæməlz ðət kən ˈtruli flaɪ/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Voi là loài động vật trên cạn lớn nhất trên Trái Đất.",
+     "HD-03": "Elephants are the largest land animals on Earth.",
+     "HD-04": "/ˈɛləfənts ər ðə ˈlɑrʤəst lænd ˈænəməlz ɔn ərθ/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Voi dùng vòi để thở, ngửi, uống nước và cầm nắm đồ vật.",
+     "HD-03": "An elephant uses its trunk to breathe, smell, drink, and grab things.",
+     "HD-04": "/ən ˈɛləfənt ˈjuzɪz ɪts trəŋk tɪ brið, smɛl, drɪŋk, ənd græb θɪŋz/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Hươu cao cổ là loài động vật cao nhất thế giới.",
+     "HD-03": "Giraffes are the tallest animals in the world.",
+     "HD-04": "/ʤəræfs ər ðə ˈtɔlɪst ˈænəməlz ɪn ðə wərld/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Một số loài dơi và cá heo định vị vật thể bằng tiếng vang.",
+     "HD-03": "Some bats and dolphins find objects by using echoes.",
+     "HD-04": "/səm bæts ənd ˈdɑlfənz faɪnd ˈɑbʤɛkts baɪ ˈjuzɪŋ ˈɛkoʊz/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Nhiều loài động vật có vú có lông mao để giữ ấm cơ thể.",
+     "HD-03": "Many mammals have hair or fur to keep their bodies warm.",
+     "HD-04": "/ˈmɛni ˈmæməlz hæv hɛr ər fər tɪ kip ðɛr ˈbɑdiz wɔrm/"
+    }
+   ],
+   "TB": [],
+   "TV": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 1 · Động vật có vú",
+     "HD-03": "Bài 12 · Động vật & thực vật",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Động vật có vú là loài máu nóng và nuôi con bằng sữa.",
+     "HD-03": "Mammals are warm-blooded and feed their babies with milk.",
+     "HD-04": "/ˈmæməlz ər wɔrmˈblədɪd ənd fid ðɛr ˈbeɪbiz wɪθ mɪlk/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Cá voi xanh là loài động vật lớn nhất từng sống trên Trái Đất.",
+     "HD-03": "The blue whale is the largest animal that has ever lived on Earth.",
+     "HD-04": "/ðə blu weɪl ɪz ðə ˈlɑrʤəst ˈænəməl ðət həz ˈɛvər lɪvd ɔn ərθ/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Cá voi và cá heo là động vật có vú nên chúng phải thở bằng không khí.",
+     "HD-03": "Whales and dolphins are mammals, so they must breathe air.",
+     "HD-04": "/weɪlz ənd ˈdɑlfənz ər ˈmæməlz, soʊ ðeɪ məst brið ɛr/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Báo săn là loài động vật trên cạn nhanh nhất thế giới.",
+     "HD-03": "The cheetah is the fastest land animal in the world.",
+     "HD-04": "/ðə ˈʧitə ɪz ðə ˈfæstəst lænd ˈænəməl ɪn ðə wərld/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Dơi là loài động vật có vú duy nhất thực sự biết bay.",
+     "HD-03": "Bats are the only mammals that can truly fly.",
+     "HD-04": "/bæts ər ðə ˈoʊnli ˈmæməlz ðət kən ˈtruli flaɪ/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Voi là loài động vật trên cạn lớn nhất trên Trái Đất.",
+     "HD-03": "Elephants are the largest land animals on Earth.",
+     "HD-04": "/ˈɛləfənts ər ðə ˈlɑrʤəst lænd ˈænəməlz ɔn ərθ/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Voi dùng vòi để thở, ngửi, uống nước và cầm nắm đồ vật.",
+     "HD-03": "An elephant uses its trunk to breathe, smell, drink, and grab things.",
+     "HD-04": "/ən ˈɛləfənt ˈjuzɪz ɪts trəŋk tɪ brið, smɛl, drɪŋk, ənd græb θɪŋz/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Hươu cao cổ là loài động vật cao nhất thế giới.",
+     "HD-03": "Giraffes are the tallest animals in the world.",
+     "HD-04": "/ʤəræfs ər ðə ˈtɔlɪst ˈænəməlz ɪn ðə wərld/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Một số loài dơi và cá heo định vị vật thể bằng tiếng vang.",
+     "HD-03": "Some bats and dolphins find objects by using echoes.",
+     "HD-04": "/səm bæts ənd ˈdɑlfənz faɪnd ˈɑbʤɛkts baɪ ˈjuzɪŋ ˈɛkoʊz/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Nhiều loài động vật có vú có lông mao để giữ ấm cơ thể.",
+     "HD-03": "Many mammals have hair or fur to keep their bodies warm.",
+     "HD-04": "/ˈmɛni ˈmæməlz hæv hɛr ər fər tɪ kip ðɛr ˈbɑdiz wɔrm/"
+    }
+   ],
+   "IPA": []
+  },
+  "charactor": [
+   {
+    "type": "A1",
+    "fsp": "Động vật có vú là loài máu nóng và nuôi con bằng sữa.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Hải Đăng",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Mammals are warm-blooded and feed their babies with milk."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Động vật có vú là loài máu nóng và nuôi con bằng sữa.",
+      "id": "C1000_12-1-01"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Cá voi xanh là loài động vật lớn nhất từng sống trên Trái Đất.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Thục Đoan",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "The blue whale is the largest animal that has ever lived on Earth."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Cá voi xanh là loài động vật lớn nhất từng sống trên Trái Đất.",
+      "id": "C1000_12-1-02"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Cá voi và cá heo là động vật có vú nên chúng phải thở bằng không khí.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Trúc Ly",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Whales and dolphins are mammals, so they must breathe air."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Cá voi và cá heo là động vật có vú nên chúng phải thở bằng không khí.",
+      "id": "C1000_12-1-03"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Báo săn là loài động vật trên cạn nhanh nhất thế giới.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Đức Trí",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "The cheetah is the fastest land animal in the world."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Báo săn là loài động vật trên cạn nhanh nhất thế giới.",
+      "id": "C1000_12-1-04"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Dơi là loài động vật có vú duy nhất thực sự biết bay.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Thiền Tâm Đức",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Bats are the only mammals that can truly fly."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Dơi là loài động vật có vú duy nhất thực sự biết bay.",
+      "id": "C1000_12-1-05"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Voi là loài động vật trên cạn lớn nhất trên Trái Đất.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Mỹ Duyên",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Elephants are the largest land animals on Earth."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Voi là loài động vật trên cạn lớn nhất trên Trái Đất.",
+      "id": "C1000_12-1-06"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Voi dùng vòi để thở, ngửi, uống nước và cầm nắm đồ vật.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Mai Anh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "An elephant uses its trunk to breathe, smell, drink, and grab things."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Voi dùng vòi để thở, ngửi, uống nước và cầm nắm đồ vật.",
+      "id": "C1000_12-1-07"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Hươu cao cổ là loài động vật cao nhất thế giới.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Adam",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Giraffes are the tallest animals in the world."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Hươu cao cổ là loài động vật cao nhất thế giới.",
+      "id": "C1000_12-1-08"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Một số loài dơi và cá heo định vị vật thể bằng tiếng vang.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Minh Đức",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Some bats and dolphins find objects by using echoes."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Một số loài dơi và cá heo định vị vật thể bằng tiếng vang.",
+      "id": "C1000_12-1-09"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Nhiều loài động vật có vú có lông mao để giữ ấm cơ thể.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Kim Thanh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Many mammals have hair or fur to keep their bodies warm."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Nhiều loài động vật có vú có lông mao để giữ ấm cơ thể.",
+      "id": "C1000_12-1-10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c1000-12-2",
+  "ListenList": [],
+  "typeSets": [
+   "A1"
+  ],
+  "SEO": {
+   "seo": {
+    "metaTitle": "Bảng 2 · Chim, bò sát và cá",
+    "metaDescription": "1000 câu: nghe tiếng Việt, nói tiếng Anh",
+    "keywords": [
+     "1000 câu tiếng Anh"
+    ]
+   }
+  },
+  "HDTB": {
+   "IF": {
+    "IFname": "Bảng 2 · Chim, bò sát và cá",
+    "IFdes": "Bài 12 · Động vật & thực vật",
+    "IF-audiocode": "C1000_12-2"
+   },
+   "HD": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 2 · Chim, bò sát và cá",
+     "HD-03": "Bài 12 · Động vật & thực vật",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Mọi loài chim đều có lông vũ và đẻ trứng.",
+     "HD-03": "All birds have feathers, and they lay eggs.",
+     "HD-04": "/ɔl bərdz hæv ˈfɛðərz, ənd ðeɪ leɪ ɛgz/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Chim cánh cụt và đà điểu là chim nhưng chúng không biết bay.",
+     "HD-03": "Penguins and ostriches are birds, but they cannot fly.",
+     "HD-04": "/ˈpɛŋgwənz ənd ˈɑstrɪʧɪz ər bərdz, bət ðeɪ ˈkænɑt flaɪ/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Đà điểu đẻ trứng lớn nhất trong các loài chim còn sống.",
+     "HD-03": "The ostrich lays the largest eggs of any living bird.",
+     "HD-04": "/ðə ˈɔstrɪʧ leɪz ðə ˈlɑrʤəst ɛgz əv ˈɛni ˈlɪvɪŋ bərd/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Nhiều loài chim bay hàng nghìn ki-lô-mét mỗi năm đến những nơi ấm hơn.",
+     "HD-03": "Many birds fly thousands of kilometers each year to warmer places.",
+     "HD-04": "/ˈmɛni bərdz flaɪ ˈθaʊzənz əv ˈkɪləˌmitərz iʧ jɪr tɪ ˈwɔrmər ˈpleɪsɪz/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Chim ruồi có thể bay đứng yên một chỗ và thậm chí bay lùi.",
+     "HD-03": "Hummingbirds can hover in one place and even fly backward.",
+     "HD-04": "/ˈhəmɪŋˌbərdz kən ˈhəvər ɪn wən pleɪs ənd ˈivɪn flaɪ ˈbækwərd/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Bò sát là loài máu lạnh nên chúng sưởi ấm dưới ánh nắng.",
+     "HD-03": "Reptiles are cold-blooded, so they warm themselves in the sun.",
+     "HD-04": "/ˈrɛptaɪlz ər koʊldˈblədɪd, soʊ ðeɪ wɔrm ðɛmˈsɛlvz ɪn ðə sən/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Rắn ngửi không khí bằng cách thè lưỡi ra vào.",
+     "HD-03": "Snakes smell the air by flicking their tongues.",
+     "HD-04": "/sneɪks smɛl ðə ɛr baɪ ˈflɪkɪŋ ðɛr təŋz/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Rùa biển cái thường quay về bãi biển nơi chúng nở ra để đẻ trứng.",
+     "HD-03": "Female sea turtles often return to the beach where they hatched to lay eggs.",
+     "HD-04": "/ˈfiˌmeɪl si ˈtərtəlz ˈɔfən rɪˈtərn tɪ ðə biʧ wɛr ðeɪ hæʧt tɪ leɪ ɛgz/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Cá thở bằng cách lấy ô-xy từ nước qua mang.",
+     "HD-03": "Fish breathe by taking oxygen from water through their gills.",
+     "HD-04": "/fɪʃ brið baɪ ˈteɪkɪŋ ˈɑksɪʤən frəm ˈwɔtər θru ðɛr gɪlz/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Cá mập có bộ xương bằng sụn, không phải bằng xương.",
+     "HD-03": "Sharks have skeletons made of cartilage, not bone.",
+     "HD-04": "/ʃɑrks hæv ˈskɛlətənz meɪd əv ˈkɑrtəlɪʤ, nɑt boʊn/"
+    }
+   ],
+   "TB": [],
+   "TV": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 2 · Chim, bò sát và cá",
+     "HD-03": "Bài 12 · Động vật & thực vật",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Mọi loài chim đều có lông vũ và đẻ trứng.",
+     "HD-03": "All birds have feathers, and they lay eggs.",
+     "HD-04": "/ɔl bərdz hæv ˈfɛðərz, ənd ðeɪ leɪ ɛgz/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Chim cánh cụt và đà điểu là chim nhưng chúng không biết bay.",
+     "HD-03": "Penguins and ostriches are birds, but they cannot fly.",
+     "HD-04": "/ˈpɛŋgwənz ənd ˈɑstrɪʧɪz ər bərdz, bət ðeɪ ˈkænɑt flaɪ/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Đà điểu đẻ trứng lớn nhất trong các loài chim còn sống.",
+     "HD-03": "The ostrich lays the largest eggs of any living bird.",
+     "HD-04": "/ðə ˈɔstrɪʧ leɪz ðə ˈlɑrʤəst ɛgz əv ˈɛni ˈlɪvɪŋ bərd/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Nhiều loài chim bay hàng nghìn ki-lô-mét mỗi năm đến những nơi ấm hơn.",
+     "HD-03": "Many birds fly thousands of kilometers each year to warmer places.",
+     "HD-04": "/ˈmɛni bərdz flaɪ ˈθaʊzənz əv ˈkɪləˌmitərz iʧ jɪr tɪ ˈwɔrmər ˈpleɪsɪz/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Chim ruồi có thể bay đứng yên một chỗ và thậm chí bay lùi.",
+     "HD-03": "Hummingbirds can hover in one place and even fly backward.",
+     "HD-04": "/ˈhəmɪŋˌbərdz kən ˈhəvər ɪn wən pleɪs ənd ˈivɪn flaɪ ˈbækwərd/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Bò sát là loài máu lạnh nên chúng sưởi ấm dưới ánh nắng.",
+     "HD-03": "Reptiles are cold-blooded, so they warm themselves in the sun.",
+     "HD-04": "/ˈrɛptaɪlz ər koʊldˈblədɪd, soʊ ðeɪ wɔrm ðɛmˈsɛlvz ɪn ðə sən/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Rắn ngửi không khí bằng cách thè lưỡi ra vào.",
+     "HD-03": "Snakes smell the air by flicking their tongues.",
+     "HD-04": "/sneɪks smɛl ðə ɛr baɪ ˈflɪkɪŋ ðɛr təŋz/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Rùa biển cái thường quay về bãi biển nơi chúng nở ra để đẻ trứng.",
+     "HD-03": "Female sea turtles often return to the beach where they hatched to lay eggs.",
+     "HD-04": "/ˈfiˌmeɪl si ˈtərtəlz ˈɔfən rɪˈtərn tɪ ðə biʧ wɛr ðeɪ hæʧt tɪ leɪ ɛgz/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Cá thở bằng cách lấy ô-xy từ nước qua mang.",
+     "HD-03": "Fish breathe by taking oxygen from water through their gills.",
+     "HD-04": "/fɪʃ brið baɪ ˈteɪkɪŋ ˈɑksɪʤən frəm ˈwɔtər θru ðɛr gɪlz/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Cá mập có bộ xương bằng sụn, không phải bằng xương.",
+     "HD-03": "Sharks have skeletons made of cartilage, not bone.",
+     "HD-04": "/ʃɑrks hæv ˈskɛlətənz meɪd əv ˈkɑrtəlɪʤ, nɑt boʊn/"
+    }
+   ],
+   "IPA": []
+  },
+  "charactor": [
+   {
+    "type": "A1",
+    "fsp": "Mọi loài chim đều có lông vũ và đẻ trứng.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Ngọc Huyền",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "All birds have feathers, and they lay eggs."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Mọi loài chim đều có lông vũ và đẻ trứng.",
+      "id": "C1000_12-2-01"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Chim cánh cụt và đà điểu là chim nhưng chúng không biết bay.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Minh Triết",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Penguins and ostriches are birds, but they cannot fly."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Chim cánh cụt và đà điểu là chim nhưng chúng không biết bay.",
+      "id": "C1000_12-2-02"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Đà điểu đẻ trứng lớn nhất trong các loài chim còn sống.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Phạm Tuyên",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "The ostrich lays the largest eggs of any living bird."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Đà điểu đẻ trứng lớn nhất trong các loài chim còn sống.",
+      "id": "C1000_12-2-03"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Nhiều loài chim bay hàng nghìn ki-lô-mét mỗi năm đến những nơi ấm hơn.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Thùy Dung",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Many birds fly thousands of kilometers each year to warmer places."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Nhiều loài chim bay hàng nghìn ki-lô-mét mỗi năm đến những nơi ấm hơn.",
+      "id": "C1000_12-2-04"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Chim ruồi có thể bay đứng yên một chỗ và thậm chí bay lùi.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Ngọc Linh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Hummingbirds can hover in one place and even fly backward."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Chim ruồi có thể bay đứng yên một chỗ và thậm chí bay lùi.",
+      "id": "C1000_12-2-05"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Bò sát là loài máu lạnh nên chúng sưởi ấm dưới ánh nắng.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Thái Sơn",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Reptiles are cold-blooded, so they warm themselves in the sun."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Bò sát là loài máu lạnh nên chúng sưởi ấm dưới ánh nắng.",
+      "id": "C1000_12-2-06"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Rắn ngửi không khí bằng cách thè lưỡi ra vào.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Xuân Vĩnh",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Snakes smell the air by flicking their tongues."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Rắn ngửi không khí bằng cách thè lưỡi ra vào.",
+      "id": "C1000_12-2-07"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Rùa biển cái thường quay về bãi biển nơi chúng nở ra để đẻ trứng.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Thục Đoan",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Female sea turtles often return to the beach where they hatched to lay eggs."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Rùa biển cái thường quay về bãi biển nơi chúng nở ra để đẻ trứng.",
+      "id": "C1000_12-2-08"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Cá thở bằng cách lấy ô-xy từ nước qua mang.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Đoan Trang",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Fish breathe by taking oxygen from water through their gills."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Cá thở bằng cách lấy ô-xy từ nước qua mang.",
+      "id": "C1000_12-2-09"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Cá mập có bộ xương bằng sụn, không phải bằng xương.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Đức Trí",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Sharks have skeletons made of cartilage, not bone."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Cá mập có bộ xương bằng sụn, không phải bằng xương.",
+      "id": "C1000_12-2-10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c1000-12-3",
+  "ListenList": [],
+  "typeSets": [
+   "A1"
+  ],
+  "SEO": {
+   "seo": {
+    "metaTitle": "Bảng 3 · Côn trùng và sinh vật nhỏ",
+    "metaDescription": "1000 câu: nghe tiếng Việt, nói tiếng Anh",
+    "keywords": [
+     "1000 câu tiếng Anh"
+    ]
+   }
+  },
+  "HDTB": {
+   "IF": {
+    "IFname": "Bảng 3 · Côn trùng và sinh vật nhỏ",
+    "IFdes": "Bài 12 · Động vật & thực vật",
+    "IF-audiocode": "C1000_12-3"
+   },
+   "HD": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 3 · Côn trùng và sinh vật nhỏ",
+     "HD-03": "Bài 12 · Động vật & thực vật",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Côn trùng có sáu chân và ba phần cơ thể chính.",
+     "HD-03": "Insects have six legs and three main body parts.",
+     "HD-04": "/ˈɪnˌsɛkts hæv sɪks lɛgz ənd θri meɪn ˈbɑdi pɑrts/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Nhện không phải côn trùng vì chúng có tám chân.",
+     "HD-03": "Spiders are not insects because they have eight legs.",
+     "HD-04": "/ˈspaɪdərz ər nɑt ˈɪnˌsɛkts bɪˈkəz ðeɪ hæv eɪt lɛgz/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Sâu bướm biến thành bướm bên trong một cái nhộng.",
+     "HD-03": "A caterpillar changes into a butterfly inside a chrysalis.",
+     "HD-04": "/ə ˈkætəˌpɪlər ˈʧeɪnʤɪz ˈɪntu ə ˈbətərˌflaɪ ˌɪnˈsaɪd ə ˈkrɪsəlɪs/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Ong giúp cây tạo hạt bằng cách mang phấn hoa giữa các bông hoa.",
+     "HD-03": "Bees help plants make seeds by carrying pollen between flowers.",
+     "HD-04": "/biz hɛlp plænts meɪk sidz baɪ ˈkɛriɪŋ ˈpɑlən bɪtˈwin flaʊərz/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Ong mật làm mật từ mật hoa mà chúng thu thập từ các bông hoa.",
+     "HD-03": "Honeybees make honey from the nectar they collect from flowers.",
+     "HD-04": "/ˈhəniˌbiz meɪk ˈhəni frəm ðə ˈnɛktər ðeɪ kəˈlɛkt frəm flaʊərz/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Kiến sống thành đàn lớn và làm việc cùng nhau như một tập thể.",
+     "HD-03": "Ants live in large colonies and work together as a team.",
+     "HD-04": "/ænts lɪv ɪn lɑrʤ ˈkɑləniz ənd wərk təˈgɛðər ɛz ə tim/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Một con kiến có thể mang vật nặng gấp nhiều lần cơ thể nó.",
+     "HD-03": "An ant can carry objects many times heavier than itself.",
+     "HD-04": "/ən ænt kən ˈkɛri ˈɑbʤɛkts ˈmɛni taɪmz ˈhɛviər ðən ˌɪtˈsɛlf/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Chỉ muỗi cái mới đốt vì chúng cần máu để tạo trứng.",
+     "HD-03": "Only female mosquitoes bite, because they need blood to make eggs.",
+     "HD-04": "/ˈoʊnli ˈfiˌmeɪl məˈskitoʊz baɪt, bɪˈkəz ðeɪ nid bləd tɪ meɪk ɛgz/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Giun đất làm đất tốt hơn bằng cách xới trộn và làm đất thoáng khí.",
+     "HD-03": "Earthworms make soil healthier by mixing it and adding air.",
+     "HD-04": "/ˈərθˌwərmz meɪk sɔɪl ˈhɛlθiər baɪ ˈmɪksɪŋ ɪt ənd ˈædɪŋ ɛr/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Đom đóm tự phát ra ánh sáng để thu hút bạn tình.",
+     "HD-03": "Fireflies produce their own light to attract partners.",
+     "HD-04": "/ˈfaɪərˌflaɪz ˈproʊdus ðɛr oʊn laɪt tɪ əˈtrækt ˈpɑrtnərz/"
+    }
+   ],
+   "TB": [],
+   "TV": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 3 · Côn trùng và sinh vật nhỏ",
+     "HD-03": "Bài 12 · Động vật & thực vật",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Côn trùng có sáu chân và ba phần cơ thể chính.",
+     "HD-03": "Insects have six legs and three main body parts.",
+     "HD-04": "/ˈɪnˌsɛkts hæv sɪks lɛgz ənd θri meɪn ˈbɑdi pɑrts/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Nhện không phải côn trùng vì chúng có tám chân.",
+     "HD-03": "Spiders are not insects because they have eight legs.",
+     "HD-04": "/ˈspaɪdərz ər nɑt ˈɪnˌsɛkts bɪˈkəz ðeɪ hæv eɪt lɛgz/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Sâu bướm biến thành bướm bên trong một cái nhộng.",
+     "HD-03": "A caterpillar changes into a butterfly inside a chrysalis.",
+     "HD-04": "/ə ˈkætəˌpɪlər ˈʧeɪnʤɪz ˈɪntu ə ˈbətərˌflaɪ ˌɪnˈsaɪd ə ˈkrɪsəlɪs/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Ong giúp cây tạo hạt bằng cách mang phấn hoa giữa các bông hoa.",
+     "HD-03": "Bees help plants make seeds by carrying pollen between flowers.",
+     "HD-04": "/biz hɛlp plænts meɪk sidz baɪ ˈkɛriɪŋ ˈpɑlən bɪtˈwin flaʊərz/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Ong mật làm mật từ mật hoa mà chúng thu thập từ các bông hoa.",
+     "HD-03": "Honeybees make honey from the nectar they collect from flowers.",
+     "HD-04": "/ˈhəniˌbiz meɪk ˈhəni frəm ðə ˈnɛktər ðeɪ kəˈlɛkt frəm flaʊərz/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Kiến sống thành đàn lớn và làm việc cùng nhau như một tập thể.",
+     "HD-03": "Ants live in large colonies and work together as a team.",
+     "HD-04": "/ænts lɪv ɪn lɑrʤ ˈkɑləniz ənd wərk təˈgɛðər ɛz ə tim/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Một con kiến có thể mang vật nặng gấp nhiều lần cơ thể nó.",
+     "HD-03": "An ant can carry objects many times heavier than itself.",
+     "HD-04": "/ən ænt kən ˈkɛri ˈɑbʤɛkts ˈmɛni taɪmz ˈhɛviər ðən ˌɪtˈsɛlf/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Chỉ muỗi cái mới đốt vì chúng cần máu để tạo trứng.",
+     "HD-03": "Only female mosquitoes bite, because they need blood to make eggs.",
+     "HD-04": "/ˈoʊnli ˈfiˌmeɪl məˈskitoʊz baɪt, bɪˈkəz ðeɪ nid bləd tɪ meɪk ɛgz/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Giun đất làm đất tốt hơn bằng cách xới trộn và làm đất thoáng khí.",
+     "HD-03": "Earthworms make soil healthier by mixing it and adding air.",
+     "HD-04": "/ˈərθˌwərmz meɪk sɔɪl ˈhɛlθiər baɪ ˈmɪksɪŋ ɪt ənd ˈædɪŋ ɛr/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Đom đóm tự phát ra ánh sáng để thu hút bạn tình.",
+     "HD-03": "Fireflies produce their own light to attract partners.",
+     "HD-04": "/ˈfaɪərˌflaɪz ˈproʊdus ðɛr oʊn laɪt tɪ əˈtrækt ˈpɑrtnərz/"
+    }
+   ],
+   "IPA": []
+  },
+  "charactor": [
+   {
+    "type": "A1",
+    "fsp": "Côn trùng có sáu chân và ba phần cơ thể chính.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Thanh Bình",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Insects have six legs and three main body parts."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Côn trùng có sáu chân và ba phần cơ thể chính.",
+      "id": "C1000_12-3-01"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Nhện không phải côn trùng vì chúng có tám chân.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Mỹ Duyên",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Spiders are not insects because they have eight legs."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Nhện không phải côn trùng vì chúng có tám chân.",
+      "id": "C1000_12-3-02"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Sâu bướm biến thành bướm bên trong một cái nhộng.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Quỳnh Anh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "A caterpillar changes into a butterfly inside a chrysalis."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Sâu bướm biến thành bướm bên trong một cái nhộng.",
+      "id": "C1000_12-3-03"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Ong giúp cây tạo hạt bằng cách mang phấn hoa giữa các bông hoa.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Adam",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Bees help plants make seeds by carrying pollen between flowers."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Ong giúp cây tạo hạt bằng cách mang phấn hoa giữa các bông hoa.",
+      "id": "C1000_12-3-04"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Ong mật làm mật từ mật hoa mà chúng thu thập từ các bông hoa.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Quốc Tuấn",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Honeybees make honey from the nectar they collect from flowers."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Ong mật làm mật từ mật hoa mà chúng thu thập từ các bông hoa.",
+      "id": "C1000_12-3-05"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Kiến sống thành đàn lớn và làm việc cùng nhau như một tập thể.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Kim Thanh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Ants live in large colonies and work together as a team."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Kiến sống thành đàn lớn và làm việc cùng nhau như một tập thể.",
+      "id": "C1000_12-3-06"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Một con kiến có thể mang vật nặng gấp nhiều lần cơ thể nó.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Trúc Ly",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "An ant can carry objects many times heavier than itself."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Một con kiến có thể mang vật nặng gấp nhiều lần cơ thể nó.",
+      "id": "C1000_12-3-07"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Chỉ muỗi cái mới đốt vì chúng cần máu để tạo trứng.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Minh Triết",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Only female mosquitoes bite, because they need blood to make eggs."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Chỉ muỗi cái mới đốt vì chúng cần máu để tạo trứng.",
+      "id": "C1000_12-3-08"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Giun đất làm đất tốt hơn bằng cách xới trộn và làm đất thoáng khí.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Thiện Minh",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Earthworms make soil healthier by mixing it and adding air."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Giun đất làm đất tốt hơn bằng cách xới trộn và làm đất thoáng khí.",
+      "id": "C1000_12-3-09"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Đom đóm tự phát ra ánh sáng để thu hút bạn tình.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Thùy Dung",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Fireflies produce their own light to attract partners."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Đom đóm tự phát ra ánh sáng để thu hút bạn tình.",
+      "id": "C1000_12-3-10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c1000-12-4",
+  "ListenList": [],
+  "typeSets": [
+   "A1"
+  ],
+  "SEO": {
+   "seo": {
+    "metaTitle": "Bảng 4 · Thế giới thực vật",
+    "metaDescription": "1000 câu: nghe tiếng Việt, nói tiếng Anh",
+    "keywords": [
+     "1000 câu tiếng Anh"
+    ]
+   }
+  },
+  "HDTB": {
+   "IF": {
+    "IFname": "Bảng 4 · Thế giới thực vật",
+    "IFdes": "Bài 12 · Động vật & thực vật",
+    "IF-audiocode": "C1000_12-4"
+   },
+   "HD": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 4 · Thế giới thực vật",
+     "HD-03": "Bài 12 · Động vật & thực vật",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Một số loài cây, như cây bắt ruồi, bắt côn trùng để lấy thêm chất dinh dưỡng.",
+     "HD-03": "Some plants, like the Venus flytrap, catch insects for extra nutrients.",
+     "HD-04": "/səm plænts, laɪk ðə ˈvinəs ˈflaɪˌtræp, kæʧ ˈɪnˌsɛkts fər ˈɛkstrə ˈnutriənts/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Lá cây có màu xanh vì chứa một sắc tố gọi là diệp lục.",
+     "HD-03": "Leaves are green because they contain a pigment called chlorophyll.",
+     "HD-04": "/livz ər grin bɪˈkəz ðeɪ kənˈteɪn ə ˈpɪgmɛnt kɔld ˈklɔrəfɪl/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Thực vật hấp thụ khí các-bô-níc và thải ô-xy vào không khí.",
+     "HD-03": "Plants take in carbon dioxide and release oxygen into the air.",
+     "HD-04": "/plænts teɪk ɪn ˈkɑrbən daɪˈɑkˌsaɪd ənd riˈlis ˈɑksɪʤən ˈɪntu ðə ɛr/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Rễ giữ cây trong đất và hút nước.",
+     "HD-03": "Roots hold a plant in the ground and absorb water.",
+     "HD-04": "/ruts hoʊld ə plænt ɪn ðə graʊnd ənd əbˈzɔrb ˈwɔtər/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Hầu hết thực vật mọc lên từ hạt, và hạt cần nước và hơi ấm.",
+     "HD-03": "Most plants grow from seeds that need water and warmth.",
+     "HD-04": "/moʊst plænts groʊ frəm sidz ðət nid ˈwɔtər ənd wɔrmθ/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Nhiều loại quả có vị ngọt để động vật ăn chúng và phát tán hạt.",
+     "HD-03": "Many fruits are sweet so animals will eat them and spread their seeds.",
+     "HD-04": "/ˈmɛni fruts ər swit soʊ ˈænəməlz wɪl it ðɛm ənd sprɛd ðɛr sidz/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Cây uốn về phía ánh sáng để lá hứng được nhiều ánh nắng hơn.",
+     "HD-03": "Plants bend toward light so their leaves can catch more sunlight.",
+     "HD-04": "/plænts bɛnd təˈwɔrd laɪt soʊ ðɛr livz kən kæʧ mɔr ˈsənˌlaɪt/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Xương rồng trữ nước trong thân dày để sống sót ở sa mạc.",
+     "HD-03": "Cactuses store water in their thick stems to survive in deserts.",
+     "HD-04": "/ˈkæktəsɪz stɔr ˈwɔtər ɪn ðɛr θɪk stɛmz tɪ sərˈvaɪv ɪn ˈdɛzərts/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Nước di chuyển từ rễ lên lá qua những ống nhỏ li ti.",
+     "HD-03": "Water moves up from the roots to the leaves through tiny tubes.",
+     "HD-04": "/ˈwɔtər muvz əp frəm ðə ruts tɪ ðə livz θru ˈtaɪni tubz/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Một số loài cây có thể sống hàng nghìn năm.",
+     "HD-03": "Some trees can live for thousands of years.",
+     "HD-04": "/səm triz kən lɪv fər ˈθaʊzənz əv jɪrz/"
+    }
+   ],
+   "TB": [],
+   "TV": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 4 · Thế giới thực vật",
+     "HD-03": "Bài 12 · Động vật & thực vật",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Một số loài cây, như cây bắt ruồi, bắt côn trùng để lấy thêm chất dinh dưỡng.",
+     "HD-03": "Some plants, like the Venus flytrap, catch insects for extra nutrients.",
+     "HD-04": "/səm plænts, laɪk ðə ˈvinəs ˈflaɪˌtræp, kæʧ ˈɪnˌsɛkts fər ˈɛkstrə ˈnutriənts/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Lá cây có màu xanh vì chứa một sắc tố gọi là diệp lục.",
+     "HD-03": "Leaves are green because they contain a pigment called chlorophyll.",
+     "HD-04": "/livz ər grin bɪˈkəz ðeɪ kənˈteɪn ə ˈpɪgmɛnt kɔld ˈklɔrəfɪl/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Thực vật hấp thụ khí các-bô-níc và thải ô-xy vào không khí.",
+     "HD-03": "Plants take in carbon dioxide and release oxygen into the air.",
+     "HD-04": "/plænts teɪk ɪn ˈkɑrbən daɪˈɑkˌsaɪd ənd riˈlis ˈɑksɪʤən ˈɪntu ðə ɛr/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Rễ giữ cây trong đất và hút nước.",
+     "HD-03": "Roots hold a plant in the ground and absorb water.",
+     "HD-04": "/ruts hoʊld ə plænt ɪn ðə graʊnd ənd əbˈzɔrb ˈwɔtər/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Hầu hết thực vật mọc lên từ hạt, và hạt cần nước và hơi ấm.",
+     "HD-03": "Most plants grow from seeds that need water and warmth.",
+     "HD-04": "/moʊst plænts groʊ frəm sidz ðət nid ˈwɔtər ənd wɔrmθ/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Nhiều loại quả có vị ngọt để động vật ăn chúng và phát tán hạt.",
+     "HD-03": "Many fruits are sweet so animals will eat them and spread their seeds.",
+     "HD-04": "/ˈmɛni fruts ər swit soʊ ˈænəməlz wɪl it ðɛm ənd sprɛd ðɛr sidz/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Cây uốn về phía ánh sáng để lá hứng được nhiều ánh nắng hơn.",
+     "HD-03": "Plants bend toward light so their leaves can catch more sunlight.",
+     "HD-04": "/plænts bɛnd təˈwɔrd laɪt soʊ ðɛr livz kən kæʧ mɔr ˈsənˌlaɪt/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Xương rồng trữ nước trong thân dày để sống sót ở sa mạc.",
+     "HD-03": "Cactuses store water in their thick stems to survive in deserts.",
+     "HD-04": "/ˈkæktəsɪz stɔr ˈwɔtər ɪn ðɛr θɪk stɛmz tɪ sərˈvaɪv ɪn ˈdɛzərts/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Nước di chuyển từ rễ lên lá qua những ống nhỏ li ti.",
+     "HD-03": "Water moves up from the roots to the leaves through tiny tubes.",
+     "HD-04": "/ˈwɔtər muvz əp frəm ðə ruts tɪ ðə livz θru ˈtaɪni tubz/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Một số loài cây có thể sống hàng nghìn năm.",
+     "HD-03": "Some trees can live for thousands of years.",
+     "HD-04": "/səm triz kən lɪv fər ˈθaʊzənz əv jɪrz/"
+    }
+   ],
+   "IPA": []
+  },
+  "charactor": [
+   {
+    "type": "A1",
+    "fsp": "Một số loài cây, như cây bắt ruồi, bắt côn trùng để lấy thêm chất dinh dưỡng.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Mai Anh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Some plants, like the Venus flytrap, catch insects for extra nutrients."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Một số loài cây, như cây bắt ruồi, bắt côn trùng để lấy thêm chất dinh dưỡng.",
+      "id": "C1000_12-4-01"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Lá cây có màu xanh vì chứa một sắc tố gọi là diệp lục.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Thái Sơn",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Leaves are green because they contain a pigment called chlorophyll."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Lá cây có màu xanh vì chứa một sắc tố gọi là diệp lục.",
+      "id": "C1000_12-4-02"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Thực vật hấp thụ khí các-bô-níc và thải ô-xy vào không khí.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Hải Đăng",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Plants take in carbon dioxide and release oxygen into the air."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Thực vật hấp thụ khí các-bô-níc và thải ô-xy vào không khí.",
+      "id": "C1000_12-4-03"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Rễ giữ cây trong đất và hút nước.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Thục Đoan",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Roots hold a plant in the ground and absorb water."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Rễ giữ cây trong đất và hút nước.",
+      "id": "C1000_12-4-04"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Hầu hết thực vật mọc lên từ hạt, và hạt cần nước và hơi ấm.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Ngọc Huyền",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Most plants grow from seeds that need water and warmth."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Hầu hết thực vật mọc lên từ hạt, và hạt cần nước và hơi ấm.",
+      "id": "C1000_12-4-05"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Nhiều loại quả có vị ngọt để động vật ăn chúng và phát tán hạt.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Đức Trí",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Many fruits are sweet so animals will eat them and spread their seeds."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Nhiều loại quả có vị ngọt để động vật ăn chúng và phát tán hạt.",
+      "id": "C1000_12-4-06"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Cây uốn về phía ánh sáng để lá hứng được nhiều ánh nắng hơn.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Thiền Tâm Đức",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Plants bend toward light so their leaves can catch more sunlight."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Cây uốn về phía ánh sáng để lá hứng được nhiều ánh nắng hơn.",
+      "id": "C1000_12-4-07"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Xương rồng trữ nước trong thân dày để sống sót ở sa mạc.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Mỹ Duyên",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Cactuses store water in their thick stems to survive in deserts."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Xương rồng trữ nước trong thân dày để sống sót ở sa mạc.",
+      "id": "C1000_12-4-08"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Nước di chuyển từ rễ lên lá qua những ống nhỏ li ti.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Ngọc Linh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Water moves up from the roots to the leaves through tiny tubes."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Nước di chuyển từ rễ lên lá qua những ống nhỏ li ti.",
+      "id": "C1000_12-4-09"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Một số loài cây có thể sống hàng nghìn năm.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Adam",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Some trees can live for thousands of years."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Một số loài cây có thể sống hàng nghìn năm.",
+      "id": "C1000_12-4-10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c1000-12-5",
+  "ListenList": [],
+  "typeSets": [
+   "A1"
+  ],
+  "SEO": {
+   "seo": {
+    "metaTitle": "Bảng 5 · Hệ sinh thái và bảo tồn",
+    "metaDescription": "1000 câu: nghe tiếng Việt, nói tiếng Anh",
+    "keywords": [
+     "1000 câu tiếng Anh"
+    ]
+   }
+  },
+  "HDTB": {
+   "IF": {
+    "IFname": "Bảng 5 · Hệ sinh thái và bảo tồn",
+    "IFdes": "Bài 12 · Động vật & thực vật",
+    "IF-audiocode": "C1000_12-5"
+   },
+   "HD": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 5 · Hệ sinh thái và bảo tồn",
+     "HD-03": "Bài 12 · Động vật & thực vật",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Loài xâm lấn có thể gây hại cho hệ sinh thái bằng cách lấn át các loài bản địa.",
+     "HD-03": "Invasive species can harm ecosystems by pushing out native plants and animals.",
+     "HD-04": "/ˌɪnˈveɪsɪv ˈspiʃiz kən hɑrm ˈikoʊˌsɪstəmz baɪ ˈpʊʃɪŋ aʊt ˈneɪtɪv plænts ənd ˈænəməlz/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Động vật ăn tạp, như gấu và con người, ăn cả thực vật lẫn thịt.",
+     "HD-03": "Omnivores, such as bears and humans, eat both plants and meat.",
+     "HD-04": "/ˈɑmnəˌvɔrz, səʧ ɛz bɛrz ənd ˈjumənz, it boʊθ plænts ənd mit/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Những loài ăn các động vật khác được gọi là động vật ăn thịt.",
+     "HD-03": "Animals that eat other animals are called carnivores.",
+     "HD-04": "/ˈænəməlz ðət it ˈəðər ˈænəməlz ər kɔld ˈkɑrnəˌvɔrz/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Nấm và vi khuẩn phân hủy xác thực vật và động vật.",
+     "HD-03": "Fungi and bacteria break down dead plants and animals.",
+     "HD-04": "/ˈfənʤaɪ ənd bækˈtɪriə breɪk daʊn dɛd plænts ənd ˈænəməlz/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Rừng mưa nhiệt đới có nhiều loài thực vật và động vật hơn mọi môi trường sống trên cạn khác.",
+     "HD-03": "Tropical rainforests have more plant and animal species than any other land habitat.",
+     "HD-04": "/ˈtrɑpɪkəl ˈraɪnˌfɔrəsts hæv mɔr plænt ənd ˈænəməl ˈspiʃiz ðən ˈɛni ˈəðər lænd ˈhæbəˌtæt/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Rạn san hô được xây nên bởi những động vật nhỏ bé gọi là san hô.",
+     "HD-03": "Coral reefs are built by tiny animals called corals.",
+     "HD-04": "/ˈkɔrəl rifs ər bɪlt baɪ ˈtaɪni ˈænəməlz kɔld ˈkɔrəlz/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Ngụy trang giúp động vật trốn kẻ săn mồi bằng cách hòa lẫn vào môi trường xung quanh.",
+     "HD-03": "Camouflage helps animals hide from predators by blending into their surroundings.",
+     "HD-04": "/ˈkæməˌflɑʒ hɛlps ˈænəməlz haɪd frəm ˈprɛdətərz baɪ ˈblɛndɪŋ ˈɪntu ðɛr sərˈaʊndɪŋz/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Khi một loài bị tuyệt chủng, nó biến mất mãi mãi.",
+     "HD-03": "When a species becomes extinct, it is gone forever.",
+     "HD-04": "/wɪn ə ˈspiʃiz bɪˈkəmz ɪkˈstɪŋkt, ɪt ɪz gɔn fərˈɛvər/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Mất môi trường sống là mối đe dọa lớn nhất với nhiều loài động vật hoang dã.",
+     "HD-03": "Losing their habitat is the biggest threat to many wild animals.",
+     "HD-04": "/ˈluzɪŋ ðɛr ˈhæbəˌtæt ɪz ðə ˈbɪgəst θrɛt tɪ ˈmɛni waɪld ˈænəməlz/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Hầu hết khủng long đã tuyệt chủng khoảng sáu mươi sáu triệu năm trước.",
+     "HD-03": "Most dinosaurs died out about sixty-six million years ago.",
+     "HD-04": "/moʊst ˈdaɪnəˌsɔrz daɪd aʊt əˈbaʊt ˈsɪkstisɪks ˈmɪljən jɪrz əˈgoʊ/"
+    }
+   ],
+   "TB": [],
+   "TV": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 5 · Hệ sinh thái và bảo tồn",
+     "HD-03": "Bài 12 · Động vật & thực vật",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Loài xâm lấn có thể gây hại cho hệ sinh thái bằng cách lấn át các loài bản địa.",
+     "HD-03": "Invasive species can harm ecosystems by pushing out native plants and animals.",
+     "HD-04": "/ˌɪnˈveɪsɪv ˈspiʃiz kən hɑrm ˈikoʊˌsɪstəmz baɪ ˈpʊʃɪŋ aʊt ˈneɪtɪv plænts ənd ˈænəməlz/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Động vật ăn tạp, như gấu và con người, ăn cả thực vật lẫn thịt.",
+     "HD-03": "Omnivores, such as bears and humans, eat both plants and meat.",
+     "HD-04": "/ˈɑmnəˌvɔrz, səʧ ɛz bɛrz ənd ˈjumənz, it boʊθ plænts ənd mit/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Những loài ăn các động vật khác được gọi là động vật ăn thịt.",
+     "HD-03": "Animals that eat other animals are called carnivores.",
+     "HD-04": "/ˈænəməlz ðət it ˈəðər ˈænəməlz ər kɔld ˈkɑrnəˌvɔrz/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Nấm và vi khuẩn phân hủy xác thực vật và động vật.",
+     "HD-03": "Fungi and bacteria break down dead plants and animals.",
+     "HD-04": "/ˈfənʤaɪ ənd bækˈtɪriə breɪk daʊn dɛd plænts ənd ˈænəməlz/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Rừng mưa nhiệt đới có nhiều loài thực vật và động vật hơn mọi môi trường sống trên cạn khác.",
+     "HD-03": "Tropical rainforests have more plant and animal species than any other land habitat.",
+     "HD-04": "/ˈtrɑpɪkəl ˈraɪnˌfɔrəsts hæv mɔr plænt ənd ˈænəməl ˈspiʃiz ðən ˈɛni ˈəðər lænd ˈhæbəˌtæt/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Rạn san hô được xây nên bởi những động vật nhỏ bé gọi là san hô.",
+     "HD-03": "Coral reefs are built by tiny animals called corals.",
+     "HD-04": "/ˈkɔrəl rifs ər bɪlt baɪ ˈtaɪni ˈænəməlz kɔld ˈkɔrəlz/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Ngụy trang giúp động vật trốn kẻ săn mồi bằng cách hòa lẫn vào môi trường xung quanh.",
+     "HD-03": "Camouflage helps animals hide from predators by blending into their surroundings.",
+     "HD-04": "/ˈkæməˌflɑʒ hɛlps ˈænəməlz haɪd frəm ˈprɛdətərz baɪ ˈblɛndɪŋ ˈɪntu ðɛr sərˈaʊndɪŋz/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Khi một loài bị tuyệt chủng, nó biến mất mãi mãi.",
+     "HD-03": "When a species becomes extinct, it is gone forever.",
+     "HD-04": "/wɪn ə ˈspiʃiz bɪˈkəmz ɪkˈstɪŋkt, ɪt ɪz gɔn fərˈɛvər/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Mất môi trường sống là mối đe dọa lớn nhất với nhiều loài động vật hoang dã.",
+     "HD-03": "Losing their habitat is the biggest threat to many wild animals.",
+     "HD-04": "/ˈluzɪŋ ðɛr ˈhæbəˌtæt ɪz ðə ˈbɪgəst θrɛt tɪ ˈmɛni waɪld ˈænəməlz/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Hầu hết khủng long đã tuyệt chủng khoảng sáu mươi sáu triệu năm trước.",
+     "HD-03": "Most dinosaurs died out about sixty-six million years ago.",
+     "HD-04": "/moʊst ˈdaɪnəˌsɔrz daɪd aʊt əˈbaʊt ˈsɪkstisɪks ˈmɪljən jɪrz əˈgoʊ/"
+    }
+   ],
+   "IPA": []
+  },
+  "charactor": [
+   {
+    "type": "A1",
+    "fsp": "Loài xâm lấn có thể gây hại cho hệ sinh thái bằng cách lấn át các loài bản địa.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Minh Đức",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Invasive species can harm ecosystems by pushing out native plants and animals."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Loài xâm lấn có thể gây hại cho hệ sinh thái bằng cách lấn át các loài bản địa.",
+      "id": "C1000_12-5-01"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Động vật ăn tạp, như gấu và con người, ăn cả thực vật lẫn thịt.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Kim Thanh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Omnivores, such as bears and humans, eat both plants and meat."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Động vật ăn tạp, như gấu và con người, ăn cả thực vật lẫn thịt.",
+      "id": "C1000_12-5-02"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Những loài ăn các động vật khác được gọi là động vật ăn thịt.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Đoan Trang",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Animals that eat other animals are called carnivores."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Những loài ăn các động vật khác được gọi là động vật ăn thịt.",
+      "id": "C1000_12-5-03"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Nấm và vi khuẩn phân hủy xác thực vật và động vật.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Minh Triết",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Fungi and bacteria break down dead plants and animals."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Nấm và vi khuẩn phân hủy xác thực vật và động vật.",
+      "id": "C1000_12-5-04"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Rừng mưa nhiệt đới có nhiều loài thực vật và động vật hơn mọi môi trường sống trên cạn khác.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Phạm Tuyên",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Tropical rainforests have more plant and animal species than any other land habitat."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Rừng mưa nhiệt đới có nhiều loài thực vật và động vật hơn mọi môi trường sống trên cạn khác.",
+      "id": "C1000_12-5-05"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Rạn san hô được xây nên bởi những động vật nhỏ bé gọi là san hô.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Thùy Dung",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Coral reefs are built by tiny animals called corals."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Rạn san hô được xây nên bởi những động vật nhỏ bé gọi là san hô.",
+      "id": "C1000_12-5-06"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Ngụy trang giúp động vật trốn kẻ săn mồi bằng cách hòa lẫn vào môi trường xung quanh.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Quỳnh Anh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Camouflage helps animals hide from predators by blending into their surroundings."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Ngụy trang giúp động vật trốn kẻ săn mồi bằng cách hòa lẫn vào môi trường xung quanh.",
+      "id": "C1000_12-5-07"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Khi một loài bị tuyệt chủng, nó biến mất mãi mãi.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Thái Sơn",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "When a species becomes extinct, it is gone forever."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Khi một loài bị tuyệt chủng, nó biến mất mãi mãi.",
+      "id": "C1000_12-5-08"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Mất môi trường sống là mối đe dọa lớn nhất với nhiều loài động vật hoang dã.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Xuân Vĩnh",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Losing their habitat is the biggest threat to many wild animals."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Mất môi trường sống là mối đe dọa lớn nhất với nhiều loài động vật hoang dã.",
+      "id": "C1000_12-5-09"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Hầu hết khủng long đã tuyệt chủng khoảng sáu mươi sáu triệu năm trước.",
+    "img": "/ren-luyen/svg/c1000-12.svg",
+    "name": "Thục Đoan",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Most dinosaurs died out about sixty-six million years ago."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Hầu hết khủng long đã tuyệt chủng khoảng sáu mươi sáu triệu năm trước.",
+      "id": "C1000_12-5-10"
+     }
+    ]
+   }
+  ]
+ }
+]

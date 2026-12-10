@@ -1,0 +1,69 @@
+{
+ "id": "14-2",
+ "ten": "Bài 14 · Bảng 2 · Internet và web",
+ "tenEn": "The Internet and the Web",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "dong": [
+  {
+   "vi": "Internet là một mạng khổng lồ kết nối các máy tính trên khắp thế giới.",
+   "en": "The internet is a huge network that connects computers around the world.",
+   "ipa": "/ðə ˈɪntərˌnɛt ɪz ə juʤ ˈnɛtˌwərk ðət kəˈnɛkts kəmˈpjutərz əraʊnd ðə wərld/",
+   "am": "/audio/C1000/C1000_14-2-01.mp3"
+  },
+  {
+   "vi": "Các trang web được lưu trên những máy tính gọi là máy chủ.",
+   "en": "Websites are stored on computers called servers.",
+   "ipa": "/ˈwɛbˌsaɪts ər stɔrd ɔn kəmˈpjutərz kɔld ˈsərvərz/",
+   "am": "/audio/C1000/C1000_14-2-02.mp3"
+  },
+  {
+   "vi": "Web chỉ là một trong nhiều dịch vụ chạy trên internet.",
+   "en": "The web is only one of many services that run on the internet.",
+   "ipa": "/ðə wɛb ɪz ˈoʊnli wən əv ˈmɛni ˈsərvɪsɪz ðət rən ɔn ðə ˈɪntərˌnɛt/",
+   "am": "/audio/C1000/C1000_14-2-03.mp3"
+  },
+  {
+   "vi": "Các thiết bị trên internet tìm thấy nhau nhờ những địa chỉ dạng số.",
+   "en": "Devices on the internet find each other using numerical addresses.",
+   "ipa": "/dɪˈvaɪsɪz ɔn ðə ˈɪntərˌnɛt faɪnd iʧ ˈəðər ˈjuzɪŋ nuˈmɛrɪkəl ˈæˈdrɛsɪz/",
+   "am": "/audio/C1000/C1000_14-2-04.mp3"
+  },
+  {
+   "vi": "Trình duyệt web là chương trình hiển thị các trang web.",
+   "en": "A web browser is a program that displays web pages.",
+   "ipa": "/ə wɛb ˈbraʊzər ɪz ə ˈproʊˌgræm ðət dɪˈspleɪz wɛb ˈpeɪʤɪz/",
+   "am": "/audio/C1000/C1000_14-2-05.mp3"
+  },
+  {
+   "vi": "Công cụ tìm kiếm tìm trang web bằng cách tra một chỉ mục khổng lồ của web.",
+   "en": "A search engine finds pages by searching a huge index of the web.",
+   "ipa": "/ə sərʧ ˈɪnʤən faɪndz ˈpeɪʤɪz baɪ ˈsərʧɪŋ ə juʤ ˈɪndɛks əv ðə wɛb/",
+   "am": "/audio/C1000/C1000_14-2-06.mp3"
+  },
+  {
+   "vi": "Phần lớn dữ liệu internet đi giữa các châu lục qua cáp dưới đáy biển.",
+   "en": "Most internet data travels between continents through cables under the sea.",
+   "ipa": "/moʊst ˈɪntərˌnɛt ˈdætə ˈtrævəlz bɪtˈwin ˈkɑntənənts θru ˈkeɪbəlz ˈəndər ðə si/",
+   "am": "/audio/C1000/C1000_14-2-07.mp3"
+  },
+  {
+   "vi": "Wi-Fi dùng sóng vô tuyến để kết nối thiết bị mà không cần dây cáp.",
+   "en": "Wi-Fi uses radio waves to connect devices without cables.",
+   "ipa": "/ˈwaɪfaɪ ˈjuzɪz ˈreɪdiˌoʊ weɪvz tɪ kəˈnɛkt dɪˈvaɪsɪz wɪˈθaʊt ˈkeɪbəlz/",
+   "am": "/audio/C1000/C1000_14-2-08.mp3"
+  },
+  {
+   "vi": "Lưu trữ đám mây giữ tệp của bạn trên máy chủ ở xa thay vì trên thiết bị.",
+   "en": "Cloud storage keeps your files on remote servers instead of your device.",
+   "ipa": "/klaʊd ˈstɔrɪʤ kips jʊr faɪlz ɔn rɪˈmoʊt ˈsərvərz ˌɪnˈstɛd əv jʊr dɪˈvaɪs/",
+   "am": "/audio/C1000/C1000_14-2-09.mp3"
+  },
+  {
+   "vi": "Thư điện tử đi qua các máy chủ thư trước khi đến người nhận.",
+   "en": "Email messages travel through mail servers before reaching the receiver.",
+   "ipa": "/iˈmeɪl ˈmɛsɪʤɪz ˈtrævəl θru meɪl ˈsərvərz ˌbiˈfɔr ˈriʧɪŋ ðə rɪˈsivər/",
+   "am": "/audio/C1000/C1000_14-2-10.mp3"
+  }
+ ]
+}

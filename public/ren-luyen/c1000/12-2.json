@@ -1,0 +1,69 @@
+{
+ "id": "12-2",
+ "ten": "Bài 12 · Bảng 2 · Chim, bò sát và cá",
+ "tenEn": "Birds, Reptiles and Fish",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "dong": [
+  {
+   "vi": "Mọi loài chim đều có lông vũ và đẻ trứng.",
+   "en": "All birds have feathers, and they lay eggs.",
+   "ipa": "/ɔl bərdz hæv ˈfɛðərz, ənd ðeɪ leɪ ɛgz/",
+   "am": "/audio/C1000/C1000_12-2-01.mp3"
+  },
+  {
+   "vi": "Chim cánh cụt và đà điểu là chim nhưng chúng không biết bay.",
+   "en": "Penguins and ostriches are birds, but they cannot fly.",
+   "ipa": "/ˈpɛŋgwənz ənd ˈɑstrɪʧɪz ər bərdz, bət ðeɪ ˈkænɑt flaɪ/",
+   "am": "/audio/C1000/C1000_12-2-02.mp3"
+  },
+  {
+   "vi": "Đà điểu đẻ trứng lớn nhất trong các loài chim còn sống.",
+   "en": "The ostrich lays the largest eggs of any living bird.",
+   "ipa": "/ðə ˈɔstrɪʧ leɪz ðə ˈlɑrʤəst ɛgz əv ˈɛni ˈlɪvɪŋ bərd/",
+   "am": "/audio/C1000/C1000_12-2-03.mp3"
+  },
+  {
+   "vi": "Nhiều loài chim bay hàng nghìn ki-lô-mét mỗi năm đến những nơi ấm hơn.",
+   "en": "Many birds fly thousands of kilometers each year to warmer places.",
+   "ipa": "/ˈmɛni bərdz flaɪ ˈθaʊzənz əv ˈkɪləˌmitərz iʧ jɪr tɪ ˈwɔrmər ˈpleɪsɪz/",
+   "am": "/audio/C1000/C1000_12-2-04.mp3"
+  },
+  {
+   "vi": "Chim ruồi có thể bay đứng yên một chỗ và thậm chí bay lùi.",
+   "en": "Hummingbirds can hover in one place and even fly backward.",
+   "ipa": "/ˈhəmɪŋˌbərdz kən ˈhəvər ɪn wən pleɪs ənd ˈivɪn flaɪ ˈbækwərd/",
+   "am": "/audio/C1000/C1000_12-2-05.mp3"
+  },
+  {
+   "vi": "Bò sát là loài máu lạnh nên chúng sưởi ấm dưới ánh nắng.",
+   "en": "Reptiles are cold-blooded, so they warm themselves in the sun.",
+   "ipa": "/ˈrɛptaɪlz ər koʊldˈblədɪd, soʊ ðeɪ wɔrm ðɛmˈsɛlvz ɪn ðə sən/",
+   "am": "/audio/C1000/C1000_12-2-06.mp3"
+  },
+  {
+   "vi": "Rắn ngửi không khí bằng cách thè lưỡi ra vào.",
+   "en": "Snakes smell the air by flicking their tongues.",
+   "ipa": "/sneɪks smɛl ðə ɛr baɪ ˈflɪkɪŋ ðɛr təŋz/",
+   "am": "/audio/C1000/C1000_12-2-07.mp3"
+  },
+  {
+   "vi": "Rùa biển cái thường quay về bãi biển nơi chúng nở ra để đẻ trứng.",
+   "en": "Female sea turtles often return to the beach where they hatched to lay eggs.",
+   "ipa": "/ˈfiˌmeɪl si ˈtərtəlz ˈɔfən rɪˈtərn tɪ ðə biʧ wɛr ðeɪ hæʧt tɪ leɪ ɛgz/",
+   "am": "/audio/C1000/C1000_12-2-08.mp3"
+  },
+  {
+   "vi": "Cá thở bằng cách lấy ô-xy từ nước qua mang.",
+   "en": "Fish breathe by taking oxygen from water through their gills.",
+   "ipa": "/fɪʃ brið baɪ ˈteɪkɪŋ ˈɑksɪʤən frəm ˈwɔtər θru ðɛr gɪlz/",
+   "am": "/audio/C1000/C1000_12-2-09.mp3"
+  },
+  {
+   "vi": "Cá mập có bộ xương bằng sụn, không phải bằng xương.",
+   "en": "Sharks have skeletons made of cartilage, not bone.",
+   "ipa": "/ʃɑrks hæv ˈskɛlətənz meɪd əv ˈkɑrtəlɪʤ, nɑt boʊn/",
+   "am": "/audio/C1000/C1000_12-2-10.mp3"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "id": "10-2",
+ "ten": "Bài 10 · Bảng 2 · Động đất, núi lửa và núi",
+ "tenEn": "Earthquakes, Volcanoes and Mountains",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "dong": [
+  {
+   "vi": "Vỏ Trái Đất bị vỡ thành những mảng khổng lồ gọi là mảng kiến tạo.",
+   "en": "The Earth's crust is broken into huge pieces called tectonic plates.",
+   "ipa": "/ðə ərθs krəst ɪz ˈbroʊkən ˈɪntu juʤ ˈpisɪz kɔld tɛkˈtɑnɪk pleɪts/",
+   "am": "/audio/C1000/C1000_10-2-01.mp3"
+  },
+  {
+   "vi": "Các mảng kiến tạo di chuyển chậm, chỉ vài xen-ti-mét mỗi năm.",
+   "en": "Tectonic plates move slowly, only a few centimeters each year.",
+   "ipa": "/tɛkˈtɑnɪk pleɪts muv ˈsloʊli, ˈoʊnli ə fju ˈsɛntəˌmitərz iʧ jɪr/",
+   "am": "/audio/C1000/C1000_10-2-02.mp3"
+  },
+  {
+   "vi": "Phần lớn động đất xảy ra gần rìa các mảng kiến tạo.",
+   "en": "Most earthquakes happen near the edges of tectonic plates.",
+   "ipa": "/moʊst ˈərθkˌweɪks ˈhæpən nɪr ðə ˈɛʤɪz əv tɛkˈtɑnɪk pleɪts/",
+   "am": "/audio/C1000/C1000_10-2-03.mp3"
+  },
+  {
+   "vi": "Núi lửa hình thành ở nơi đá nóng chảy trồi lên bề mặt.",
+   "en": "A volcano forms where hot melted rock rises to the surface.",
+   "ipa": "/ə vɑlˈkeɪnoʊ fɔrmz wɛr hɑt ˈmɛltɪd rɑk ˈraɪzɪz tɪ ðə ˈsərfəs/",
+   "am": "/audio/C1000/C1000_10-2-04.mp3"
+  },
+  {
+   "vi": "Đá nóng chảy dưới lòng đất gọi là mắc-ma, còn trên mặt đất gọi là dung nham.",
+   "en": "Melted rock is called magma underground and lava above the ground.",
+   "ipa": "/ˈmɛltɪd rɑk ɪz kɔld ˈmægmə ˈəndərˌgraʊnd ənd ˈlɑvə əˈbəv ðə graʊnd/",
+   "am": "/audio/C1000/C1000_10-2-05.mp3"
+  },
+  {
+   "vi": "Nhiều núi lửa nằm quanh Thái Bình Dương, trong vùng Vành đai Lửa.",
+   "en": "Many volcanoes lie around the Pacific in the Ring of Fire.",
+   "ipa": "/ˈmɛni vɑlˈkeɪnoʊz laɪ əraʊnd ðə pəˈsɪfɪk ɪn ðə rɪŋ əv faɪər/",
+   "am": "/audio/C1000/C1000_10-2-06.mp3"
+  },
+  {
+   "vi": "Một trận động đất dưới biển có thể gây ra con sóng khổng lồ gọi là sóng thần.",
+   "en": "An earthquake under the sea can cause a giant wave called a tsunami.",
+   "ipa": "/ən ˈərθkˌweɪk ˈəndər ðə si kən kɔz ə ʤaɪənt weɪv kɔld ə tsuˈnɑmi/",
+   "am": "/audio/C1000/C1000_10-2-07.mp3"
+  },
+  {
+   "vi": "Khi động đất, nấp dưới một chiếc bàn chắc chắn sẽ an toàn hơn.",
+   "en": "During an earthquake, it is safer to take cover under a strong table.",
+   "ipa": "/ˈdʊrɪŋ ən ˈərθkˌweɪk, ɪt ɪz ˈseɪfər tɪ teɪk ˈkəvər ˈəndər ə strɔŋ ˈteɪbəl/",
+   "am": "/audio/C1000/C1000_10-2-08.mp3"
+  },
+  {
+   "vi": "Đỉnh Ê-vơ-rét là ngọn núi cao nhất thế giới tính từ mực nước biển.",
+   "en": "Mount Everest is the highest mountain above sea level in the world.",
+   "ipa": "/maʊnt ˈɛvərəst ɪz ðə haɪəst ˈmaʊntən əˈbəv si ˈlɛvəl ɪn ðə wərld/",
+   "am": "/audio/C1000/C1000_10-2-09.mp3"
+  },
+  {
+   "vi": "Dãy Hi-ma-lay-a hình thành khi mảng Ấn Độ va chạm với mảng Á-Âu.",
+   "en": "The Himalayas formed when the Indian plate collided with the Eurasian plate.",
+   "ipa": "/ðə ˌhɪməˈleɪəs fɔrmd wɪn ðə ˈɪndiən pleɪt kəˈlaɪdɪd wɪθ ðə jʊˈreɪʒɪn pleɪt/",
+   "am": "/audio/C1000/C1000_10-2-10.mp3"
+  }
+ ]
+}

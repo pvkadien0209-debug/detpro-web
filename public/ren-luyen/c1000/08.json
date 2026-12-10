@@ -1,0 +1,386 @@
+{
+ "id": "08",
+ "ten": "Bài 8 · Gia đình & nuôi dạy con",
+ "tenEn": "Family and Raising Children",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "bang": [
+  {
+   "id": "08-1",
+   "so": 1,
+   "ten": "Em bé & những năm đầu đời"
+  },
+  {
+   "id": "08-2",
+   "so": 2,
+   "ten": "Nuôi dạy con tích cực"
+  },
+  {
+   "id": "08-3",
+   "so": 3,
+   "ten": "Học tập & phát triển"
+  },
+  {
+   "id": "08-4",
+   "so": 4,
+   "ten": "Tuổi mới lớn"
+  },
+  {
+   "id": "08-5",
+   "so": 5,
+   "ten": "Đời sống gia đình & các thế hệ"
+  }
+ ],
+ "dong": [
+  {
+   "vi": "Trẻ sơ sinh nhìn rõ nhất ở khoảng cách từ hai mươi đến ba mươi xăng-ti-mét.",
+   "en": "Newborn babies see most clearly at twenty to thirty centimeters away.",
+   "ipa": "/ˈnubɔrn ˈbeɪbiz si moʊst ˈklɪrli æt ˈtwɛnti tɪ ˈθərˌdi ˈsɛntəˌmitərz əˈweɪ/",
+   "am": "/audio/C1000/C1000_08-1-01.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Tổ chức Y tế Thế giới khuyên chỉ cho trẻ bú sữa mẹ trong sáu tháng đầu.",
+   "en": "The World Health Organization recommends only breast milk for the first six months.",
+   "ipa": "/ðə wərld hɛlθ ˌɔrgənəˈzeɪʃən ˌrɛkəˈmɛndz ˈoʊnli brɛst mɪlk fər ðə fərst sɪks mənθs/",
+   "am": "/audio/C1000/C1000_08-1-02.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Bộ não phát triển nhanh nhất trong vài năm đầu đời.",
+   "en": "The brain develops fastest during the first few years of life.",
+   "ipa": "/ðə breɪn dɪˈvɛləps ˈfæstəst ˈdʊrɪŋ ðə fərst fju jɪrz əv laɪf/",
+   "am": "/audio/C1000/C1000_08-1-03.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Trẻ thường bắt đầu biết đi vào khoảng sinh nhật đầu tiên.",
+   "en": "Babies usually start walking around their first birthday.",
+   "ipa": "/ˈbeɪbiz ˈjuʒəwəli stɑrt ˈwɔkɪŋ əraʊnd ðɛr fərst ˈbərθˌdeɪ/",
+   "am": "/audio/C1000/C1000_08-1-04.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Trò chuyện và đọc sách cho trẻ giúp trẻ học ngôn ngữ nhanh hơn.",
+   "en": "Talking and reading to babies helps them learn language faster.",
+   "ipa": "/ˈtɔkɪŋ ənd ˈrɛdɪŋ tɪ ˈbeɪbiz hɛlps ðɛm lərn ˈlæŋgwɪʤ ˈfæstər/",
+   "am": "/audio/C1000/C1000_08-1-05.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Cho trẻ ngủ nằm ngửa làm giảm nguy cơ đột tử ở trẻ sơ sinh.",
+   "en": "Placing babies on their backs to sleep lowers the risk of sudden infant death.",
+   "ipa": "/ˈpleɪsɪŋ ˈbeɪbiz ɔn ðɛr bæks tɪ slip loʊərz ðə rɪsk əv ˈsədən ˈɪnfənt dɛθ/",
+   "am": "/audio/C1000/C1000_08-1-06.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Vắc-xin bảo vệ trẻ nhỏ khỏi nhiều căn bệnh nguy hiểm.",
+   "en": "Vaccines protect young children from many dangerous diseases.",
+   "ipa": "/ˌvækˈsinz prəˈtɛkt jəŋ ˈʧɪldrən frəm ˈmɛni ˈdeɪnʤərəs dɪˈzizɪz/",
+   "am": "/audio/C1000/C1000_08-1-07.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Trẻ sơ sinh có thể nhận ra mùi và giọng nói của mẹ.",
+   "en": "Newborn babies can recognize their mother's smell and voice.",
+   "ipa": "/ˈnubɔrn ˈbeɪbiz kən ˈrɛkəgˌnaɪz ðɛr ˈməðərz smɛl ənd vɔɪs/",
+   "am": "/audio/C1000/C1000_08-1-08.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Trẻ khóc để báo hiệu đói, khó chịu hoặc cần được vỗ về.",
+   "en": "Babies cry to communicate hunger, discomfort, or a need for comfort.",
+   "ipa": "/ˈbeɪbiz kraɪ tɪ kəmˈjunəˌkeɪt ˈhəŋgər, dɪˈskəmfərt, ər ə nid fər ˈkəmfərt/",
+   "am": "/audio/C1000/C1000_08-1-09.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Tiếp xúc da kề da giúp trẻ sơ sinh giữ ấm và bình tĩnh.",
+   "en": "Skin to skin contact helps newborns stay warm and calm.",
+   "ipa": "/skɪn tɪ skɪn ˈkɑnˌtækt hɛlps ˈnuˌbɔrnz steɪ wɔrm ənd kɑm/",
+   "am": "/audio/C1000/C1000_08-1-10.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Trẻ học từ việc cha mẹ làm nhiều hơn từ lời cha mẹ nói.",
+   "en": "Children learn more from what parents do than from what they say.",
+   "ipa": "/ˈʧɪldrən lərn mɔr frəm wət ˈpɛrənts du ðən frəm wət ðeɪ seɪ/",
+   "am": "/audio/C1000/C1000_08-2-01.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Lắng nghe cảm xúc của trẻ giúp trẻ cảm thấy được thấu hiểu và tôn trọng.",
+   "en": "Listening to children's feelings helps them feel understood and respected.",
+   "ipa": "/ˈlɪsənɪŋ tɪ ˈʧɪldrənz ˈfilɪŋz hɛlps ðɛm fil ˌəndərˈstʊd ənd rɪˈspɛktɪd/",
+   "am": "/audio/C1000/C1000_08-2-02.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Quy tắc rõ ràng và nhất quán giúp trẻ cảm thấy an toàn.",
+   "en": "Clear and consistent rules help children feel safe.",
+   "ipa": "/klɪr ənd kənˈsɪstənt rulz hɛlp ˈʧɪldrən fil seɪf/",
+   "am": "/audio/C1000/C1000_08-2-03.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Đánh đòn có thể gây hại cho trẻ và không cải thiện hành vi.",
+   "en": "Physical punishment can harm children and does not improve behavior.",
+   "ipa": "/ˈfɪzɪkəl ˈpənɪʃmənt kən hɑrm ˈʧɪldrən ənd dɪz nɑt ˌɪmˈpruv bɪˈheɪvjər/",
+   "am": "/audio/C1000/C1000_08-2-04.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Trẻ cần cả sự ấm áp lẫn giới hạn vững vàng cùng một lúc.",
+   "en": "Children need warmth and firm limits at the same time.",
+   "ipa": "/ˈʧɪldrən nid wɔrmθ ənd fərm ˈlɪmɪts æt ðə seɪm taɪm/",
+   "am": "/audio/C1000/C1000_08-2-05.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Giải thích lý do của quy tắc giúp trẻ hiểu quy tắc.",
+   "en": "Explaining the reasons behind rules helps children understand them.",
+   "ipa": "/ɪkˈspleɪnɪŋ ðə ˈrizənz bɪˈhaɪnd rulz hɛlps ˈʧɪldrən ˌəndərˈstænd ðɛm/",
+   "am": "/audio/C1000/C1000_08-2-06.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Cho trẻ những lựa chọn nhỏ giúp trẻ hình thành tính tự lập.",
+   "en": "Giving children small choices helps them build independence.",
+   "ipa": "/ˈgɪvɪŋ ˈʧɪldrən smɔl ˈʧɔɪsɪz hɛlps ðɛm bɪld ˌɪndɪˈpɛndəns/",
+   "am": "/audio/C1000/C1000_08-2-07.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Dành thời gian tập trung cho con giúp gắn bó tình cảm hơn.",
+   "en": "Spending focused time with a child strengthens your relationship.",
+   "ipa": "/ˈspɛndɪŋ ˈfoʊkɪst taɪm wɪθ ə ʧaɪld ˈstrɛŋθənz jʊr riˈleɪʃənˌʃɪp/",
+   "am": "/audio/C1000/C1000_08-2-08.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Trẻ thường hư hơn khi mệt hoặc đói.",
+   "en": "Children often misbehave when they are tired or hungry.",
+   "ipa": "/ˈʧɪldrən ˈɔfən ˌmɪsbəˈheɪv wɪn ðeɪ ər taɪərd ər ˈhəŋgri/",
+   "am": "/audio/C1000/C1000_08-2-09.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Cha mẹ giữ bình tĩnh dạy trẻ cách kiểm soát cảm xúc mạnh.",
+   "en": "Staying calm teaches children how to manage strong emotions.",
+   "ipa": "/steɪɪŋ kɑm ˈtiʧɪz ˈʧɪldrən haʊ tɪ ˈmænɪʤ strɔŋ ˈɪˌmoʊʃənz/",
+   "am": "/audio/C1000/C1000_08-2-10.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Trẻ học được nhiều kỹ năng quan trọng qua vui chơi tự do.",
+   "en": "Children learn many important skills through free play.",
+   "ipa": "/ˈʧɪldrən lərn ˈmɛni ˌɪmˈpɔrtənt skɪlz θru fri pleɪ/",
+   "am": "/audio/C1000/C1000_08-3-01.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Đọc sách cùng nhau mỗi ngày giúp tăng vốn từ và tình yêu sách.",
+   "en": "Reading together every day builds vocabulary and a love of books.",
+   "ipa": "/ˈrɛdɪŋ təˈgɛðər ˈɛvəri deɪ bɪldz voʊˈkæbjəˌlɛri ənd ə ləv əv bʊks/",
+   "am": "/audio/C1000/C1000_08-3-02.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Trẻ cần ngủ đủ để học tốt và nhớ lâu.",
+   "en": "Children need enough sleep to learn and remember well.",
+   "ipa": "/ˈʧɪldrən nid ɪˈnəf slip tɪ lərn ənd rɪˈmɛmbər wɛl/",
+   "am": "/audio/C1000/C1000_08-3-03.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Dùng màn hình quá nhiều có thể làm giảm giấc ngủ và vận động.",
+   "en": "Too much screen time can reduce sleep and physical activity.",
+   "ipa": "/tu məʧ skrin taɪm kən rɪˈdus slip ənd ˈfɪzɪkəl ækˈtɪvɪti/",
+   "am": "/audio/C1000/C1000_08-3-04.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Trẻ từ năm đến mười bảy tuổi cần ít nhất một giờ vận động thể chất mỗi ngày.",
+   "en": "Children aged five to seventeen need at least one hour of physical activity daily.",
+   "ipa": "/ˈʧɪldrən ˈeɪʤɪd faɪv tɪ ˈsɛvənˈtin nid æt list wən aʊər əv ˈfɪzɪkəl ækˈtɪvɪti ˈdeɪli/",
+   "am": "/audio/C1000/C1000_08-3-05.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Hát và đọc vè giúp trẻ nhỏ học được âm thanh của ngôn ngữ.",
+   "en": "Singing songs and rhymes helps young children learn the sounds of language.",
+   "ipa": "/ˈsɪŋɪŋ sɔŋz ənd raɪmz hɛlps jəŋ ˈʧɪldrən lərn ðə saʊnz əv ˈlæŋgwɪʤ/",
+   "am": "/audio/C1000/C1000_08-3-06.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Việc nhà đơn giản dạy trẻ tính trách nhiệm và kỹ năng sống hữu ích.",
+   "en": "Simple household chores teach children responsibility and useful life skills.",
+   "ipa": "/ˈsɪmpəl ˈhaʊsˌhoʊld ʧɔrz tiʧ ˈʧɪldrən riˌspɑnsəˈbɪləti ənd ˈjusfəl laɪf skɪlz/",
+   "am": "/audio/C1000/C1000_08-3-07.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Mỗi trẻ phát triển với tốc độ khác nhau, nên so sánh thường không công bằng.",
+   "en": "Children develop at different speeds, so comparisons are often unfair.",
+   "ipa": "/ˈʧɪldrən dɪˈvɛləp æt ˈdɪfərənt spidz, soʊ kəmˈpɛrəsənz ər ˈɔfən ˌɔnˈfɛr/",
+   "am": "/audio/C1000/C1000_08-3-08.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Hỏi trẻ về một ngày của chúng khuyến khích trẻ cởi mở trò chuyện.",
+   "en": "Asking children about their day encourages them to talk openly.",
+   "ipa": "/ˈæskɪŋ ˈʧɪldrən əˈbaʊt ðɛr deɪ ɪnˈkərəʤəz ðɛm tɪ tɔk ˈoʊpənli/",
+   "am": "/audio/C1000/C1000_08-3-09.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Trẻ nhỏ có thể học hai ngôn ngữ cùng một lúc.",
+   "en": "Young children can learn two languages at the same time.",
+   "ipa": "/jəŋ ˈʧɪldrən kən lərn tu ˈlæŋgwɪʤɪz æt ðə seɪm taɪm/",
+   "am": "/audio/C1000/C1000_08-3-10.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Vùng não điều khiển việc lập kế hoạch thường còn tiếp tục phát triển đến độ tuổi hai mươi.",
+   "en": "The brain area that controls planning often keeps developing into the twenties.",
+   "ipa": "/ðə breɪn ˈɛriə ðət kənˈtroʊlz ˈplænɪŋ ˈɔfən kips dɪˈvɛləpɪŋ ˈɪntu ðə ˈtwɛntiz/",
+   "am": "/audio/C1000/C1000_08-4-01.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Đồng hồ sinh học của thiếu niên thường khiến các em buồn ngủ muộn hơn vào ban đêm.",
+   "en": "The body clock of teenagers often makes them feel sleepy later at night.",
+   "ipa": "/ðə ˈbɑdi klɑk əv ˈtiˌneɪʤərz ˈɔfən meɪks ðɛm fil ˈslipi ˈleɪtər æt naɪt/",
+   "am": "/audio/C1000/C1000_08-4-02.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Bạn bè trở nên rất quan trọng với người trẻ ở tuổi mới lớn.",
+   "en": "Friends become very important to young people during the teenage years.",
+   "ipa": "/frɛndz bɪˈkəm ˈvɛri ˌɪmˈpɔrtənt tɪ jəŋ ˈpipəl ˈdʊrɪŋ ðə ˈtiˌneɪʤ jɪrz/",
+   "am": "/audio/C1000/C1000_08-4-03.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Thiếu niên thường liều lĩnh hơn khi có bạn bè đang nhìn.",
+   "en": "Teenagers often take more risks when their friends are watching.",
+   "ipa": "/ˈtiˌneɪʤərz ˈɔfən teɪk mɔr rɪsks wɪn ðɛr frɛndz ər ˈwɑʧɪŋ/",
+   "am": "/audio/C1000/C1000_08-4-04.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Tuổi dậy thì thường bắt đầu ở bé gái sớm hơn ở bé trai.",
+   "en": "Puberty usually begins earlier in girls than in boys.",
+   "ipa": "/ˈpjubərti ˈjuʒəwəli bɪˈgɪnz ˈərliər ɪn gərlz ðən ɪn bɔɪz/",
+   "am": "/audio/C1000/C1000_08-4-05.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Thiếu niên phát triển tốt hơn khi cha mẹ biết bạn bè và hoạt động hằng ngày của con.",
+   "en": "Teenagers do better when parents know their friends and daily activities.",
+   "ipa": "/ˈtiˌneɪʤərz du ˈbɛtər wɪn ˈpɛrənts noʊ ðɛr frɛndz ənd ˈdeɪli ækˈtɪvɪtiz/",
+   "am": "/audio/C1000/C1000_08-4-06.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Thiếu niên cần nhiều riêng tư hơn khi các em lớn dần lên để tự lập.",
+   "en": "Teenagers need more privacy as they grow toward independence.",
+   "ipa": "/ˈtiˌneɪʤərz nid mɔr ˈpraɪvəsi ɛz ðeɪ groʊ təˈwɔrd ˌɪndɪˈpɛndəns/",
+   "am": "/audio/C1000/C1000_08-4-07.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Tâm trạng thất thường ở tuổi mới lớn một phần do hoóc-môn thay đổi.",
+   "en": "Mood swings in teenagers are partly caused by changing hormones.",
+   "ipa": "/mud swɪŋz ɪn ˈtiˌneɪʤərz ər ˈpɑrtli kɔzd baɪ ˈʧeɪnʤɪŋ ˈhɔrˌmoʊnz/",
+   "am": "/audio/C1000/C1000_08-4-08.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Trò chuyện cởi mở về internet giúp thiếu niên an toàn khi lên mạng.",
+   "en": "Open conversations about the internet help teenagers stay safe online.",
+   "ipa": "/ˈoʊpən ˌkɑnvərˈseɪʃənz əˈbaʊt ðə ˈɪntərˌnɛt hɛlp ˈtiˌneɪʤərz steɪ seɪf ˈɔnˌlaɪn/",
+   "am": "/audio/C1000/C1000_08-4-09.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Lắng nghe mà không phán xét khiến thiếu niên sẵn lòng chia sẻ khó khăn hơn.",
+   "en": "Listening without judging makes teenagers more willing to share problems.",
+   "ipa": "/ˈlɪsənɪŋ wɪˈθaʊt ˈʤəʤɪŋ meɪks ˈtiˌneɪʤərz mɔr ˈwɪlɪŋ tɪ ʃɛr ˈprɑbləmz/",
+   "am": "/audio/C1000/C1000_08-4-10.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Thường xuyên ăn cơm cùng nhau gắn liền với thói quen ăn uống lành mạnh hơn ở trẻ.",
+   "en": "Eating meals together regularly is linked to healthier eating in children.",
+   "ipa": "/ˈitɪŋ milz təˈgɛðər ˈrɛgjələrli ɪz lɪŋkt tɪ ˈhɛlθiər ˈitɪŋ ɪn ˈʧɪldrən/",
+   "am": "/audio/C1000/C1000_08-5-01.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Ông bà thường truyền lại cho con cháu những câu chuyện, truyền thống và kỹ năng của gia đình.",
+   "en": "Grandparents often pass down family stories, traditions, and skills.",
+   "ipa": "/ˈgrændˌpɛrənts ˈɔfən pæs daʊn ˈfæməli ˈstɔriz, trəˈdɪʃənz, ənd skɪlz/",
+   "am": "/audio/C1000/C1000_08-5-02.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Chia sẻ việc nhà công bằng giúp giảm căng thẳng giữa vợ chồng.",
+   "en": "Sharing housework fairly reduces stress between partners.",
+   "ipa": "/ˈʃɛrɪŋ ˈhaʊsˌwərk ˈfɛrli rɪˈdusɪz strɛs bɪtˈwin ˈpɑrtnərz/",
+   "am": "/audio/C1000/C1000_08-5-03.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Nếp sinh hoạt gia đình giúp trẻ thấy an tâm và biết điều gì sắp diễn ra.",
+   "en": "Family routines help children feel secure and know what to expect.",
+   "ipa": "/ˈfæməli ruˈtinz hɛlp ˈʧɪldrən fil sɪˈkjʊr ənd noʊ wət tɪ ɪkˈspɛkt/",
+   "am": "/audio/C1000/C1000_08-5-04.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Anh chị lớn thường giúp các em học những kỹ năng mới.",
+   "en": "Older siblings often help younger ones learn new skills.",
+   "ipa": "/ˈoʊldər ˈsɪblɪŋz ˈɔfən hɛlp ˈjəŋgər wənz lərn nu skɪlz/",
+   "am": "/audio/C1000/C1000_08-5-05.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Trong văn hoá Việt Nam, kính trọng cha mẹ và ông bà rất được coi trọng.",
+   "en": "In Vietnamese culture, respect for parents and grandparents is highly valued.",
+   "ipa": "/ɪn viˌɛtnɑˈmis ˈkəlʧər, rɪˈspɛkt fər ˈpɛrənts ənd ˈgrændˌpɛrənts ɪz ˈhaɪli ˈvæljud/",
+   "am": "/audio/C1000/C1000_08-5-06.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Cả nhà cùng dành thời gian ngoài trời tốt cho cả thân thể lẫn tinh thần.",
+   "en": "Spending time outdoors as a family is good for body and mind.",
+   "ipa": "/ˈspɛndɪŋ taɪm ˈaʊtˈdɔrz ɛz ə ˈfæməli ɪz gʊd fər ˈbɑdi ənd maɪnd/",
+   "am": "/audio/C1000/C1000_08-5-07.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Trẻ thấy cha mẹ tranh luận tôn trọng nhau sẽ học được cách giải quyết mâu thuẫn.",
+   "en": "Children who see parents argue respectfully learn to solve conflicts.",
+   "ipa": "/ˈʧɪldrən hu si ˈpɛrənts ˈɑrgju rɪˈspɛktfəli lərn tɪ sɑlv ˈkɑnflɪkts/",
+   "am": "/audio/C1000/C1000_08-5-08.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Cha mẹ xin lỗi con là dạy con cách xin lỗi.",
+   "en": "Saying sorry to your child teaches them how to apologize.",
+   "ipa": "/seɪɪŋ ˈsɑri tɪ jʊr ʧaɪld ˈtiʧɪz ðɛm haʊ tɪ əˈpɑləˌʤaɪz/",
+   "am": "/audio/C1000/C1000_08-5-09.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Quan hệ gia đình gắn bó giúp con người vượt qua thời khó khăn tốt hơn.",
+   "en": "Strong family relationships help people cope better with hard times.",
+   "ipa": "/strɔŋ ˈfæməli riˈleɪʃənˌʃɪps hɛlp ˈpipəl koʊp ˈbɛtər wɪθ hɑrd taɪmz/",
+   "am": "/audio/C1000/C1000_08-5-10.mp3",
+   "bang": 5
+  }
+ ]
+}

@@ -1,0 +1,2477 @@
+[
+ {
+  "id": "c1000-01-1",
+  "ListenList": [],
+  "typeSets": [
+   "A1"
+  ],
+  "SEO": {
+   "seo": {
+    "metaTitle": "Bảng 1 · Xương và cơ",
+    "metaDescription": "1000 câu: nghe tiếng Việt, nói tiếng Anh",
+    "keywords": [
+     "1000 câu tiếng Anh"
+    ]
+   }
+  },
+  "HDTB": {
+   "IF": {
+    "IFname": "Bảng 1 · Xương và cơ",
+    "IFdes": "Bài 1 · Cơ thể người & sức khoẻ",
+    "IF-audiocode": "C1000_01-1"
+   },
+   "HD": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 1 · Xương và cơ",
+     "HD-03": "Bài 1 · Cơ thể người & sức khoẻ",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Cơ thể người trưởng thành có hai trăm linh sáu chiếc xương.",
+     "HD-03": "An adult human body has two hundred and six bones.",
+     "HD-04": "/ən ˈædəlt ˈjumən ˈbɑdi həz tu ˈhənərd ənd sɪks boʊnz/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Em bé sinh ra có nhiều xương hơn người lớn.",
+     "HD-03": "Babies are born with more bones than adults have.",
+     "HD-04": "/ˈbeɪbiz ər bɔrn wɪθ mɔr boʊnz ðən ˈædəlts hæv/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Xương đùi là xương dài nhất trong cơ thể người.",
+     "HD-03": "The thigh bone is the longest bone in the human body.",
+     "HD-04": "/ðə θaɪ boʊn ɪz ðə ˈlɔŋgɪst boʊn ɪn ðə ˈjumən ˈbɑdi/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Xương nhỏ nhất trong cơ thể nằm bên trong tai.",
+     "HD-03": "The smallest bone in the body is found inside the ear.",
+     "HD-04": "/ðə ˈsmɔləst boʊn ɪn ðə ˈbɑdi ɪz faʊnd ˌɪnˈsaɪd ðə ɪr/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Hộp sọ bảo vệ não khỏi bị tổn thương.",
+     "HD-03": "The skull protects the brain from injury.",
+     "HD-04": "/ðə skəl prəˈtɛkts ðə breɪn frəm ˈɪnʤəri/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Khớp là nơi hai xương gặp nhau.",
+     "HD-03": "Joints are the places where two bones meet.",
+     "HD-04": "/ʤɔɪnts ər ðə ˈpleɪsɪz wɛr tu boʊnz mit/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Cơ thể người có hơn sáu trăm cơ.",
+     "HD-03": "The human body has more than six hundred muscles.",
+     "HD-04": "/ðə ˈjumən ˈbɑdi həz mɔr ðən sɪks ˈhənərd ˈməsəlz/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Cơ làm xương chuyển động bằng cách kéo, không bao giờ bằng cách đẩy.",
+     "HD-03": "Muscles move our bones by pulling, never by pushing.",
+     "HD-04": "/ˈməsəlz muv ɑr boʊnz baɪ ˈpʊlɪŋ, ˈnɛvər baɪ ˈpʊʃɪŋ/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Canxi và vitamin D giúp xương của chúng ta chắc khỏe.",
+     "HD-03": "Calcium and vitamin D help keep our bones strong.",
+     "HD-04": "/ˈkælsiəm ənd ˈvaɪtəmən di hɛlp kip ɑr boʊnz strɔŋ/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Tập thể dục đều đặn làm cả cơ và xương khỏe hơn.",
+     "HD-03": "Regular exercise makes both muscles and bones stronger.",
+     "HD-04": "/ˈrɛgjələr ˈɛksərˌsaɪz meɪks boʊθ ˈməsəlz ənd boʊnz ˈstrɔŋgər/"
+    }
+   ],
+   "TB": [],
+   "TV": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 1 · Xương và cơ",
+     "HD-03": "Bài 1 · Cơ thể người & sức khoẻ",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Cơ thể người trưởng thành có hai trăm linh sáu chiếc xương.",
+     "HD-03": "An adult human body has two hundred and six bones.",
+     "HD-04": "/ən ˈædəlt ˈjumən ˈbɑdi həz tu ˈhənərd ənd sɪks boʊnz/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Em bé sinh ra có nhiều xương hơn người lớn.",
+     "HD-03": "Babies are born with more bones than adults have.",
+     "HD-04": "/ˈbeɪbiz ər bɔrn wɪθ mɔr boʊnz ðən ˈædəlts hæv/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Xương đùi là xương dài nhất trong cơ thể người.",
+     "HD-03": "The thigh bone is the longest bone in the human body.",
+     "HD-04": "/ðə θaɪ boʊn ɪz ðə ˈlɔŋgɪst boʊn ɪn ðə ˈjumən ˈbɑdi/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Xương nhỏ nhất trong cơ thể nằm bên trong tai.",
+     "HD-03": "The smallest bone in the body is found inside the ear.",
+     "HD-04": "/ðə ˈsmɔləst boʊn ɪn ðə ˈbɑdi ɪz faʊnd ˌɪnˈsaɪd ðə ɪr/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Hộp sọ bảo vệ não khỏi bị tổn thương.",
+     "HD-03": "The skull protects the brain from injury.",
+     "HD-04": "/ðə skəl prəˈtɛkts ðə breɪn frəm ˈɪnʤəri/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Khớp là nơi hai xương gặp nhau.",
+     "HD-03": "Joints are the places where two bones meet.",
+     "HD-04": "/ʤɔɪnts ər ðə ˈpleɪsɪz wɛr tu boʊnz mit/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Cơ thể người có hơn sáu trăm cơ.",
+     "HD-03": "The human body has more than six hundred muscles.",
+     "HD-04": "/ðə ˈjumən ˈbɑdi həz mɔr ðən sɪks ˈhənərd ˈməsəlz/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Cơ làm xương chuyển động bằng cách kéo, không bao giờ bằng cách đẩy.",
+     "HD-03": "Muscles move our bones by pulling, never by pushing.",
+     "HD-04": "/ˈməsəlz muv ɑr boʊnz baɪ ˈpʊlɪŋ, ˈnɛvər baɪ ˈpʊʃɪŋ/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Canxi và vitamin D giúp xương của chúng ta chắc khỏe.",
+     "HD-03": "Calcium and vitamin D help keep our bones strong.",
+     "HD-04": "/ˈkælsiəm ənd ˈvaɪtəmən di hɛlp kip ɑr boʊnz strɔŋ/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Tập thể dục đều đặn làm cả cơ và xương khỏe hơn.",
+     "HD-03": "Regular exercise makes both muscles and bones stronger.",
+     "HD-04": "/ˈrɛgjələr ˈɛksərˌsaɪz meɪks boʊθ ˈməsəlz ənd boʊnz ˈstrɔŋgər/"
+    }
+   ],
+   "IPA": []
+  },
+  "charactor": [
+   {
+    "type": "A1",
+    "fsp": "Cơ thể người trưởng thành có hai trăm linh sáu chiếc xương.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Trúc Ly",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "An adult human body has two hundred and six bones."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Cơ thể người trưởng thành có hai trăm linh sáu chiếc xương.",
+      "id": "C1000_01-1-01"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Em bé sinh ra có nhiều xương hơn người lớn.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Minh Triết",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Babies are born with more bones than adults have."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Em bé sinh ra có nhiều xương hơn người lớn.",
+      "id": "C1000_01-1-02"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Xương đùi là xương dài nhất trong cơ thể người.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Thiện Minh",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "The thigh bone is the longest bone in the human body."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Xương đùi là xương dài nhất trong cơ thể người.",
+      "id": "C1000_01-1-03"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Xương nhỏ nhất trong cơ thể nằm bên trong tai.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Thùy Dung",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "The smallest bone in the body is found inside the ear."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Xương nhỏ nhất trong cơ thể nằm bên trong tai.",
+      "id": "C1000_01-1-04"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Hộp sọ bảo vệ não khỏi bị tổn thương.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Mai Anh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "The skull protects the brain from injury."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Hộp sọ bảo vệ não khỏi bị tổn thương.",
+      "id": "C1000_01-1-05"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Khớp là nơi hai xương gặp nhau.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Thái Sơn",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Joints are the places where two bones meet."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Khớp là nơi hai xương gặp nhau.",
+      "id": "C1000_01-1-06"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Cơ thể người có hơn sáu trăm cơ.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Hải Đăng",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "The human body has more than six hundred muscles."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Cơ thể người có hơn sáu trăm cơ.",
+      "id": "C1000_01-1-07"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Cơ làm xương chuyển động bằng cách kéo, không bao giờ bằng cách đẩy.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Thục Đoan",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Muscles move our bones by pulling, never by pushing."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Cơ làm xương chuyển động bằng cách kéo, không bao giờ bằng cách đẩy.",
+      "id": "C1000_01-1-08"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Canxi và vitamin D giúp xương của chúng ta chắc khỏe.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Ngọc Huyền",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Calcium and vitamin D help keep our bones strong."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Canxi và vitamin D giúp xương của chúng ta chắc khỏe.",
+      "id": "C1000_01-1-09"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Tập thể dục đều đặn làm cả cơ và xương khỏe hơn.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Đức Trí",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Regular exercise makes both muscles and bones stronger."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Tập thể dục đều đặn làm cả cơ và xương khỏe hơn.",
+      "id": "C1000_01-1-10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c1000-01-2",
+  "ListenList": [],
+  "typeSets": [
+   "A1"
+  ],
+  "SEO": {
+   "seo": {
+    "metaTitle": "Bảng 2 · Tim, máu và hơi thở",
+    "metaDescription": "1000 câu: nghe tiếng Việt, nói tiếng Anh",
+    "keywords": [
+     "1000 câu tiếng Anh"
+    ]
+   }
+  },
+  "HDTB": {
+   "IF": {
+    "IFname": "Bảng 2 · Tim, máu và hơi thở",
+    "IFdes": "Bài 1 · Cơ thể người & sức khoẻ",
+    "IF-audiocode": "C1000_01-2"
+   },
+   "HD": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 2 · Tim, máu và hơi thở",
+     "HD-03": "Bài 1 · Cơ thể người & sức khoẻ",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Tim bơm máu đến mọi bộ phận của cơ thể.",
+     "HD-03": "The heart pumps blood to every part of the body.",
+     "HD-04": "/ðə hɑrt pəmps bləd tɪ ˈɛvəri pɑrt əv ðə ˈbɑdi/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Khi nghỉ ngơi, tim người lớn đập từ sáu mươi đến một trăm lần mỗi phút.",
+     "HD-03": "At rest, an adult heart beats sixty to one hundred times a minute.",
+     "HD-04": "/æt rɛst, ən ˈædəlt hɑrt bits ˈsɪksti tɪ wən ˈhənərd taɪmz ə ˈmɪnət/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Cơ thể người lớn chứa khoảng năm lít máu.",
+     "HD-03": "An adult body contains about five liters of blood.",
+     "HD-04": "/ən ˈædəlt ˈbɑdi kənˈteɪnz əˈbaʊt faɪv ˈlitərz əv bləd/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Động mạch đưa máu đi khỏi tim.",
+     "HD-03": "Arteries carry blood away from the heart.",
+     "HD-04": "/ˈɑrtəriz ˈkɛri bləd əˈweɪ frəm ðə hɑrt/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Tĩnh mạch đưa máu trở về tim.",
+     "HD-03": "Veins carry blood back to the heart.",
+     "HD-04": "/veɪnz ˈkɛri bləd bæk tɪ ðə hɑrt/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Hồng cầu mang oxy từ phổi đến phần còn lại của cơ thể.",
+     "HD-03": "Red blood cells carry oxygen from the lungs to the rest of the body.",
+     "HD-04": "/rɛd bləd sɛlz ˈkɛri ˈɑksɪʤən frəm ðə ləŋz tɪ ðə rɛst əv ðə ˈbɑdi/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Bạch cầu giúp cơ thể chống lại nhiễm trùng.",
+     "HD-03": "White blood cells help the body fight infections.",
+     "HD-04": "/waɪt bləd sɛlz hɛlp ðə ˈbɑdi faɪt ˌɪnˈfɛkʃənz/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Tiểu cầu giúp máu đông lại khi chúng ta bị đứt tay.",
+     "HD-03": "Platelets help the blood to clot when we get a cut.",
+     "HD-04": "/ˈpleɪtləts hɛlp ðə bləd tɪ klɑt wɪn wi gɪt ə kət/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Khi hít vào, phổi của chúng ta nhận oxy.",
+     "HD-03": "When we breathe in, our lungs take in oxygen.",
+     "HD-04": "/wɪn wi brið ɪn, ɑr ləŋz teɪk ɪn ˈɑksɪʤən/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Khi thở ra, chúng ta thải ra khí cacbonic.",
+     "HD-03": "When we breathe out, we release carbon dioxide.",
+     "HD-04": "/wɪn wi brið aʊt, wi riˈlis ˈkɑrbən daɪˈɑkˌsaɪd/"
+    }
+   ],
+   "TB": [],
+   "TV": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 2 · Tim, máu và hơi thở",
+     "HD-03": "Bài 1 · Cơ thể người & sức khoẻ",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Tim bơm máu đến mọi bộ phận của cơ thể.",
+     "HD-03": "The heart pumps blood to every part of the body.",
+     "HD-04": "/ðə hɑrt pəmps bləd tɪ ˈɛvəri pɑrt əv ðə ˈbɑdi/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Khi nghỉ ngơi, tim người lớn đập từ sáu mươi đến một trăm lần mỗi phút.",
+     "HD-03": "At rest, an adult heart beats sixty to one hundred times a minute.",
+     "HD-04": "/æt rɛst, ən ˈædəlt hɑrt bits ˈsɪksti tɪ wən ˈhənərd taɪmz ə ˈmɪnət/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Cơ thể người lớn chứa khoảng năm lít máu.",
+     "HD-03": "An adult body contains about five liters of blood.",
+     "HD-04": "/ən ˈædəlt ˈbɑdi kənˈteɪnz əˈbaʊt faɪv ˈlitərz əv bləd/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Động mạch đưa máu đi khỏi tim.",
+     "HD-03": "Arteries carry blood away from the heart.",
+     "HD-04": "/ˈɑrtəriz ˈkɛri bləd əˈweɪ frəm ðə hɑrt/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Tĩnh mạch đưa máu trở về tim.",
+     "HD-03": "Veins carry blood back to the heart.",
+     "HD-04": "/veɪnz ˈkɛri bləd bæk tɪ ðə hɑrt/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Hồng cầu mang oxy từ phổi đến phần còn lại của cơ thể.",
+     "HD-03": "Red blood cells carry oxygen from the lungs to the rest of the body.",
+     "HD-04": "/rɛd bləd sɛlz ˈkɛri ˈɑksɪʤən frəm ðə ləŋz tɪ ðə rɛst əv ðə ˈbɑdi/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Bạch cầu giúp cơ thể chống lại nhiễm trùng.",
+     "HD-03": "White blood cells help the body fight infections.",
+     "HD-04": "/waɪt bləd sɛlz hɛlp ðə ˈbɑdi faɪt ˌɪnˈfɛkʃənz/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Tiểu cầu giúp máu đông lại khi chúng ta bị đứt tay.",
+     "HD-03": "Platelets help the blood to clot when we get a cut.",
+     "HD-04": "/ˈpleɪtləts hɛlp ðə bləd tɪ klɑt wɪn wi gɪt ə kət/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Khi hít vào, phổi của chúng ta nhận oxy.",
+     "HD-03": "When we breathe in, our lungs take in oxygen.",
+     "HD-04": "/wɪn wi brið ɪn, ɑr ləŋz teɪk ɪn ˈɑksɪʤən/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Khi thở ra, chúng ta thải ra khí cacbonic.",
+     "HD-03": "When we breathe out, we release carbon dioxide.",
+     "HD-04": "/wɪn wi brið aʊt, wi riˈlis ˈkɑrbən daɪˈɑkˌsaɪd/"
+    }
+   ],
+   "IPA": []
+  },
+  "charactor": [
+   {
+    "type": "A1",
+    "fsp": "Tim bơm máu đến mọi bộ phận của cơ thể.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Thiền Tâm Đức",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "The heart pumps blood to every part of the body."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Tim bơm máu đến mọi bộ phận của cơ thể.",
+      "id": "C1000_01-2-01"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Khi nghỉ ngơi, tim người lớn đập từ sáu mươi đến một trăm lần mỗi phút.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Mỹ Duyên",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "At rest, an adult heart beats sixty to one hundred times a minute."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Khi nghỉ ngơi, tim người lớn đập từ sáu mươi đến một trăm lần mỗi phút.",
+      "id": "C1000_01-2-02"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Cơ thể người lớn chứa khoảng năm lít máu.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Ngọc Linh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "An adult body contains about five liters of blood."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Cơ thể người lớn chứa khoảng năm lít máu.",
+      "id": "C1000_01-2-03"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Động mạch đưa máu đi khỏi tim.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Adam",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Arteries carry blood away from the heart."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Động mạch đưa máu đi khỏi tim.",
+      "id": "C1000_01-2-04"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Tĩnh mạch đưa máu trở về tim.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Minh Đức",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Veins carry blood back to the heart."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Tĩnh mạch đưa máu trở về tim.",
+      "id": "C1000_01-2-05"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Hồng cầu mang oxy từ phổi đến phần còn lại của cơ thể.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Kim Thanh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Red blood cells carry oxygen from the lungs to the rest of the body."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Hồng cầu mang oxy từ phổi đến phần còn lại của cơ thể.",
+      "id": "C1000_01-2-06"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Bạch cầu giúp cơ thể chống lại nhiễm trùng.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Đoan Trang",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "White blood cells help the body fight infections."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Bạch cầu giúp cơ thể chống lại nhiễm trùng.",
+      "id": "C1000_01-2-07"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Tiểu cầu giúp máu đông lại khi chúng ta bị đứt tay.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Minh Triết",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Platelets help the blood to clot when we get a cut."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Tiểu cầu giúp máu đông lại khi chúng ta bị đứt tay.",
+      "id": "C1000_01-2-08"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Khi hít vào, phổi của chúng ta nhận oxy.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Phạm Tuyên",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "When we breathe in, our lungs take in oxygen."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Khi hít vào, phổi của chúng ta nhận oxy.",
+      "id": "C1000_01-2-09"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Khi thở ra, chúng ta thải ra khí cacbonic.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Thùy Dung",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "When we breathe out, we release carbon dioxide."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Khi thở ra, chúng ta thải ra khí cacbonic.",
+      "id": "C1000_01-2-10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c1000-01-3",
+  "ListenList": [],
+  "typeSets": [
+   "A1"
+  ],
+  "SEO": {
+   "seo": {
+    "metaTitle": "Bảng 3 · Não và giác quan",
+    "metaDescription": "1000 câu: nghe tiếng Việt, nói tiếng Anh",
+    "keywords": [
+     "1000 câu tiếng Anh"
+    ]
+   }
+  },
+  "HDTB": {
+   "IF": {
+    "IFname": "Bảng 3 · Não và giác quan",
+    "IFdes": "Bài 1 · Cơ thể người & sức khoẻ",
+    "IF-audiocode": "C1000_01-3"
+   },
+   "HD": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 3 · Não và giác quan",
+     "HD-03": "Bài 1 · Cơ thể người & sức khoẻ",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Não điều khiển suy nghĩ, cảm xúc và cử động của chúng ta.",
+     "HD-03": "The brain controls our thoughts, feelings and movements.",
+     "HD-04": "/ðə breɪn kənˈtroʊlz ɑr θɔts, ˈfilɪŋz ənd ˈmuvmənts/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Não gửi tín hiệu đến cơ thể qua các dây thần kinh.",
+     "HD-03": "The brain sends signals to the body through nerves.",
+     "HD-04": "/ðə breɪn sɛndz ˈsɪgnəlz tɪ ðə ˈbɑdi θru nərvz/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Tủy sống nối não với phần còn lại của cơ thể.",
+     "HD-03": "The spinal cord connects the brain to the rest of the body.",
+     "HD-04": "/ðə ˈspaɪnəl kɔrd kəˈnɛkts ðə breɪn tɪ ðə rɛst əv ðə ˈbɑdi/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Con người có năm giác quan chính, trong đó có thị giác, thính giác và xúc giác.",
+     "HD-03": "Humans have five main senses, including sight, hearing and touch.",
+     "HD-04": "/ˈjumənz hæv faɪv meɪn ˈsɛnsɪz, ˌɪnˈkludɪŋ saɪt, ˈhirɪŋ ənd təʧ/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Mắt gửi hình ảnh đến não qua dây thần kinh thị giác.",
+     "HD-03": "The eyes send images to the brain through the optic nerve.",
+     "HD-04": "/ðə aɪz sɛnd ˈɪmɪʤɪz tɪ ðə breɪn θru ðə ˈɑptɪk nərv/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Tai giúp chúng ta nghe và cũng giúp giữ thăng bằng.",
+     "HD-03": "Our ears help us hear and also keep our balance.",
+     "HD-04": "/ɑr ɪrz hɛlp ˈjuˈɛs hir ənd ˈɔlsoʊ kip ɑr ˈbæləns/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Phần lớn hương vị của thức ăn thực ra đến từ khứu giác.",
+     "HD-03": "Much of the flavor of food actually comes from our sense of smell.",
+     "HD-04": "/məʧ əv ðə ˈfleɪvər əv fud ˈæˌkʧuəli kəmz frəm ɑr sɛns əv smɛl/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Da chứa các đầu dây thần kinh cảm nhận nóng, lạnh và đau.",
+     "HD-03": "Skin contains nerve endings that sense heat, cold and pain.",
+     "HD-04": "/skɪn kənˈteɪnz nərv ˈɛndɪŋz ðət sɛns hit, koʊld ənd peɪn/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Mắt cần vài phút để thích nghi với bóng tối.",
+     "HD-03": "Our eyes need several minutes to adjust to the dark.",
+     "HD-04": "/ɑr aɪz nid ˈsɛvərəl ˈmɪnəts tɪ əˈʤəst tɪ ðə dɑrk/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Tiếng ồn lớn trong thời gian dài có thể làm hỏng thính lực vĩnh viễn.",
+     "HD-03": "Loud noise over a long time can permanently damage hearing.",
+     "HD-04": "/laʊd nɔɪz ˈoʊvər ə lɔŋ taɪm kən ˈpərmɑˌnɛnˌtli ˈdæmɪʤ ˈhirɪŋ/"
+    }
+   ],
+   "TB": [],
+   "TV": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 3 · Não và giác quan",
+     "HD-03": "Bài 1 · Cơ thể người & sức khoẻ",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Não điều khiển suy nghĩ, cảm xúc và cử động của chúng ta.",
+     "HD-03": "The brain controls our thoughts, feelings and movements.",
+     "HD-04": "/ðə breɪn kənˈtroʊlz ɑr θɔts, ˈfilɪŋz ənd ˈmuvmənts/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Não gửi tín hiệu đến cơ thể qua các dây thần kinh.",
+     "HD-03": "The brain sends signals to the body through nerves.",
+     "HD-04": "/ðə breɪn sɛndz ˈsɪgnəlz tɪ ðə ˈbɑdi θru nərvz/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Tủy sống nối não với phần còn lại của cơ thể.",
+     "HD-03": "The spinal cord connects the brain to the rest of the body.",
+     "HD-04": "/ðə ˈspaɪnəl kɔrd kəˈnɛkts ðə breɪn tɪ ðə rɛst əv ðə ˈbɑdi/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Con người có năm giác quan chính, trong đó có thị giác, thính giác và xúc giác.",
+     "HD-03": "Humans have five main senses, including sight, hearing and touch.",
+     "HD-04": "/ˈjumənz hæv faɪv meɪn ˈsɛnsɪz, ˌɪnˈkludɪŋ saɪt, ˈhirɪŋ ənd təʧ/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Mắt gửi hình ảnh đến não qua dây thần kinh thị giác.",
+     "HD-03": "The eyes send images to the brain through the optic nerve.",
+     "HD-04": "/ðə aɪz sɛnd ˈɪmɪʤɪz tɪ ðə breɪn θru ðə ˈɑptɪk nərv/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Tai giúp chúng ta nghe và cũng giúp giữ thăng bằng.",
+     "HD-03": "Our ears help us hear and also keep our balance.",
+     "HD-04": "/ɑr ɪrz hɛlp ˈjuˈɛs hir ənd ˈɔlsoʊ kip ɑr ˈbæləns/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Phần lớn hương vị của thức ăn thực ra đến từ khứu giác.",
+     "HD-03": "Much of the flavor of food actually comes from our sense of smell.",
+     "HD-04": "/məʧ əv ðə ˈfleɪvər əv fud ˈæˌkʧuəli kəmz frəm ɑr sɛns əv smɛl/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Da chứa các đầu dây thần kinh cảm nhận nóng, lạnh và đau.",
+     "HD-03": "Skin contains nerve endings that sense heat, cold and pain.",
+     "HD-04": "/skɪn kənˈteɪnz nərv ˈɛndɪŋz ðət sɛns hit, koʊld ənd peɪn/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Mắt cần vài phút để thích nghi với bóng tối.",
+     "HD-03": "Our eyes need several minutes to adjust to the dark.",
+     "HD-04": "/ɑr aɪz nid ˈsɛvərəl ˈmɪnəts tɪ əˈʤəst tɪ ðə dɑrk/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Tiếng ồn lớn trong thời gian dài có thể làm hỏng thính lực vĩnh viễn.",
+     "HD-03": "Loud noise over a long time can permanently damage hearing.",
+     "HD-04": "/laʊd nɔɪz ˈoʊvər ə lɔŋ taɪm kən ˈpərmɑˌnɛnˌtli ˈdæmɪʤ ˈhirɪŋ/"
+    }
+   ],
+   "IPA": []
+  },
+  "charactor": [
+   {
+    "type": "A1",
+    "fsp": "Não điều khiển suy nghĩ, cảm xúc và cử động của chúng ta.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Quỳnh Anh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "The brain controls our thoughts, feelings and movements."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Não điều khiển suy nghĩ, cảm xúc và cử động của chúng ta.",
+      "id": "C1000_01-3-01"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Não gửi tín hiệu đến cơ thể qua các dây thần kinh.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Thái Sơn",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "The brain sends signals to the body through nerves."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Não gửi tín hiệu đến cơ thể qua các dây thần kinh.",
+      "id": "C1000_01-3-02"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Tủy sống nối não với phần còn lại của cơ thể.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Xuân Vĩnh",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "The spinal cord connects the brain to the rest of the body."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Tủy sống nối não với phần còn lại của cơ thể.",
+      "id": "C1000_01-3-03"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Con người có năm giác quan chính, trong đó có thị giác, thính giác và xúc giác.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Thục Đoan",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Humans have five main senses, including sight, hearing and touch."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Con người có năm giác quan chính, trong đó có thị giác, thính giác và xúc giác.",
+      "id": "C1000_01-3-04"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Mắt gửi hình ảnh đến não qua dây thần kinh thị giác.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Trúc Ly",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "The eyes send images to the brain through the optic nerve."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Mắt gửi hình ảnh đến não qua dây thần kinh thị giác.",
+      "id": "C1000_01-3-05"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Tai giúp chúng ta nghe và cũng giúp giữ thăng bằng.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Đức Trí",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Our ears help us hear and also keep our balance."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Tai giúp chúng ta nghe và cũng giúp giữ thăng bằng.",
+      "id": "C1000_01-3-06"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Phần lớn hương vị của thức ăn thực ra đến từ khứu giác.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Thanh Bình",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Much of the flavor of food actually comes from our sense of smell."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Phần lớn hương vị của thức ăn thực ra đến từ khứu giác.",
+      "id": "C1000_01-3-07"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Da chứa các đầu dây thần kinh cảm nhận nóng, lạnh và đau.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Mỹ Duyên",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Skin contains nerve endings that sense heat, cold and pain."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Da chứa các đầu dây thần kinh cảm nhận nóng, lạnh và đau.",
+      "id": "C1000_01-3-08"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Mắt cần vài phút để thích nghi với bóng tối.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Mai Anh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Our eyes need several minutes to adjust to the dark."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Mắt cần vài phút để thích nghi với bóng tối.",
+      "id": "C1000_01-3-09"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Tiếng ồn lớn trong thời gian dài có thể làm hỏng thính lực vĩnh viễn.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Adam",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Loud noise over a long time can permanently damage hearing."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Tiếng ồn lớn trong thời gian dài có thể làm hỏng thính lực vĩnh viễn.",
+      "id": "C1000_01-3-10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c1000-01-4",
+  "ListenList": [],
+  "typeSets": [
+   "A1"
+  ],
+  "SEO": {
+   "seo": {
+    "metaTitle": "Bảng 4 · Tiêu hóa và các cơ quan",
+    "metaDescription": "1000 câu: nghe tiếng Việt, nói tiếng Anh",
+    "keywords": [
+     "1000 câu tiếng Anh"
+    ]
+   }
+  },
+  "HDTB": {
+   "IF": {
+    "IFname": "Bảng 4 · Tiêu hóa và các cơ quan",
+    "IFdes": "Bài 1 · Cơ thể người & sức khoẻ",
+    "IF-audiocode": "C1000_01-4"
+   },
+   "HD": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 4 · Tiêu hóa và các cơ quan",
+     "HD-03": "Bài 1 · Cơ thể người & sức khoẻ",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Quá trình tiêu hóa bắt đầu trong miệng khi chúng ta nhai thức ăn.",
+     "HD-03": "Digestion begins in the mouth when we chew food.",
+     "HD-04": "/daɪˈʤɛsʧən bɪˈgɪnz ɪn ðə maʊθ wɪn wi ʧu fud/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Nước bọt bắt đầu phân giải thức ăn trước khi chúng ta nuốt.",
+     "HD-03": "Saliva starts breaking down food before we swallow it.",
+     "HD-04": "/səˈlaɪvə stɑrts ˈbreɪkɪŋ daʊn fud ˌbiˈfɔr wi ˈswɔloʊ ɪt/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Dạ dày dùng axit mạnh để phân giải thức ăn.",
+     "HD-03": "The stomach uses strong acid to break down food.",
+     "HD-04": "/ðə ˈstəmək ˈjuzɪz strɔŋ ˈæsəd tɪ breɪk daʊn fud/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Phần lớn chất dinh dưỡng được hấp thụ ở ruột non.",
+     "HD-03": "Most nutrients are absorbed in the small intestine.",
+     "HD-04": "/moʊst ˈnutriənts ər əbˈzɔrbd ɪn ðə smɔl ˌɪnˈtɛˌstaɪn/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Ruột già hấp thụ nước từ chất thải còn lại.",
+     "HD-03": "The large intestine absorbs water from the remaining waste.",
+     "HD-04": "/ðə lɑrʤ ˌɪnˈtɛˌstaɪn əbˈzɔrbz ˈwɔtər frəm ðə rɪˈmeɪnɪŋ weɪst/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Gan loại bỏ các chất độc hại khỏi máu.",
+     "HD-03": "The liver removes harmful substances from the blood.",
+     "HD-04": "/ðə ˈlɪvər riˈmuvz ˈhɑrmfəl ˈsəbstənsɪz frəm ðə bləd/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Thận lọc máu và tạo ra nước tiểu.",
+     "HD-03": "The kidneys filter blood and produce urine.",
+     "HD-04": "/ðə ˈkɪdniz ˈfɪltər bləd ənd ˈproʊdus ˈjʊrən/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Phần lớn mọi người có hai quả thận nhưng có thể sống với một quả.",
+     "HD-03": "Most people have two kidneys but can live with one.",
+     "HD-04": "/moʊst ˈpipəl hæv tu ˈkɪdniz bət kən lɪv wɪθ wən/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Da là cơ quan lớn nhất của cơ thể người.",
+     "HD-03": "The skin is the largest organ of the human body.",
+     "HD-04": "/ðə skɪn ɪz ðə ˈlɑrʤəst ˈɔrgən əv ðə ˈjumən ˈbɑdi/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Khoảng sáu mươi phần trăm cơ thể người lớn là nước.",
+     "HD-03": "About sixty percent of an adult body is water.",
+     "HD-04": "/əˈbaʊt ˈsɪksti pərˈsɛnt əv ən ˈædəlt ˈbɑdi ɪz ˈwɔtər/"
+    }
+   ],
+   "TB": [],
+   "TV": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 4 · Tiêu hóa và các cơ quan",
+     "HD-03": "Bài 1 · Cơ thể người & sức khoẻ",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Quá trình tiêu hóa bắt đầu trong miệng khi chúng ta nhai thức ăn.",
+     "HD-03": "Digestion begins in the mouth when we chew food.",
+     "HD-04": "/daɪˈʤɛsʧən bɪˈgɪnz ɪn ðə maʊθ wɪn wi ʧu fud/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Nước bọt bắt đầu phân giải thức ăn trước khi chúng ta nuốt.",
+     "HD-03": "Saliva starts breaking down food before we swallow it.",
+     "HD-04": "/səˈlaɪvə stɑrts ˈbreɪkɪŋ daʊn fud ˌbiˈfɔr wi ˈswɔloʊ ɪt/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Dạ dày dùng axit mạnh để phân giải thức ăn.",
+     "HD-03": "The stomach uses strong acid to break down food.",
+     "HD-04": "/ðə ˈstəmək ˈjuzɪz strɔŋ ˈæsəd tɪ breɪk daʊn fud/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Phần lớn chất dinh dưỡng được hấp thụ ở ruột non.",
+     "HD-03": "Most nutrients are absorbed in the small intestine.",
+     "HD-04": "/moʊst ˈnutriənts ər əbˈzɔrbd ɪn ðə smɔl ˌɪnˈtɛˌstaɪn/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Ruột già hấp thụ nước từ chất thải còn lại.",
+     "HD-03": "The large intestine absorbs water from the remaining waste.",
+     "HD-04": "/ðə lɑrʤ ˌɪnˈtɛˌstaɪn əbˈzɔrbz ˈwɔtər frəm ðə rɪˈmeɪnɪŋ weɪst/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Gan loại bỏ các chất độc hại khỏi máu.",
+     "HD-03": "The liver removes harmful substances from the blood.",
+     "HD-04": "/ðə ˈlɪvər riˈmuvz ˈhɑrmfəl ˈsəbstənsɪz frəm ðə bləd/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Thận lọc máu và tạo ra nước tiểu.",
+     "HD-03": "The kidneys filter blood and produce urine.",
+     "HD-04": "/ðə ˈkɪdniz ˈfɪltər bləd ənd ˈproʊdus ˈjʊrən/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Phần lớn mọi người có hai quả thận nhưng có thể sống với một quả.",
+     "HD-03": "Most people have two kidneys but can live with one.",
+     "HD-04": "/moʊst ˈpipəl hæv tu ˈkɪdniz bət kən lɪv wɪθ wən/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Da là cơ quan lớn nhất của cơ thể người.",
+     "HD-03": "The skin is the largest organ of the human body.",
+     "HD-04": "/ðə skɪn ɪz ðə ˈlɑrʤəst ˈɔrgən əv ðə ˈjumən ˈbɑdi/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Khoảng sáu mươi phần trăm cơ thể người lớn là nước.",
+     "HD-03": "About sixty percent of an adult body is water.",
+     "HD-04": "/əˈbaʊt ˈsɪksti pərˈsɛnt əv ən ˈædəlt ˈbɑdi ɪz ˈwɔtər/"
+    }
+   ],
+   "IPA": []
+  },
+  "charactor": [
+   {
+    "type": "A1",
+    "fsp": "Quá trình tiêu hóa bắt đầu trong miệng khi chúng ta nhai thức ăn.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Quốc Tuấn",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Digestion begins in the mouth when we chew food."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Quá trình tiêu hóa bắt đầu trong miệng khi chúng ta nhai thức ăn.",
+      "id": "C1000_01-4-01"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Nước bọt bắt đầu phân giải thức ăn trước khi chúng ta nuốt.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Kim Thanh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Saliva starts breaking down food before we swallow it."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Nước bọt bắt đầu phân giải thức ăn trước khi chúng ta nuốt.",
+      "id": "C1000_01-4-02"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Dạ dày dùng axit mạnh để phân giải thức ăn.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Ngọc Huyền",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "The stomach uses strong acid to break down food."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Dạ dày dùng axit mạnh để phân giải thức ăn.",
+      "id": "C1000_01-4-03"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Phần lớn chất dinh dưỡng được hấp thụ ở ruột non.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Minh Triết",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Most nutrients are absorbed in the small intestine."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Phần lớn chất dinh dưỡng được hấp thụ ở ruột non.",
+      "id": "C1000_01-4-04"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Ruột già hấp thụ nước từ chất thải còn lại.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Thiện Minh",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "The large intestine absorbs water from the remaining waste."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Ruột già hấp thụ nước từ chất thải còn lại.",
+      "id": "C1000_01-4-05"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Gan loại bỏ các chất độc hại khỏi máu.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Thùy Dung",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "The liver removes harmful substances from the blood."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Gan loại bỏ các chất độc hại khỏi máu.",
+      "id": "C1000_01-4-06"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Thận lọc máu và tạo ra nước tiểu.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Ngọc Linh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "The kidneys filter blood and produce urine."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Thận lọc máu và tạo ra nước tiểu.",
+      "id": "C1000_01-4-07"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Phần lớn mọi người có hai quả thận nhưng có thể sống với một quả.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Thái Sơn",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Most people have two kidneys but can live with one."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Phần lớn mọi người có hai quả thận nhưng có thể sống với một quả.",
+      "id": "C1000_01-4-08"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Da là cơ quan lớn nhất của cơ thể người.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Hải Đăng",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "The skin is the largest organ of the human body."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Da là cơ quan lớn nhất của cơ thể người.",
+      "id": "C1000_01-4-09"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Khoảng sáu mươi phần trăm cơ thể người lớn là nước.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Thục Đoan",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "About sixty percent of an adult body is water."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Khoảng sáu mươi phần trăm cơ thể người lớn là nước.",
+      "id": "C1000_01-4-10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c1000-01-5",
+  "ListenList": [],
+  "typeSets": [
+   "A1"
+  ],
+  "SEO": {
+   "seo": {
+    "metaTitle": "Bảng 5 · Thói quen sống khỏe",
+    "metaDescription": "1000 câu: nghe tiếng Việt, nói tiếng Anh",
+    "keywords": [
+     "1000 câu tiếng Anh"
+    ]
+   }
+  },
+  "HDTB": {
+   "IF": {
+    "IFname": "Bảng 5 · Thói quen sống khỏe",
+    "IFdes": "Bài 1 · Cơ thể người & sức khoẻ",
+    "IF-audiocode": "C1000_01-5"
+   },
+   "HD": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 5 · Thói quen sống khỏe",
+     "HD-03": "Bài 1 · Cơ thể người & sức khoẻ",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Thắt dây an toàn giúp giảm mạnh nguy cơ tử vong khi xảy ra tai nạn ô tô.",
+     "HD-03": "Wearing a seatbelt greatly lowers the risk of dying in a car crash.",
+     "HD-04": "/ˈwɛrɪŋ ə ˈsitˌbɛlt ˈgreɪtli loʊərz ðə rɪsk əv daɪɪŋ ɪn ə kɑr kræʃ/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Người lớn nên vận động ít nhất một trăm năm mươi phút mỗi tuần.",
+     "HD-03": "Adults should be active for at least one hundred fifty minutes a week.",
+     "HD-04": "/ˈædəlts ʃʊd bi ˈæktɪv fər æt list wən ˈhənərd ˈfɪfti ˈmɪnəts ə wik/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Rửa tay bằng xà phòng giúp ngăn ngừa lây lan bệnh tật.",
+     "HD-03": "Washing hands with soap helps prevent the spread of disease.",
+     "HD-04": "/ˈwɑʃɪŋ hænz wɪθ soʊp hɛlps prɪˈvɛnt ðə sprɛd əv dɪˈziz/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Vắc-xin huấn luyện hệ miễn dịch chống lại những bệnh cụ thể.",
+     "HD-03": "Vaccines train the immune system to fight specific diseases.",
+     "HD-04": "/ˌvækˈsinz treɪn ðə ˌɪmˈjun ˈsɪstəm tɪ faɪt spɪˈsɪfɪk dɪˈzizɪz/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Hút thuốc làm hại phổi và làm tăng mạnh nguy cơ ung thư.",
+     "HD-03": "Smoking damages the lungs and greatly increases the risk of cancer.",
+     "HD-04": "/ˈsmoʊkɪŋ ˈdæmɪʤɪz ðə ləŋz ənd ˈgreɪtli ˌɪnˈkrisɪz ðə rɪsk əv ˈkænsər/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Đánh răng hai lần mỗi ngày giúp ngăn ngừa sâu răng.",
+     "HD-03": "Brushing teeth twice a day helps prevent tooth decay.",
+     "HD-04": "/ˈbrəʃɪŋ tiθ twaɪs ə deɪ hɛlps prɪˈvɛnt tuθ dɪˈkeɪ/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Ngồi nhiều giờ liền không vận động có hại cho sức khỏe.",
+     "HD-03": "Sitting for long hours without moving is bad for health.",
+     "HD-04": "/ˈsɪtɪŋ fər lɔŋ aʊərz wɪˈθaʊt ˈmuvɪŋ ɪz bæd fər hɛlθ/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Phơi nắng quá nhiều có thể làm bỏng da và gây ung thư da.",
+     "HD-03": "Too much sun can burn the skin and cause skin cancer.",
+     "HD-04": "/tu məʧ sən kən bərn ðə skɪn ənd kɔz skɪn ˈkænsər/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Căng thẳng kéo dài có thể làm suy yếu hệ miễn dịch.",
+     "HD-03": "Long-term stress can weaken the immune system.",
+     "HD-04": "/lɔŋtərm strɛs kən ˈwikən ðə ˌɪmˈjun ˈsɪstəm/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Khám sức khỏe định kỳ giúp phát hiện bệnh sớm.",
+     "HD-03": "Regular health checks help find diseases early.",
+     "HD-04": "/ˈrɛgjələr hɛlθ ʧɛks hɛlp faɪnd dɪˈzizɪz ˈərli/"
+    }
+   ],
+   "TB": [],
+   "TV": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 5 · Thói quen sống khỏe",
+     "HD-03": "Bài 1 · Cơ thể người & sức khoẻ",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Thắt dây an toàn giúp giảm mạnh nguy cơ tử vong khi xảy ra tai nạn ô tô.",
+     "HD-03": "Wearing a seatbelt greatly lowers the risk of dying in a car crash.",
+     "HD-04": "/ˈwɛrɪŋ ə ˈsitˌbɛlt ˈgreɪtli loʊərz ðə rɪsk əv daɪɪŋ ɪn ə kɑr kræʃ/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Người lớn nên vận động ít nhất một trăm năm mươi phút mỗi tuần.",
+     "HD-03": "Adults should be active for at least one hundred fifty minutes a week.",
+     "HD-04": "/ˈædəlts ʃʊd bi ˈæktɪv fər æt list wən ˈhənərd ˈfɪfti ˈmɪnəts ə wik/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Rửa tay bằng xà phòng giúp ngăn ngừa lây lan bệnh tật.",
+     "HD-03": "Washing hands with soap helps prevent the spread of disease.",
+     "HD-04": "/ˈwɑʃɪŋ hænz wɪθ soʊp hɛlps prɪˈvɛnt ðə sprɛd əv dɪˈziz/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Vắc-xin huấn luyện hệ miễn dịch chống lại những bệnh cụ thể.",
+     "HD-03": "Vaccines train the immune system to fight specific diseases.",
+     "HD-04": "/ˌvækˈsinz treɪn ðə ˌɪmˈjun ˈsɪstəm tɪ faɪt spɪˈsɪfɪk dɪˈzizɪz/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Hút thuốc làm hại phổi và làm tăng mạnh nguy cơ ung thư.",
+     "HD-03": "Smoking damages the lungs and greatly increases the risk of cancer.",
+     "HD-04": "/ˈsmoʊkɪŋ ˈdæmɪʤɪz ðə ləŋz ənd ˈgreɪtli ˌɪnˈkrisɪz ðə rɪsk əv ˈkænsər/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Đánh răng hai lần mỗi ngày giúp ngăn ngừa sâu răng.",
+     "HD-03": "Brushing teeth twice a day helps prevent tooth decay.",
+     "HD-04": "/ˈbrəʃɪŋ tiθ twaɪs ə deɪ hɛlps prɪˈvɛnt tuθ dɪˈkeɪ/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Ngồi nhiều giờ liền không vận động có hại cho sức khỏe.",
+     "HD-03": "Sitting for long hours without moving is bad for health.",
+     "HD-04": "/ˈsɪtɪŋ fər lɔŋ aʊərz wɪˈθaʊt ˈmuvɪŋ ɪz bæd fər hɛlθ/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Phơi nắng quá nhiều có thể làm bỏng da và gây ung thư da.",
+     "HD-03": "Too much sun can burn the skin and cause skin cancer.",
+     "HD-04": "/tu məʧ sən kən bərn ðə skɪn ənd kɔz skɪn ˈkænsər/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Căng thẳng kéo dài có thể làm suy yếu hệ miễn dịch.",
+     "HD-03": "Long-term stress can weaken the immune system.",
+     "HD-04": "/lɔŋtərm strɛs kən ˈwikən ðə ˌɪmˈjun ˈsɪstəm/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Khám sức khỏe định kỳ giúp phát hiện bệnh sớm.",
+     "HD-03": "Regular health checks help find diseases early.",
+     "HD-04": "/ˈrɛgjələr hɛlθ ʧɛks hɛlp faɪnd dɪˈzizɪz ˈərli/"
+    }
+   ],
+   "IPA": []
+  },
+  "charactor": [
+   {
+    "type": "A1",
+    "fsp": "Thắt dây an toàn giúp giảm mạnh nguy cơ tử vong khi xảy ra tai nạn ô tô.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Đoan Trang",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Wearing a seatbelt greatly lowers the risk of dying in a car crash."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Thắt dây an toàn giúp giảm mạnh nguy cơ tử vong khi xảy ra tai nạn ô tô.",
+      "id": "C1000_01-5-01"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Người lớn nên vận động ít nhất một trăm năm mươi phút mỗi tuần.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Đức Trí",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Adults should be active for at least one hundred fifty minutes a week."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Người lớn nên vận động ít nhất một trăm năm mươi phút mỗi tuần.",
+      "id": "C1000_01-5-02"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Rửa tay bằng xà phòng giúp ngăn ngừa lây lan bệnh tật.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Thiền Tâm Đức",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Washing hands with soap helps prevent the spread of disease."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Rửa tay bằng xà phòng giúp ngăn ngừa lây lan bệnh tật.",
+      "id": "C1000_01-5-03"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Vắc-xin huấn luyện hệ miễn dịch chống lại những bệnh cụ thể.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Mỹ Duyên",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Vaccines train the immune system to fight specific diseases."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Vắc-xin huấn luyện hệ miễn dịch chống lại những bệnh cụ thể.",
+      "id": "C1000_01-5-04"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Hút thuốc làm hại phổi và làm tăng mạnh nguy cơ ung thư.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Quỳnh Anh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Smoking damages the lungs and greatly increases the risk of cancer."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Hút thuốc làm hại phổi và làm tăng mạnh nguy cơ ung thư.",
+      "id": "C1000_01-5-05"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Đánh răng hai lần mỗi ngày giúp ngăn ngừa sâu răng.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Adam",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Brushing teeth twice a day helps prevent tooth decay."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Đánh răng hai lần mỗi ngày giúp ngăn ngừa sâu răng.",
+      "id": "C1000_01-5-06"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Ngồi nhiều giờ liền không vận động có hại cho sức khỏe.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Minh Đức",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Sitting for long hours without moving is bad for health."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Ngồi nhiều giờ liền không vận động có hại cho sức khỏe.",
+      "id": "C1000_01-5-07"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Phơi nắng quá nhiều có thể làm bỏng da và gây ung thư da.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Kim Thanh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Too much sun can burn the skin and cause skin cancer."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Phơi nắng quá nhiều có thể làm bỏng da và gây ung thư da.",
+      "id": "C1000_01-5-08"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Căng thẳng kéo dài có thể làm suy yếu hệ miễn dịch.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Trúc Ly",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Long-term stress can weaken the immune system."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Căng thẳng kéo dài có thể làm suy yếu hệ miễn dịch.",
+      "id": "C1000_01-5-09"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Khám sức khỏe định kỳ giúp phát hiện bệnh sớm.",
+    "img": "/ren-luyen/svg/c1000-01.svg",
+    "name": "Minh Triết",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Regular health checks help find diseases early."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Khám sức khỏe định kỳ giúp phát hiện bệnh sớm.",
+      "id": "C1000_01-5-10"
+     }
+    ]
+   }
+  ]
+ }
+]

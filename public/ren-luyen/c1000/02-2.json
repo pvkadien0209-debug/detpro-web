@@ -1,0 +1,69 @@
+{
+ "id": "02-2",
+ "ten": "Bài 2 · Bảng 2 · Chất dinh dưỡng có trong thực phẩm nào",
+ "tenEn": "Where Nutrients Come From",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "dong": [
+  {
+   "vi": "Cam và các loại quả họ cam quýt giàu vitamin C.",
+   "en": "Oranges and other citrus fruits are rich in vitamin C.",
+   "ipa": "/ˈɔrɪnʤɪz ənd ˈəðər ˈsɪtrəs fruts ər rɪʧ ɪn ˈvaɪtəmən si/",
+   "am": "/audio/C1000/C1000_02-2-01.mp3"
+  },
+  {
+   "vi": "Cà rốt chứa beta-caroten, chất mà cơ thể chuyển thành vitamin A.",
+   "en": "Carrots contain beta carotene, which the body turns into vitamin A.",
+   "ipa": "/ˈkɛrəts kənˈteɪn ˈbeɪtə ˈkɛrəˌtin, wɪʧ ðə ˈbɑdi tərnz ˈɪntu ˈvaɪtəmən ə/",
+   "am": "/audio/C1000/C1000_02-2-02.mp3"
+  },
+  {
+   "vi": "Sữa, sữa chua và phô mai là nguồn canxi tốt.",
+   "en": "Milk, yogurt and cheese are good sources of calcium.",
+   "ipa": "/mɪlk, ˈjoʊgərt ənd ʧiz ər gʊd ˈsɔrsəz əv ˈkælsiəm/",
+   "am": "/audio/C1000/C1000_02-2-03.mp3"
+  },
+  {
+   "vi": "Cá, trứng, thịt và đậu là nguồn chất đạm tốt.",
+   "en": "Fish, eggs, meat and beans are good sources of protein.",
+   "ipa": "/fɪʃ, ɛgz, mit ənd binz ər gʊd ˈsɔrsəz əv ˈproʊˌtin/",
+   "am": "/audio/C1000/C1000_02-2-04.mp3"
+  },
+  {
+   "vi": "Ngũ cốc nguyên hạt chứa nhiều chất xơ hơn gạo trắng hay bánh mì trắng.",
+   "en": "Whole grains contain more fiber than white rice or white bread.",
+   "ipa": "/hoʊl greɪnz kənˈteɪn mɔr ˈfaɪbər ðən waɪt raɪs ər waɪt brɛd/",
+   "am": "/audio/C1000/C1000_02-2-05.mp3"
+  },
+  {
+   "vi": "Cá béo như cá hồi và cá mòi rất tốt cho tim mạch.",
+   "en": "Oily fish such as salmon and sardines are good for the heart.",
+   "ipa": "/ˈɔɪli fɪʃ səʧ ɛz ˈsæmən ənd sɑrˈdinz ər gʊd fər ðə hɑrt/",
+   "am": "/audio/C1000/C1000_02-2-06.mp3"
+  },
+  {
+   "vi": "Các loại hạt chứa chất béo lành mạnh và nhiều khoáng chất.",
+   "en": "Nuts and seeds contain healthy fats and many minerals.",
+   "ipa": "/nəts ənd sidz kənˈteɪn ˈhɛlθi fæts ənd ˈmɛni ˈmɪnərəlz/",
+   "am": "/audio/C1000/C1000_02-2-07.mp3"
+  },
+  {
+   "vi": "Rau xanh đậm giàu vitamin và khoáng chất.",
+   "en": "Dark green vegetables are rich in vitamins and minerals.",
+   "ipa": "/dɑrk grin ˈvɛʤtəbəlz ər rɪʧ ɪn ˈvaɪtəmənz ənd ˈmɪnərəlz/",
+   "am": "/audio/C1000/C1000_02-2-08.mp3"
+  },
+  {
+   "vi": "Cơ thể hấp thụ sắt từ thịt dễ hơn từ thực vật.",
+   "en": "The body absorbs iron from meat more easily than from plants.",
+   "ipa": "/ðə ˈbɑdi əbˈzɔrbz aɪərn frəm mit mɔr ˈizəli ðən frəm plænts/",
+   "am": "/audio/C1000/C1000_02-2-09.mp3"
+  },
+  {
+   "vi": "Chuối là nguồn kali tốt.",
+   "en": "Bananas are a good source of potassium.",
+   "ipa": "/bəˈnænəz ər ə gʊd sɔrs əv pəˈtæsiəm/",
+   "am": "/audio/C1000/C1000_02-2-10.mp3"
+  }
+ ]
+}

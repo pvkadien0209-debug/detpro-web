@@ -1,0 +1,69 @@
+{
+ "id": "04-1",
+ "ten": "Bài 4 · Bảng 1 · Tiền là gì",
+ "tenEn": "What Money Is",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "dong": [
+  {
+   "vi": "Tiền được dùng để trao đổi hàng hoá và dịch vụ.",
+   "en": "Money is used to exchange goods and services.",
+   "ipa": "/ˈməni ɪz juzd tɪ ɪksˈʧeɪnʤ gʊdz ənd ˈsərvɪsɪz/",
+   "am": "/audio/C1000/C1000_04-1-01.mp3"
+  },
+  {
+   "vi": "Trao đổi hàng hoá trực tiếp mà không dùng tiền gọi là hàng đổi hàng.",
+   "en": "Trading goods directly without using money is called barter.",
+   "ipa": "/ˈtreɪdɪŋ gʊdz dɪˈrɛkli wɪˈθaʊt ˈjuzɪŋ ˈməni ɪz kɔld ˈbɑrtər/",
+   "am": "/audio/C1000/C1000_04-1-02.mp3"
+  },
+  {
+   "vi": "Các xã hội xưa dùng vỏ sò, muối và kim loại làm tiền.",
+   "en": "Early societies used shells, salt and metals as money.",
+   "ipa": "/ˈərli səˈsaɪɪtiz juzd ʃɛlz, sɔlt ənd ˈmɛtəlz ɛz ˈməni/",
+   "am": "/audio/C1000/C1000_04-1-03.mp3"
+  },
+  {
+   "vi": "Người Trung Quốc là những người đầu tiên dùng tiền giấy.",
+   "en": "The Chinese were the first to use paper money.",
+   "ipa": "/ðə ʧaɪˈniz wər ðə fərst tɪ juz ˈpeɪpər ˈməni/",
+   "am": "/audio/C1000/C1000_04-1-04.mp3"
+  },
+  {
+   "vi": "Ngân hàng trung ương phát hành tiền của một quốc gia và quản lý lượng tiền.",
+   "en": "A central bank issues a country's money and manages its supply.",
+   "ipa": "/ə ˈsɛntrəl bæŋk ˈɪʃuz ə ˈkəntriz ˈməni ənd ˈmænɪʤɪz ɪts səˈplaɪ/",
+   "am": "/audio/C1000/C1000_04-1-05.mp3"
+  },
+  {
+   "vi": "Lạm phát nghĩa là giá cả tăng và đồng tiền mua được ít hơn theo thời gian.",
+   "en": "Inflation means that prices rise and money buys less over time.",
+   "ipa": "/ˌɪnˈfleɪʃən minz ðət ˈpraɪsɪz raɪz ənd ˈməni baɪz lɛs ˈoʊvər taɪm/",
+   "am": "/audio/C1000/C1000_04-1-06.mp3"
+  },
+  {
+   "vi": "Tỷ giá hối đoái cho biết một đồng tiền đáng giá bao nhiêu so với đồng tiền khác.",
+   "en": "An exchange rate shows how much one currency is worth in another.",
+   "ipa": "/ən ɪksˈʧeɪnʤ reɪt ʃoʊz haʊ məʧ wən ˈkərənsi ɪz wərθ ɪn əˈnəðər/",
+   "am": "/audio/C1000/C1000_04-1-07.mp3"
+  },
+  {
+   "vi": "Ở nhiều nước, phần lớn tiền tồn tại dưới dạng số dư trong ngân hàng, không phải tiền mặt.",
+   "en": "In many countries, most money exists as bank balances rather than cash.",
+   "ipa": "/ɪn ˈmɛni ˈkəntriz, moʊst ˈməni ɪgˈzɪsts ɛz bæŋk ˈbælənsɪz ˈrəðər ðən kæʃ/",
+   "am": "/audio/C1000/C1000_04-1-08.mp3"
+  },
+  {
+   "vi": "Ngân hàng giữ tiền an toàn cho mọi người và cho người khác vay một phần.",
+   "en": "Banks keep people's money safe and lend some of it to others.",
+   "ipa": "/bæŋks kip ˈpipəlz ˈməni seɪf ənd lɛnd səm əv ɪt tɪ ˈəðərz/",
+   "am": "/audio/C1000/C1000_04-1-09.mp3"
+  },
+  {
+   "vi": "Tiền lãi là cái giá phải trả khi vay tiền.",
+   "en": "Interest is the price paid for borrowing money.",
+   "ipa": "/ˈɪntəˌrɛst ɪz ðə praɪs peɪd fər ˈbɑroʊɪŋ ˈməni/",
+   "am": "/audio/C1000/C1000_04-1-10.mp3"
+  }
+ ]
+}

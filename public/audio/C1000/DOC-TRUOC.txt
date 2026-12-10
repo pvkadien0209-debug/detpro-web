@@ -1,0 +1,7 @@
+#1241 - Thu muc am thanh TIENG VIET cho bo "1000 cau" (/ren-luyen).
+Tao tu dong ca 1000 tep bang VieNeu da cai o phien video (C:\Dienpham\App\DetPro-QuanTri\tts-vieneu):
+  bam bat\2-du-lieu\3-tao-audio-1000-cau.bat  (giong Bac - Nam xen ke tung cau, nu / nam xen ke, khong giong mien Trung,
+  toc do 0.9; cau da lam thi bo qua, dung giua chung bam lai la lam tiep).
+Ten tep: C1000_<bai 2 so>-<bang>-<cau 2 so>.mp3   vd: C1000_03-2-01.mp3 = bai 3, bang 2, cau 1.
+Danh sach 1000 cau + IPA: rieng\c1000-danh-sach-audio.csv · giong tung cau: rieng\c1000-giong-tung-cau.csv
+Muon thay giong mot cau: ghi de tep mp3 cung ten. Thieu tep thi trang doc bang giong trinh duyet vi-VN.

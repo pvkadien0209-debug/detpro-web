@@ -1,0 +1,386 @@
+{
+ "id": "09",
+ "ten": "Bài 9 · Thiên nhiên & môi trường",
+ "tenEn": "Nature and the Environment",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "bang": [
+  {
+   "id": "09-1",
+   "so": 1,
+   "ten": "Rừng và thực vật"
+  },
+  {
+   "id": "09-2",
+   "so": 2,
+   "ten": "Động vật và đa dạng sinh học"
+  },
+  {
+   "id": "09-3",
+   "so": 3,
+   "ten": "Đại dương và nước ngọt"
+  },
+  {
+   "id": "09-4",
+   "so": 4,
+   "ten": "Ô nhiễm môi trường"
+  },
+  {
+   "id": "09-5",
+   "so": 5,
+   "ten": "Bảo vệ môi trường"
+  }
+ ],
+ "dong": [
+  {
+   "vi": "Thực vật tự tạo ra thức ăn từ ánh sáng mặt trời, nước và khí các-bon-níc.",
+   "en": "Plants make their own food from sunlight, water and carbon dioxide.",
+   "ipa": "/plænts meɪk ðɛr oʊn fud frəm ˈsənˌlaɪt, ˈwɔtər ənd ˈkɑrbən daɪˈɑkˌsaɪd/",
+   "am": "/audio/C1000/C1000_09-1-01.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Quá trình này gọi là quang hợp, và nó thải khí ô-xy vào không khí.",
+   "en": "This process is called photosynthesis, and it releases oxygen into the air.",
+   "ipa": "/ðɪs ˈprɔˌsɛs ɪz kɔld ˌfoʊtoʊˈsɪnθəsɪs, ənd ɪt rɪˈlisɪz ˈɑksɪʤən ˈɪntu ðə ɛr/",
+   "am": "/audio/C1000/C1000_09-1-02.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Rừng bao phủ khoảng một phần ba diện tích đất liền trên Trái Đất.",
+   "en": "Forests cover about one third of the land on Earth.",
+   "ipa": "/ˈfɔrəsts ˈkəvər əˈbaʊt wən θərd əv ðə lænd ɔn ərθ/",
+   "am": "/audio/C1000/C1000_09-1-03.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "A-ma-dôn là rừng mưa nhiệt đới lớn nhất thế giới.",
+   "en": "The Amazon is the largest tropical rainforest in the world.",
+   "ipa": "/ðə ˈæməˌzɑn ɪz ðə ˈlɑrʤəst ˈtrɑpɪkəl ˈraɪnˌfɔrəst ɪn ðə wərld/",
+   "am": "/audio/C1000/C1000_09-1-04.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Các nhà khoa học ước tính rừng mưa là nhà của hơn một nửa số loài trên cạn.",
+   "en": "Scientists estimate that rainforests are home to more than half of land species.",
+   "ipa": "/ˈsaɪəntɪsts ˈɛstəˌmeɪt ðət ˈraɪnˌfɔrəsts ər hoʊm tɪ mɔr ðən hæf əv lænd ˈspiʃiz/",
+   "am": "/audio/C1000/C1000_09-1-05.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Rễ cây giữ đất tại chỗ và giúp ngăn sạt lở đất.",
+   "en": "Tree roots hold soil in place and help prevent landslides.",
+   "ipa": "/tri ruts hoʊld sɔɪl ɪn pleɪs ənd hɛlp prɪˈvɛnt ˈlænsˌlaɪdz/",
+   "am": "/audio/C1000/C1000_09-1-06.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Rừng ngập mặn bảo vệ bờ biển khỏi bão và sóng lớn.",
+   "en": "Mangrove forests protect coastlines from storms and strong waves.",
+   "ipa": "/ˈmæŋˌgroʊv ˈfɔrəsts prəˈtɛkt ˈkoʊˌstlaɪnz frəm stɔrmz ənd strɔŋ weɪvz/",
+   "am": "/audio/C1000/C1000_09-1-07.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Bạn có thể biết tuổi của một cái cây bằng cách đếm vòng gỗ của nó.",
+   "en": "You can tell the age of a tree by counting its rings.",
+   "ipa": "/ju kən tɛl ðə eɪʤ əv ə tri baɪ ˈkaʊntɪŋ ɪts rɪŋz/",
+   "am": "/audio/C1000/C1000_09-1-08.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Tre là một trong những loài cây mọc nhanh nhất trên Trái Đất.",
+   "en": "Bamboo is one of the fastest growing plants on Earth.",
+   "ipa": "/bæmˈbu ɪz wən əv ðə ˈfæstəst groʊɪŋ plænts ɔn ərθ/",
+   "am": "/audio/C1000/C1000_09-1-09.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Chặt phá rừng phá huỷ nơi ở của rất nhiều loài động vật.",
+   "en": "Cutting down forests destroys the homes of many animals.",
+   "ipa": "/ˈkətɪŋ daʊn ˈfɔrəsts dɪˈstrɔɪz ðə hoʊmz əv ˈmɛni ˈænəməlz/",
+   "am": "/audio/C1000/C1000_09-1-10.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Đa dạng sinh học là sự phong phú của mọi sinh vật ở một nơi.",
+   "en": "Biodiversity means the variety of all living things in one place.",
+   "ipa": "/ˌbaɪoʊdaɪˈvərsəti minz ðə vərˈaɪəti əv ɔl ˈlɪvɪŋ θɪŋz ɪn wən pleɪs/",
+   "am": "/audio/C1000/C1000_09-2-01.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Các nhà khoa học đã đặt tên cho hơn một triệu loài động vật.",
+   "en": "Scientists have named more than one million species of animals.",
+   "ipa": "/ˈsaɪəntɪsts hæv neɪmd mɔr ðən wən ˈmɪljən ˈspiʃiz əv ˈænəməlz/",
+   "am": "/audio/C1000/C1000_09-2-02.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Côn trùng là nhóm động vật lớn nhất trên Trái Đất.",
+   "en": "Insects are the largest group of animals on Earth.",
+   "ipa": "/ˈɪnˌsɛkts ər ðə ˈlɑrʤəst grup əv ˈænəməlz ɔn ərθ/",
+   "am": "/audio/C1000/C1000_09-2-03.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Ong và các loài côn trùng khác thụ phấn cho nhiều loại cây trồng mà ta ăn.",
+   "en": "Bees and other insects pollinate many of the crops we eat.",
+   "ipa": "/biz ənd ˈəðər ˈɪnˌsɛkts ˈpɑləˌneɪt ˈmɛni əv ðə krɑps wi it/",
+   "am": "/audio/C1000/C1000_09-2-04.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Chuỗi thức ăn cho thấy năng lượng truyền từ sinh vật này sang sinh vật khác ra sao.",
+   "en": "A food chain shows how energy passes from one living thing to another.",
+   "ipa": "/ə fud ʧeɪn ʃoʊz haʊ ˈɛnərʤi ˈpæsɪz frəm wən ˈlɪvɪŋ θɪŋ tɪ əˈnəðər/",
+   "am": "/audio/C1000/C1000_09-2-05.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Động vật chỉ ăn thực vật được gọi là động vật ăn cỏ.",
+   "en": "Animals that eat only plants are called herbivores.",
+   "ipa": "/ˈænəməlz ðət it ˈoʊnli plænts ər kɔld ˈhərbəˌvɔrz/",
+   "am": "/audio/C1000/C1000_09-2-06.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Động vật săn mồi giúp giữ số lượng các loài khác ở mức cân bằng.",
+   "en": "Predators help keep the number of other animals in balance.",
+   "ipa": "/ˈprɛdətərz hɛlp kip ðə ˈnəmbər əv ˈəðər ˈænəməlz ɪn ˈbæləns/",
+   "am": "/audio/C1000/C1000_09-2-07.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Một loài bị tuyệt chủng khi cá thể cuối cùng của nó đã chết.",
+   "en": "A species is extinct when its last member has died.",
+   "ipa": "/ə ˈspiʃiz ɪz ɪkˈstɪŋkt wɪn ɪts læst ˈmɛmbər həz daɪd/",
+   "am": "/audio/C1000/C1000_09-2-08.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Chim dodo bị tuyệt chủng vào thế kỷ mười bảy vì con người.",
+   "en": "The dodo became extinct in the seventeenth century because of humans.",
+   "ipa": "/ðə ˈdoʊdoʊ bɪˈkeɪm ɪkˈstɪŋkt ɪn ðə ˈsɛvənˈtinθ ˈsɛnʧəri bɪˈkəz əv ˈjumənz/",
+   "am": "/audio/C1000/C1000_09-2-09.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Mất môi trường sống là mối đe doạ lớn nhất với động vật hoang dã trên khắp thế giới.",
+   "en": "Habitat loss is the greatest threat to wild animals around the world.",
+   "ipa": "/ˈhæbəˌtæt lɔs ɪz ðə ˈgreɪtəst θrɛt tɪ waɪld ˈænəməlz əraʊnd ðə wərld/",
+   "am": "/audio/C1000/C1000_09-2-10.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Đại dương bao phủ khoảng bảy mươi phần trăm bề mặt Trái Đất.",
+   "en": "Oceans cover about seventy percent of the Earth's surface.",
+   "ipa": "/ˈoʊʃənz ˈkəvər əˈbaʊt ˈsɛvənti pərˈsɛnt əv ðə ərθs ˈsərfəs/",
+   "am": "/audio/C1000/C1000_09-3-01.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Chỉ khoảng ba phần trăm lượng nước trên Trái Đất là nước ngọt.",
+   "en": "Only about three percent of the water on Earth is fresh water.",
+   "ipa": "/ˈoʊnli əˈbaʊt θri pərˈsɛnt əv ðə ˈwɔtər ɔn ərθ ɪz frɛʃ ˈwɔtər/",
+   "am": "/audio/C1000/C1000_09-3-02.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Phần lớn nước ngọt trên Trái Đất bị đóng băng trong băng và sông băng.",
+   "en": "Most of the fresh water on Earth is frozen in ice and glaciers.",
+   "ipa": "/moʊst əv ðə frɛʃ ˈwɔtər ɔn ərθ ɪz ˈfroʊzən ɪn aɪs ənd ˈgleɪʃərz/",
+   "am": "/audio/C1000/C1000_09-3-03.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Thái Bình Dương là đại dương lớn nhất và sâu nhất thế giới.",
+   "en": "The Pacific is the largest and deepest ocean in the world.",
+   "ipa": "/ðə pəˈsɪfɪk ɪz ðə ˈlɑrʤəst ənd ˈdipəst ˈoʊʃən ɪn ðə wərld/",
+   "am": "/audio/C1000/C1000_09-3-04.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Rạn san hô là nhà của khoảng một phần tư số loài sinh vật biển.",
+   "en": "Coral reefs are home to about a quarter of all ocean species.",
+   "ipa": "/ˈkɔrəl rifs ər hoʊm tɪ əˈbaʊt ə ˈkwɔrtər əv ɔl ˈoʊʃən ˈspiʃiz/",
+   "am": "/audio/C1000/C1000_09-3-05.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Những sinh vật biển tí hon gọi là thực vật phù du tạo ra phần lớn ô-xy ta thở.",
+   "en": "Tiny ocean organisms called phytoplankton produce much of the oxygen we breathe.",
+   "ipa": "/ˈtaɪni ˈoʊʃən ˈɔrgəˌnɪzəmz kɔld ˌfaɪtoʊˈplæŋtən ˈproʊdus məʧ əv ðə ˈɑksɪʤən wi brið/",
+   "am": "/audio/C1000/C1000_09-3-06.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Vùng đất ngập nước làm sạch nước một cách tự nhiên và giảm nguy cơ lũ lụt.",
+   "en": "Wetlands clean water naturally and reduce the risk of floods.",
+   "ipa": "/ˈwɛˌtlændz klin ˈwɔtər ˈnæʧərəli ənd rɪˈdus ðə rɪsk əv flədz/",
+   "am": "/audio/C1000/C1000_09-3-07.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Sông mang theo phù sa và chất dinh dưỡng làm đất nông nghiệp màu mỡ.",
+   "en": "Rivers carry soil and nutrients that make farmland fertile.",
+   "ipa": "/ˈrɪvərz ˈkɛri sɔɪl ənd ˈnutriənts ðət meɪk ˈfɑrmˌlænd ˈfərtəl/",
+   "am": "/audio/C1000/C1000_09-3-08.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Đánh bắt quá mức là bắt cá nhanh hơn tốc độ chúng sinh sản.",
+   "en": "Overfishing means catching fish faster than they can reproduce.",
+   "ipa": "/ˈoʊvərˌfɪʃɪŋ minz ˈkæʧɪŋ fɪʃ ˈfæstər ðən ðeɪ kən ˌriprəˈdus/",
+   "am": "/audio/C1000/C1000_09-3-09.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Đại dương hấp thụ khoảng một phần tư lượng khí các-bon-níc mà con người thải ra.",
+   "en": "The ocean absorbs about a quarter of the carbon dioxide that humans release.",
+   "ipa": "/ðə ˈoʊʃən əbˈzɔrbz əˈbaʊt ə ˈkwɔrtər əv ðə ˈkɑrbən daɪˈɑkˌsaɪd ðət ˈjumənz riˈlis/",
+   "am": "/audio/C1000/C1000_09-3-10.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Ô nhiễm không khí là một trong những rủi ro môi trường lớn nhất với sức khoẻ con người.",
+   "en": "Air pollution is one of the biggest environmental risks to human health.",
+   "ipa": "/ɛr pəˈluʃən ɪz wən əv ðə ˈbɪgəst ɪnˌvaɪrənˈmɛnəl rɪsks tɪ ˈjumən hɛlθ/",
+   "am": "/audio/C1000/C1000_09-4-01.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Đốt than và dầu thải khói và khí độc hại vào không khí.",
+   "en": "Burning coal and oil releases smoke and harmful gases into the air.",
+   "ipa": "/ˈbərnɪŋ koʊl ənd ɔɪl rɪˈlisɪz smoʊk ənd ˈhɑrmfəl ˈgæsɪz ˈɪntu ðə ɛr/",
+   "am": "/audio/C1000/C1000_09-4-02.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Nhựa có thể mất hàng trăm năm để phân huỷ trong tự nhiên.",
+   "en": "Plastic can take hundreds of years to break down in nature.",
+   "ipa": "/ˈplæstɪk kən teɪk ˈhənərdz əv jɪrz tɪ breɪk daʊn ɪn ˈneɪʧər/",
+   "am": "/audio/C1000/C1000_09-4-03.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Mỗi năm, hàng triệu tấn nhựa trôi ra đại dương.",
+   "en": "Every year, millions of tonnes of plastic end up in the ocean.",
+   "ipa": "/ˈɛvəri jɪr, ˈmɪljənz əv tənz əv ˈplæstɪk ɛnd əp ɪn ðə ˈoʊʃən/",
+   "am": "/audio/C1000/C1000_09-4-04.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Động vật biển có thể chết sau khi ăn phải nhựa hoặc bị mắc kẹt trong nhựa.",
+   "en": "Sea animals can die after eating plastic or getting trapped in it.",
+   "ipa": "/si ˈænəməlz kən daɪ ˈæftər ˈitɪŋ ˈplæstɪk ər ˈgɪtɪŋ træpt ɪn ɪt/",
+   "am": "/audio/C1000/C1000_09-4-05.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Hoá chất từ trang trại và nhà máy có thể làm ô nhiễm sông hồ.",
+   "en": "Chemicals from farms and factories can pollute rivers and lakes.",
+   "ipa": "/ˈkɛmɪkəlz frəm fɑrmz ənd ˈfæktəriz kən pəˈlut ˈrɪvərz ənd leɪks/",
+   "am": "/audio/C1000/C1000_09-4-06.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Những mảnh nhựa tí hon gọi là vi nhựa được tìm thấy ở hầu như mọi nơi.",
+   "en": "Tiny pieces of plastic called microplastics are found almost everywhere.",
+   "ipa": "/ˈtaɪni ˈpisɪz əv ˈplæstɪk kɔld ˈmaɪkroʊˌplæstɪks ər faʊnd ˈɔlˌmoʊst ˈɛvriˌwɛr/",
+   "am": "/audio/C1000/C1000_09-4-07.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Tiếng ồn lớn từ xe cộ cũng là một dạng ô nhiễm.",
+   "en": "Loud noise from traffic is also a form of pollution.",
+   "ipa": "/laʊd nɔɪz frəm ˈtræfɪk ɪz ˈɔlsoʊ ə fɔrm əv pəˈluʃən/",
+   "am": "/audio/C1000/C1000_09-4-08.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Nước bị ô nhiễm có thể lây lan các bệnh như tả và tiêu chảy.",
+   "en": "Polluted water can spread diseases such as cholera and diarrhea.",
+   "ipa": "/pəˈlutɪd ˈwɔtər kən sprɛd dɪˈzizɪz səʧ ɛz ˈkɑlərə ənd ˌdaɪərˈiə/",
+   "am": "/audio/C1000/C1000_09-4-09.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Ánh đèn thành phố sáng rực ban đêm có thể làm chim và côn trùng mất phương hướng.",
+   "en": "Bright city lights at night can confuse birds and insects.",
+   "ipa": "/braɪt ˈsɪti laɪts æt naɪt kən kənfˈjuz bərdz ənd ˈɪnˌsɛkts/",
+   "am": "/audio/C1000/C1000_09-4-10.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Tái chế biến vật liệu đã dùng thành sản phẩm mới và tiết kiệm tài nguyên.",
+   "en": "Recycling turns used materials into new products and saves resources.",
+   "ipa": "/riˈsaɪkəlɪŋ tərnz juzd məˈtɪriəlz ˈɪntu nu ˈprɑdəkts ənd seɪvz ˈrisɔrsɪz/",
+   "am": "/audio/C1000/C1000_09-5-01.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Nguyên tắc ba chữ R là giảm thiểu, tái sử dụng và tái chế.",
+   "en": "The three Rs stand for reduce, reuse and recycle.",
+   "ipa": "/ðə θri ɑrz stænd fər rɪˈdus, riˈjuz ənd riˈsaɪkəl/",
+   "am": "/audio/C1000/C1000_09-5-02.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Thức ăn thừa có thể được ủ thành phân bón hữu cơ để nuôi đất.",
+   "en": "Food scraps can be turned into compost to feed the soil.",
+   "ipa": "/fud skræps kən bi tərnd ˈɪntu ˈkɑmpoʊst tɪ fid ðə sɔɪl/",
+   "am": "/audio/C1000/C1000_09-5-03.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Tắt đèn và thiết bị khi không dùng giúp tiết kiệm năng lượng.",
+   "en": "Turning off lights and devices when not in use saves energy.",
+   "ipa": "/ˈtərnɪŋ ɔf laɪts ənd dɪˈvaɪsɪz wɪn nɑt ɪn juz seɪvz ˈɛnərʤi/",
+   "am": "/audio/C1000/C1000_09-5-04.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Phương tiện công cộng gây ít ô nhiễm trên mỗi người hơn xe riêng.",
+   "en": "Public transport produces less pollution per person than private cars.",
+   "ipa": "/ˈpəblɪk ˈtrænspɔrt prəˈdusɪz lɛs pəˈluʃən pər ˈpərsən ðən ˈpraɪvət kɑz/",
+   "am": "/audio/C1000/C1000_09-5-05.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Năng lượng mặt trời và gió là những nguồn năng lượng tái tạo sạch.",
+   "en": "Solar and wind power are clean sources of renewable energy.",
+   "ipa": "/ˈsoʊlər ənd wɪnd paʊər ər klin ˈsɔrsəz əv riˈnuəbəl ˈɛnərʤi/",
+   "am": "/audio/C1000/C1000_09-5-06.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Vườn quốc gia bảo vệ động thực vật hoang dã ngay trong môi trường sống tự nhiên của chúng.",
+   "en": "National parks protect wild animals and plants in their natural homes.",
+   "ipa": "/ˈnæʃənəl pɑrks prəˈtɛkt waɪld ˈænəməlz ənd plænts ɪn ðɛr ˈnæʧərəl hoʊmz/",
+   "am": "/audio/C1000/C1000_09-5-07.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Trồng cây bản địa giúp các loài hoang dã ở địa phương quay trở lại.",
+   "en": "Planting native trees helps bring back local wildlife.",
+   "ipa": "/ˈplæntɪŋ ˈneɪtɪv triz hɛlps brɪŋ bæk ˈloʊkəl ˈwaɪlˌdlaɪf/",
+   "am": "/audio/C1000/C1000_09-5-08.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Mang theo túi dùng nhiều lần giúp giảm rác thải nhựa.",
+   "en": "Carrying a reusable bag helps reduce plastic waste.",
+   "ipa": "/ˈkɛriɪŋ ə riˈuzəbəl bæg hɛlps rɪˈdus ˈplæstɪk weɪst/",
+   "am": "/audio/C1000/C1000_09-5-09.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Ngày Môi trường Thế giới được tổ chức hằng năm vào ngày năm tháng sáu.",
+   "en": "World Environment Day is celebrated every year on the fifth of June.",
+   "ipa": "/wərld ɪnˈvaɪrənmənt deɪ ɪz ˈsɛləˌbreɪtɪd ˈɛvəri jɪr ɔn ðə fɪθ əv ʤun/",
+   "am": "/audio/C1000/C1000_09-5-10.mp3",
+   "bang": 5
+  }
+ ]
+}

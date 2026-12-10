@@ -1,0 +1,69 @@
+{
+ "id": "13-3",
+ "ten": "Bài 13 · Bảng 3 · Điện và từ trong nhà",
+ "tenEn": "Electricity and Magnetism at Home",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "dong": [
+  {
+   "vi": "Kim loại như đồng dẫn điện tốt, còn nhựa và cao su thì không.",
+   "en": "Metals like copper conduct electricity well, while plastic and rubber do not.",
+   "ipa": "/ˈmɛtəlz laɪk ˈkɑpər ˈkɑndəkt ɪˌlɛkˈtrɪsəti wɛl, waɪl ˈplæstɪk ənd ˈrəbər du nɑt/",
+   "am": "/audio/C1000/C1000_13-3-01.mp3"
+  },
+  {
+   "vi": "Dây điện được bọc nhựa để giữ an toàn cho chúng ta.",
+   "en": "Electric wires are covered in plastic to keep us safe.",
+   "ipa": "/ɪˈlɛktrɪk waɪərz ər ˈkəvərd ɪn ˈplæstɪk tɪ kip ˈjuˈɛs seɪf/",
+   "am": "/audio/C1000/C1000_13-3-02.mp3"
+  },
+  {
+   "vi": "Dùng thiết bị điện khi tay ướt có thể gây điện giật nguy hiểm.",
+   "en": "Using electrical devices with wet hands can cause a dangerous shock.",
+   "ipa": "/ˈjuzɪŋ ɪˈlɛktrɪkəl dɪˈvaɪsɪz wɪθ wɛt hænz kən kɔz ə ˈdeɪnʤərəs ʃɑk/",
+   "am": "/audio/C1000/C1000_13-3-03.mp3"
+  },
+  {
+   "vi": "Cầu chì hoặc cầu dao tự ngắt điện khi dòng điện quá lớn.",
+   "en": "A fuse or circuit breaker cuts the power when the current is too high.",
+   "ipa": "/ə fjuz ər ˈsərkət ˈbreɪkər kəts ðə paʊər wɪn ðə ˈkɑrənt ɪz tu haɪ/",
+   "am": "/audio/C1000/C1000_13-3-04.mp3"
+  },
+  {
+   "vi": "Động cơ điện biến năng lượng điện thành chuyển động.",
+   "en": "An electric motor changes electrical energy into movement.",
+   "ipa": "/ən ɪˈlɛktrɪk ˈmoʊtər ˈʧeɪnʤɪz ɪˈlɛktrɪkəl ˈɛnərʤi ˈɪntu ˈmuvmənt/",
+   "am": "/audio/C1000/C1000_13-3-05.mp3"
+  },
+  {
+   "vi": "Cọ quả bóng bay vào tóc sẽ tạo ra tĩnh điện.",
+   "en": "Rubbing a balloon on your hair creates static electricity.",
+   "ipa": "/ˈrəbɪŋ ə bəˈlun ɔn jʊr hɛr kriˈeɪts ˈstætɪk ɪˌlɛkˈtrɪsəti/",
+   "am": "/audio/C1000/C1000_13-3-06.mp3"
+  },
+  {
+   "vi": "Mỗi nam châm đều có một cực bắc và một cực nam.",
+   "en": "Every magnet has a north pole and a south pole.",
+   "ipa": "/ˈɛvəri ˈmægnət həz ə nɔrθ poʊl ənd ə saʊθ poʊl/",
+   "am": "/audio/C1000/C1000_13-3-07.mp3"
+  },
+  {
+   "vi": "Hai cực từ khác tên hút nhau, còn hai cực cùng tên đẩy nhau.",
+   "en": "Opposite magnetic poles attract, while the same poles push each other away.",
+   "ipa": "/ˈɑpəzɪt mægˈnɛtɪk poʊlz əˈtrækt, waɪl ðə seɪm poʊlz pʊʃ iʧ ˈəðər əˈweɪ/",
+   "am": "/audio/C1000/C1000_13-3-08.mp3"
+  },
+  {
+   "vi": "Kim la bàn chỉ hướng bắc vì Trái Đất giống như một nam châm khổng lồ.",
+   "en": "A compass needle points north because the Earth acts like a giant magnet.",
+   "ipa": "/ə ˈkəmpəs ˈnidəl pɔɪnts nɔrθ bɪˈkəz ðə ərθ ækts laɪk ə ʤaɪənt ˈmægnət/",
+   "am": "/audio/C1000/C1000_13-3-09.mp3"
+  },
+  {
+   "vi": "Pin lưu trữ năng lượng hoá học và giải phóng nó dưới dạng điện.",
+   "en": "A battery stores chemical energy and releases it as electricity.",
+   "ipa": "/ə ˈbætəri stɔrz ˈkɛmɪkəl ˈɛnərʤi ənd rɪˈlisɪz ɪt ɛz ɪˌlɛkˈtrɪsəti/",
+   "am": "/audio/C1000/C1000_13-3-10.mp3"
+  }
+ ]
+}

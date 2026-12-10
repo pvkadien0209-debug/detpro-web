@@ -1,0 +1,69 @@
+{
+ "id": "12-1",
+ "ten": "Bài 12 · Bảng 1 · Động vật có vú",
+ "tenEn": "Mammals",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "dong": [
+  {
+   "vi": "Động vật có vú là loài máu nóng và nuôi con bằng sữa.",
+   "en": "Mammals are warm-blooded and feed their babies with milk.",
+   "ipa": "/ˈmæməlz ər wɔrmˈblədɪd ənd fid ðɛr ˈbeɪbiz wɪθ mɪlk/",
+   "am": "/audio/C1000/C1000_12-1-01.mp3"
+  },
+  {
+   "vi": "Cá voi xanh là loài động vật lớn nhất từng sống trên Trái Đất.",
+   "en": "The blue whale is the largest animal that has ever lived on Earth.",
+   "ipa": "/ðə blu weɪl ɪz ðə ˈlɑrʤəst ˈænəməl ðət həz ˈɛvər lɪvd ɔn ərθ/",
+   "am": "/audio/C1000/C1000_12-1-02.mp3"
+  },
+  {
+   "vi": "Cá voi và cá heo là động vật có vú nên chúng phải thở bằng không khí.",
+   "en": "Whales and dolphins are mammals, so they must breathe air.",
+   "ipa": "/weɪlz ənd ˈdɑlfənz ər ˈmæməlz, soʊ ðeɪ məst brið ɛr/",
+   "am": "/audio/C1000/C1000_12-1-03.mp3"
+  },
+  {
+   "vi": "Báo săn là loài động vật trên cạn nhanh nhất thế giới.",
+   "en": "The cheetah is the fastest land animal in the world.",
+   "ipa": "/ðə ˈʧitə ɪz ðə ˈfæstəst lænd ˈænəməl ɪn ðə wərld/",
+   "am": "/audio/C1000/C1000_12-1-04.mp3"
+  },
+  {
+   "vi": "Dơi là loài động vật có vú duy nhất thực sự biết bay.",
+   "en": "Bats are the only mammals that can truly fly.",
+   "ipa": "/bæts ər ðə ˈoʊnli ˈmæməlz ðət kən ˈtruli flaɪ/",
+   "am": "/audio/C1000/C1000_12-1-05.mp3"
+  },
+  {
+   "vi": "Voi là loài động vật trên cạn lớn nhất trên Trái Đất.",
+   "en": "Elephants are the largest land animals on Earth.",
+   "ipa": "/ˈɛləfənts ər ðə ˈlɑrʤəst lænd ˈænəməlz ɔn ərθ/",
+   "am": "/audio/C1000/C1000_12-1-06.mp3"
+  },
+  {
+   "vi": "Voi dùng vòi để thở, ngửi, uống nước và cầm nắm đồ vật.",
+   "en": "An elephant uses its trunk to breathe, smell, drink, and grab things.",
+   "ipa": "/ən ˈɛləfənt ˈjuzɪz ɪts trəŋk tɪ brið, smɛl, drɪŋk, ənd græb θɪŋz/",
+   "am": "/audio/C1000/C1000_12-1-07.mp3"
+  },
+  {
+   "vi": "Hươu cao cổ là loài động vật cao nhất thế giới.",
+   "en": "Giraffes are the tallest animals in the world.",
+   "ipa": "/ʤəræfs ər ðə ˈtɔlɪst ˈænəməlz ɪn ðə wərld/",
+   "am": "/audio/C1000/C1000_12-1-08.mp3"
+  },
+  {
+   "vi": "Một số loài dơi và cá heo định vị vật thể bằng tiếng vang.",
+   "en": "Some bats and dolphins find objects by using echoes.",
+   "ipa": "/səm bæts ənd ˈdɑlfənz faɪnd ˈɑbʤɛkts baɪ ˈjuzɪŋ ˈɛkoʊz/",
+   "am": "/audio/C1000/C1000_12-1-09.mp3"
+  },
+  {
+   "vi": "Nhiều loài động vật có vú có lông mao để giữ ấm cơ thể.",
+   "en": "Many mammals have hair or fur to keep their bodies warm.",
+   "ipa": "/ˈmɛni ˈmæməlz hæv hɛr ər fər tɪ kip ðɛr ˈbɑdiz wɔrm/",
+   "am": "/audio/C1000/C1000_12-1-10.mp3"
+  }
+ ]
+}

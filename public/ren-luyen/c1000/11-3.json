@@ -1,0 +1,69 @@
+{
+ "id": "11-3",
+ "ten": "Bài 11 · Bảng 3 · Trái Đất và Mặt Trăng",
+ "tenEn": "The Earth and the Moon",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "dong": [
+  {
+   "vi": "Trái Đất mất khoảng một năm để đi một vòng quanh Mặt Trời.",
+   "en": "The Earth takes about one year to travel around the Sun.",
+   "ipa": "/ðə ərθ teɪks əˈbaʊt wən jɪr tɪ ˈtrævəl əraʊnd ðə sən/",
+   "am": "/audio/C1000/C1000_11-3-01.mp3"
+  },
+  {
+   "vi": "Trái Đất tự quay một vòng quanh trục khoảng hai mươi bốn giờ một lần.",
+   "en": "The Earth turns once on its axis about every twenty-four hours.",
+   "ipa": "/ðə ərθ tərnz wəns ɔn ɪts ˈæksəs əˈbaʊt ˈɛvəri ˈtwɛntifɔr aʊərz/",
+   "am": "/audio/C1000/C1000_11-3-02.mp3"
+  },
+  {
+   "vi": "Đường kính Mặt Trăng bằng khoảng một phần tư đường kính Trái Đất.",
+   "en": "The Moon's diameter is about one quarter of the Earth's.",
+   "ipa": "/ðə munz daɪˈæmətər ɪz əˈbaʊt wən ˈkwɔrtər əv ðə ərθs/",
+   "am": "/audio/C1000/C1000_11-3-03.mp3"
+  },
+  {
+   "vi": "Ánh sáng từ Mặt Trăng mất hơn một giây một chút để đến Trái Đất.",
+   "en": "Light from the Moon takes just over one second to reach Earth.",
+   "ipa": "/laɪt frəm ðə mun teɪks ʤɪst ˈoʊvər wən ˈsɛkənd tɪ riʧ ərθ/",
+   "am": "/audio/C1000/C1000_11-3-04.mp3"
+  },
+  {
+   "vi": "Mặt Trăng là vệ tinh tự nhiên duy nhất của Trái Đất.",
+   "en": "The Moon is Earth's only natural satellite.",
+   "ipa": "/ðə mun ɪz ərθs ˈoʊnli ˈnæʧərəl ˈsætəˌlaɪt/",
+   "am": "/audio/C1000/C1000_11-3-05.mp3"
+  },
+  {
+   "vi": "Mặt Trăng sáng vì nó phản chiếu ánh sáng từ Mặt Trời.",
+   "en": "The Moon shines because it reflects light from the Sun.",
+   "ipa": "/ðə mun ʃaɪnz bɪˈkəz ɪt rɪˈflɛkts laɪt frəm ðə sən/",
+   "am": "/audio/C1000/C1000_11-3-06.mp3"
+  },
+  {
+   "vi": "Từ Trái Đất, chúng ta luôn nhìn thấy cùng một mặt của Mặt Trăng.",
+   "en": "We always see the same side of the Moon from Earth.",
+   "ipa": "/wi ˈɔlˌweɪz si ðə seɪm saɪd əv ðə mun frəm ərθ/",
+   "am": "/audio/C1000/C1000_11-3-07.mp3"
+  },
+  {
+   "vi": "Lực hấp dẫn của Mặt Trăng gây ra phần lớn thủy triều trên Trái Đất.",
+   "en": "The Moon's gravity causes most of the ocean tides on Earth.",
+   "ipa": "/ðə munz ˈgrævɪti ˈkɔzɪz moʊst əv ðə ˈoʊʃən taɪdz ɔn ərθ/",
+   "am": "/audio/C1000/C1000_11-3-08.mp3"
+  },
+  {
+   "vi": "Nhật thực xảy ra khi Mặt Trăng che khuất Mặt Trời.",
+   "en": "A solar eclipse happens when the Moon blocks the Sun.",
+   "ipa": "/ə ˈsoʊlər ɪˈklɪps ˈhæpənz wɪn ðə mun blɑks ðə sən/",
+   "am": "/audio/C1000/C1000_11-3-09.mp3"
+  },
+  {
+   "vi": "Nguyệt thực xảy ra khi bóng của Trái Đất phủ lên Mặt Trăng.",
+   "en": "A lunar eclipse happens when the Earth's shadow falls on the Moon.",
+   "ipa": "/ə ˈlunər ɪˈklɪps ˈhæpənz wɪn ðə ərθs ˈʃæˌdoʊ fɔlz ɔn ðə mun/",
+   "am": "/audio/C1000/C1000_11-3-10.mp3"
+  }
+ ]
+}

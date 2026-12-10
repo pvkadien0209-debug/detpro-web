@@ -1,6 +1,186 @@
 {
- "ghiChu": "#416 Rèn luyện (máy tính): MỖI BỘ MỘT Ô BÀI, trong đó nhiều bảng. Bấm ô → phòng rèn luyện (chép từ bản cũ) với tệp public/jsonData/<tệp>.json (định dạng cũ HDTB + charactor), ?a=all = luyện mọi bảng. Bộ chưa có link = Sắp có.",
+ "ghiChu": "#416 Rèn luyện (máy tính): MỖI BỘ MỘT Ô BÀI, trong đó nhiều bảng. Bấm ô → phòng rèn luyện (chép từ bản cũ) với tệp public/jsonData/<tệp>.json (định dạng cũ HDTB + charactor), ?a=all = luyện mọi bảng. Bộ chưa có link = Sắp có. · #1241 (anh 10/12) bộ 1000 câu: 20 ô (mỗi bài một ô, hình riêng) → PHÒNG CŨ /ren-luyen/phong/c1000_<bài>/0?a=all (dữ liệu public/jsonData/c1000_<bài>.json: 5 bảng × 10 câu, bảng STT · Việt · Anh · IPA; nhân vật đọc câu Việt = mp3 /audio/C1000/, người học nói câu Anh).",
  "bo": [
+  {
+   "ma": "c1000-01",
+   "ten": "1. Cơ thể người & sức khoẻ",
+   "moTa": "1000 câu · 5 bảng × 10 câu · nghe tiếng Việt, nói tiếng Anh",
+   "soBang": 5,
+   "soDong": 10,
+   "svg": "/ren-luyen/svg/c1000-01.svg",
+   "link": "/ren-luyen/phong/c1000_01/0?a=all"
+  },
+  {
+   "ma": "c1000-02",
+   "ten": "2. Ăn uống & dinh dưỡng",
+   "moTa": "1000 câu · 5 bảng × 10 câu · nghe tiếng Việt, nói tiếng Anh",
+   "soBang": 5,
+   "soDong": 10,
+   "svg": "/ren-luyen/svg/c1000-02.svg",
+   "link": "/ren-luyen/phong/c1000_02/0?a=all"
+  },
+  {
+   "ma": "c1000-03",
+   "ten": "3. Giấc ngủ, não bộ & tâm trí",
+   "moTa": "1000 câu · 5 bảng × 10 câu · nghe tiếng Việt, nói tiếng Anh",
+   "soBang": 5,
+   "soDong": 10,
+   "svg": "/ren-luyen/svg/c1000-03.svg",
+   "link": "/ren-luyen/phong/c1000_03/0?a=all"
+  },
+  {
+   "ma": "c1000-04",
+   "ten": "4. Tiền bạc & tài chính cá nhân",
+   "moTa": "1000 câu · 5 bảng × 10 câu · nghe tiếng Việt, nói tiếng Anh",
+   "soBang": 5,
+   "soDong": 10,
+   "svg": "/ren-luyen/svg/c1000-04.svg",
+   "link": "/ren-luyen/phong/c1000_04/0?a=all"
+  },
+  {
+   "ma": "c1000-05",
+   "ten": "5. Công việc & nghề nghiệp",
+   "moTa": "1000 câu · 5 bảng × 10 câu · nghe tiếng Việt, nói tiếng Anh",
+   "soBang": 5,
+   "soDong": 10,
+   "svg": "/ren-luyen/svg/c1000-05.svg",
+   "link": "/ren-luyen/phong/c1000_05/0?a=all"
+  },
+  {
+   "ma": "c1000-06",
+   "ten": "6. Học tập & cách học",
+   "moTa": "1000 câu · 5 bảng × 10 câu · nghe tiếng Việt, nói tiếng Anh",
+   "soBang": 5,
+   "soDong": 10,
+   "svg": "/ren-luyen/svg/c1000-06.svg",
+   "link": "/ren-luyen/phong/c1000_06/0?a=all"
+  },
+  {
+   "ma": "c1000-07",
+   "ten": "7. Giao tiếp & các mối quan hệ",
+   "moTa": "1000 câu · 5 bảng × 10 câu · nghe tiếng Việt, nói tiếng Anh",
+   "soBang": 5,
+   "soDong": 10,
+   "svg": "/ren-luyen/svg/c1000-07.svg",
+   "link": "/ren-luyen/phong/c1000_07/0?a=all"
+  },
+  {
+   "ma": "c1000-08",
+   "ten": "8. Gia đình & nuôi dạy con",
+   "moTa": "1000 câu · 5 bảng × 10 câu · nghe tiếng Việt, nói tiếng Anh",
+   "soBang": 5,
+   "soDong": 10,
+   "svg": "/ren-luyen/svg/c1000-08.svg",
+   "link": "/ren-luyen/phong/c1000_08/0?a=all"
+  },
+  {
+   "ma": "c1000-09",
+   "ten": "9. Thiên nhiên & môi trường",
+   "moTa": "1000 câu · 5 bảng × 10 câu · nghe tiếng Việt, nói tiếng Anh",
+   "soBang": 5,
+   "soDong": 10,
+   "svg": "/ren-luyen/svg/c1000-09.svg",
+   "link": "/ren-luyen/phong/c1000_09/0?a=all"
+  },
+  {
+   "ma": "c1000-10",
+   "ten": "10. Trái Đất, thời tiết & khí hậu",
+   "moTa": "1000 câu · 5 bảng × 10 câu · nghe tiếng Việt, nói tiếng Anh",
+   "soBang": 5,
+   "soDong": 10,
+   "svg": "/ren-luyen/svg/c1000-10.svg",
+   "link": "/ren-luyen/phong/c1000_10/0?a=all"
+  },
+  {
+   "ma": "c1000-11",
+   "ten": "11. Vũ trụ & thiên văn",
+   "moTa": "1000 câu · 5 bảng × 10 câu · nghe tiếng Việt, nói tiếng Anh",
+   "soBang": 5,
+   "soDong": 10,
+   "svg": "/ren-luyen/svg/c1000-11.svg",
+   "link": "/ren-luyen/phong/c1000_11/0?a=all"
+  },
+  {
+   "ma": "c1000-12",
+   "ten": "12. Động vật & thực vật",
+   "moTa": "1000 câu · 5 bảng × 10 câu · nghe tiếng Việt, nói tiếng Anh",
+   "soBang": 5,
+   "soDong": 10,
+   "svg": "/ren-luyen/svg/c1000-12.svg",
+   "link": "/ren-luyen/phong/c1000_12/0?a=all"
+  },
+  {
+   "ma": "c1000-13",
+   "ten": "13. Khoa học quanh ta",
+   "moTa": "1000 câu · 5 bảng × 10 câu · nghe tiếng Việt, nói tiếng Anh",
+   "soBang": 5,
+   "soDong": 10,
+   "svg": "/ren-luyen/svg/c1000-13.svg",
+   "link": "/ren-luyen/phong/c1000_13/0?a=all"
+  },
+  {
+   "ma": "c1000-14",
+   "ten": "14. Công nghệ, internet & an toàn mạng",
+   "moTa": "1000 câu · 5 bảng × 10 câu · nghe tiếng Việt, nói tiếng Anh",
+   "soBang": 5,
+   "soDong": 10,
+   "svg": "/ren-luyen/svg/c1000-14.svg",
+   "link": "/ren-luyen/phong/c1000_14/0?a=all"
+  },
+  {
+   "ma": "c1000-15",
+   "ten": "15. Lịch sử thế giới",
+   "moTa": "1000 câu · 5 bảng × 10 câu · nghe tiếng Việt, nói tiếng Anh",
+   "soBang": 5,
+   "soDong": 10,
+   "svg": "/ren-luyen/svg/c1000-15.svg",
+   "link": "/ren-luyen/phong/c1000_15/0?a=all"
+  },
+  {
+   "ma": "c1000-16",
+   "ten": "16. Địa lý & các quốc gia",
+   "moTa": "1000 câu · 5 bảng × 10 câu · nghe tiếng Việt, nói tiếng Anh",
+   "soBang": 5,
+   "soDong": 10,
+   "svg": "/ren-luyen/svg/c1000-16.svg",
+   "link": "/ren-luyen/phong/c1000_16/0?a=all"
+  },
+  {
+   "ma": "c1000-17",
+   "ten": "17. Xã hội & pháp luật cơ bản",
+   "moTa": "1000 câu · 5 bảng × 10 câu · nghe tiếng Việt, nói tiếng Anh",
+   "soBang": 5,
+   "soDong": 10,
+   "svg": "/ren-luyen/svg/c1000-17.svg",
+   "link": "/ren-luyen/phong/c1000_17/0?a=all"
+  },
+  {
+   "ma": "c1000-18",
+   "ten": "18. Kinh doanh & kinh tế",
+   "moTa": "1000 câu · 5 bảng × 10 câu · nghe tiếng Việt, nói tiếng Anh",
+   "soBang": 5,
+   "soDong": 10,
+   "svg": "/ren-luyen/svg/c1000-18.svg",
+   "link": "/ren-luyen/phong/c1000_18/0?a=all"
+  },
+  {
+   "ma": "c1000-19",
+   "ten": "19. Văn hoá, nghệ thuật & thể thao",
+   "moTa": "1000 câu · 5 bảng × 10 câu · nghe tiếng Việt, nói tiếng Anh",
+   "soBang": 5,
+   "soDong": 10,
+   "svg": "/ren-luyen/svg/c1000-19.svg",
+   "link": "/ren-luyen/phong/c1000_19/0?a=all"
+  },
+  {
+   "ma": "c1000-20",
+   "ten": "20. Tư duy, thói quen & phát triển bản thân",
+   "moTa": "1000 câu · 5 bảng × 10 câu · nghe tiếng Việt, nói tiếng Anh",
+   "soBang": 5,
+   "soDong": 10,
+   "svg": "/ren-luyen/svg/c1000-20.svg",
+   "link": "/ren-luyen/phong/c1000_20/0?a=all"
+  },
   {
    "ma": "a",
    "ten": "Bộ A",

@@ -1,0 +1,69 @@
+{
+ "id": "14-3",
+ "ten": "Bài 14 · Bảng 3 · Mật khẩu và bảo vệ tài khoản",
+ "tenEn": "Passwords and Account Security",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "dong": [
+  {
+   "vi": "Mật khẩu mạnh thì dài và kết hợp chữ cái, chữ số và ký hiệu.",
+   "en": "A strong password is long and mixes letters, numbers and symbols.",
+   "ipa": "/ə strɔŋ ˈpæsˌwərd ɪz lɔŋ ənd ˈmɪksɪz ˈlɛtərz, ˈnəmbərz ənd ˈsɪmbəlz/",
+   "am": "/audio/C1000/C1000_14-3-01.mp3"
+  },
+  {
+   "vi": "Một cụm mật khẩu dài gồm vài từ ngẫu nhiên thì rất khó đoán.",
+   "en": "A long passphrase of several random words is hard to guess.",
+   "ipa": "/ə lɔŋ ˈpæsˌfreɪz əv ˈsɛvərəl ˈrændəm wərdz ɪz hɑrd tɪ gɛs/",
+   "am": "/audio/C1000/C1000_14-3-02.mp3"
+  },
+  {
+   "vi": "Dùng cùng một mật khẩu cho nhiều tài khoản là rất rủi ro.",
+   "en": "Using the same password for many accounts is very risky.",
+   "ipa": "/ˈjuzɪŋ ðə seɪm ˈpæsˌwərd fər ˈmɛni əˈkaʊnts ɪz ˈvɛri ˈrɪski/",
+   "am": "/audio/C1000/C1000_14-3-03.mp3"
+  },
+  {
+   "vi": "Trình quản lý mật khẩu ghi nhớ an toàn một mật khẩu khác nhau cho mỗi tài khoản.",
+   "en": "A password manager safely remembers a different password for each account.",
+   "ipa": "/ə ˈpæsˌwərd ˈmænɪʤər ˈseɪfli rɪˈmɛmbərz ə ˈdɪfərənt ˈpæsˌwərd fər iʧ əˈkaʊnt/",
+   "am": "/audio/C1000/C1000_14-3-04.mp3"
+  },
+  {
+   "vi": "Xác minh hai bước thêm một lớp kiểm tra thứ hai, chẳng hạn mã gửi về điện thoại.",
+   "en": "Two-step verification adds a second check, such as a code on your phone.",
+   "ipa": "/tustɛp ˌvɛrəfəˈkeɪʃən ædz ə ˈsɛkənd ʧɛk, səʧ ɛz ə koʊd ɔn jʊr foʊn/",
+   "am": "/audio/C1000/C1000_14-3-05.mp3"
+  },
+  {
+   "vi": "Ngân hàng thật không bao giờ hỏi mật khẩu hay mã dùng một lần của bạn qua điện thoại.",
+   "en": "Real banks never ask for your password or one-time code by phone.",
+   "ipa": "/ril bæŋks ˈnɛvər æsk fər jʊr ˈpæsˌwərd ər wəntaɪm koʊd baɪ foʊn/",
+   "am": "/audio/C1000/C1000_14-3-06.mp3"
+  },
+  {
+   "vi": "Biểu tượng ổ khoá trên trình duyệt nghĩa là kết nối đã được mã hoá.",
+   "en": "A padlock icon in the browser means the connection is encrypted.",
+   "ipa": "/ə ˈpæˌdlɑk ˈaɪkɑn ɪn ðə ˈbraʊzər minz ðə kəˈnɛkʃən ɪz ɪnˈkrɪptɪd/",
+   "am": "/audio/C1000/C1000_14-3-07.mp3"
+  },
+  {
+   "vi": "Biểu tượng ổ khoá không chứng minh rằng trang web đó trung thực.",
+   "en": "A padlock icon does not prove that a website is honest.",
+   "ipa": "/ə ˈpæˌdlɑk ˈaɪkɑn dɪz nɑt pruv ðət ə ˈwɛbˌsaɪt ɪz ˈɑnəst/",
+   "am": "/audio/C1000/C1000_14-3-08.mp3"
+  },
+  {
+   "vi": "Mạng Wi-Fi công cộng có thể kém an toàn hơn mạng riêng ở nhà bạn.",
+   "en": "Public Wi-Fi networks can be less safe than your own home network.",
+   "ipa": "/ˈpəblɪk ˈwaɪfaɪ ˈnɛtˌwərks kən bi lɛs seɪf ðən jʊr oʊn hoʊm ˈnɛtˌwərk/",
+   "am": "/audio/C1000/C1000_14-3-09.mp3"
+  },
+  {
+   "vi": "Sao lưu tệp quan trọng giúp bảo vệ chúng nếu thiết bị bị mất hoặc hỏng.",
+   "en": "Backing up important files protects them if your device is lost or broken.",
+   "ipa": "/ˈbækɪŋ əp ˌɪmˈpɔrtənt faɪlz prəˈtɛkts ðɛm ɪf jʊr dɪˈvaɪs ɪz lɔst ər ˈbroʊkən/",
+   "am": "/audio/C1000/C1000_14-3-10.mp3"
+  }
+ ]
+}

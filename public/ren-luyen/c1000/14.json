@@ -1,0 +1,386 @@
+{
+ "id": "14",
+ "ten": "Bài 14 · Công nghệ, internet & an toàn mạng",
+ "tenEn": "Technology, the Internet and Online Safety",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "bang": [
+  {
+   "id": "14-1",
+   "so": 1,
+   "ten": "Máy tính hoạt động thế nào"
+  },
+  {
+   "id": "14-2",
+   "so": 2,
+   "ten": "Internet và web"
+  },
+  {
+   "id": "14-3",
+   "so": 3,
+   "ten": "Mật khẩu và bảo vệ tài khoản"
+  },
+  {
+   "id": "14-4",
+   "so": 4,
+   "ten": "Lừa đảo, mã độc và tin giả"
+  },
+  {
+   "id": "14-5",
+   "so": 5,
+   "ten": "Thói quen số lành mạnh và quyền riêng tư"
+  }
+ ],
+ "dong": [
+  {
+   "vi": "Máy tính lưu mọi thông tin dưới dạng các số một và số không.",
+   "en": "A computer stores all information as ones and zeros.",
+   "ipa": "/ə kəmˈpjutər stɔrz ɔl ˌɪnˌfɔrˈmeɪʃən ɛz wənz ənd ˈzɪroʊz/",
+   "am": "/audio/C1000/C1000_14-1-01.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Bộ xử lý là bộ phận của máy tính thực hiện các lệnh.",
+   "en": "The processor is the part of a computer that follows instructions.",
+   "ipa": "/ðə ˈprɑˌsɛsər ɪz ðə pɑrt əv ə kəmˈpjutər ðət ˈfɑloʊz ˌɪnˈstrəkʃənz/",
+   "am": "/audio/C1000/C1000_14-1-02.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Bộ nhớ giữ dữ liệu tạm thời, còn bộ lưu trữ giữ tệp cả khi đã tắt nguồn.",
+   "en": "Memory holds data temporarily, while storage keeps files after the power is off.",
+   "ipa": "/ˈmɛməri hoʊldz ˈdætə ˌtɛmpərˈɛrəli, waɪl ˈstɔrɪʤ kips faɪlz ˈæftər ðə paʊər ɪz ɔf/",
+   "am": "/audio/C1000/C1000_14-1-03.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Phần mềm là tập hợp các lệnh cho phần cứng biết phải làm gì.",
+   "en": "Software is a set of instructions that tells hardware what to do.",
+   "ipa": "/ˈsɔfˌwɛr ɪz ə sɛt əv ˌɪnˈstrəkʃənz ðət tɛlz ˈhɑrdˌwɛr wət tɪ du/",
+   "am": "/audio/C1000/C1000_14-1-04.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Hệ điều hành quản lý phần cứng và chạy các chương trình khác.",
+   "en": "An operating system manages the hardware and runs other programs.",
+   "ipa": "/ən ˈɔpərˌeɪtɪŋ ˈsɪstəm ˈmænɪʤɪz ðə ˈhɑrdˌwɛr ənd rənz ˈəðər ˈproʊˌgræmz/",
+   "am": "/audio/C1000/C1000_14-1-05.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Bàn phím và chuột là thiết bị nhập liệu cho máy tính.",
+   "en": "A keyboard and a mouse are input devices for a computer.",
+   "ipa": "/ə ˈkiˌbɔrd ənd ə maʊs ər ˈɪnˌpʊt dɪˈvaɪsɪz fər ə kəmˈpjutər/",
+   "am": "/audio/C1000/C1000_14-1-06.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Điện thoại thông minh là một chiếc máy tính nhỏ có điện thoại, máy ảnh và cảm biến.",
+   "en": "A smartphone is a small computer with a phone, camera and sensors.",
+   "ipa": "/ə ˈsmɑrtˌfoʊn ɪz ə smɔl kəmˈpjutər wɪθ ə foʊn, ˈkæmərə ənd ˈsɛnsərz/",
+   "am": "/audio/C1000/C1000_14-1-07.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Cập nhật phần mềm thường xuyên giúp sửa lỗi và vá các lỗ hổng bảo mật.",
+   "en": "Updating software regularly fixes errors and closes security holes.",
+   "ipa": "/ˈəpˌdeɪtɪŋ ˈsɔfˌwɛr ˈrɛgjələrli ˈfɪksɪz ˈɛrərz ənd ˈkloʊzɪz sɪˈkjʊrəti hoʊlz/",
+   "am": "/audio/C1000/C1000_14-1-08.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Trí tuệ nhân tạo cho phép máy tính học các quy luật từ lượng dữ liệu lớn.",
+   "en": "Artificial intelligence lets computers learn patterns from large amounts of data.",
+   "ipa": "/ˌɑrtəˈfɪʃəl ˌɪnˈtɛləʤəns lɛts kəmˈpjutərz lərn ˈpætərnz frəm lɑrʤ əˈmaʊnts əv ˈdætə/",
+   "am": "/audio/C1000/C1000_14-1-09.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Những máy tính điện tử đầu tiên to bằng cả một căn phòng.",
+   "en": "The first electronic computers were as big as a whole room.",
+   "ipa": "/ðə fərst ˌɪˌlɛkˈtrɑnɪk kəmˈpjutərz wər ɛz bɪg ɛz ə hoʊl rum/",
+   "am": "/audio/C1000/C1000_14-1-10.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Internet là một mạng khổng lồ kết nối các máy tính trên khắp thế giới.",
+   "en": "The internet is a huge network that connects computers around the world.",
+   "ipa": "/ðə ˈɪntərˌnɛt ɪz ə juʤ ˈnɛtˌwərk ðət kəˈnɛkts kəmˈpjutərz əraʊnd ðə wərld/",
+   "am": "/audio/C1000/C1000_14-2-01.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Các trang web được lưu trên những máy tính gọi là máy chủ.",
+   "en": "Websites are stored on computers called servers.",
+   "ipa": "/ˈwɛbˌsaɪts ər stɔrd ɔn kəmˈpjutərz kɔld ˈsərvərz/",
+   "am": "/audio/C1000/C1000_14-2-02.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Web chỉ là một trong nhiều dịch vụ chạy trên internet.",
+   "en": "The web is only one of many services that run on the internet.",
+   "ipa": "/ðə wɛb ɪz ˈoʊnli wən əv ˈmɛni ˈsərvɪsɪz ðət rən ɔn ðə ˈɪntərˌnɛt/",
+   "am": "/audio/C1000/C1000_14-2-03.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Các thiết bị trên internet tìm thấy nhau nhờ những địa chỉ dạng số.",
+   "en": "Devices on the internet find each other using numerical addresses.",
+   "ipa": "/dɪˈvaɪsɪz ɔn ðə ˈɪntərˌnɛt faɪnd iʧ ˈəðər ˈjuzɪŋ nuˈmɛrɪkəl ˈæˈdrɛsɪz/",
+   "am": "/audio/C1000/C1000_14-2-04.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Trình duyệt web là chương trình hiển thị các trang web.",
+   "en": "A web browser is a program that displays web pages.",
+   "ipa": "/ə wɛb ˈbraʊzər ɪz ə ˈproʊˌgræm ðət dɪˈspleɪz wɛb ˈpeɪʤɪz/",
+   "am": "/audio/C1000/C1000_14-2-05.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Công cụ tìm kiếm tìm trang web bằng cách tra một chỉ mục khổng lồ của web.",
+   "en": "A search engine finds pages by searching a huge index of the web.",
+   "ipa": "/ə sərʧ ˈɪnʤən faɪndz ˈpeɪʤɪz baɪ ˈsərʧɪŋ ə juʤ ˈɪndɛks əv ðə wɛb/",
+   "am": "/audio/C1000/C1000_14-2-06.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Phần lớn dữ liệu internet đi giữa các châu lục qua cáp dưới đáy biển.",
+   "en": "Most internet data travels between continents through cables under the sea.",
+   "ipa": "/moʊst ˈɪntərˌnɛt ˈdætə ˈtrævəlz bɪtˈwin ˈkɑntənənts θru ˈkeɪbəlz ˈəndər ðə si/",
+   "am": "/audio/C1000/C1000_14-2-07.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Wi-Fi dùng sóng vô tuyến để kết nối thiết bị mà không cần dây cáp.",
+   "en": "Wi-Fi uses radio waves to connect devices without cables.",
+   "ipa": "/ˈwaɪfaɪ ˈjuzɪz ˈreɪdiˌoʊ weɪvz tɪ kəˈnɛkt dɪˈvaɪsɪz wɪˈθaʊt ˈkeɪbəlz/",
+   "am": "/audio/C1000/C1000_14-2-08.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Lưu trữ đám mây giữ tệp của bạn trên máy chủ ở xa thay vì trên thiết bị.",
+   "en": "Cloud storage keeps your files on remote servers instead of your device.",
+   "ipa": "/klaʊd ˈstɔrɪʤ kips jʊr faɪlz ɔn rɪˈmoʊt ˈsərvərz ˌɪnˈstɛd əv jʊr dɪˈvaɪs/",
+   "am": "/audio/C1000/C1000_14-2-09.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Thư điện tử đi qua các máy chủ thư trước khi đến người nhận.",
+   "en": "Email messages travel through mail servers before reaching the receiver.",
+   "ipa": "/iˈmeɪl ˈmɛsɪʤɪz ˈtrævəl θru meɪl ˈsərvərz ˌbiˈfɔr ˈriʧɪŋ ðə rɪˈsivər/",
+   "am": "/audio/C1000/C1000_14-2-10.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Mật khẩu mạnh thì dài và kết hợp chữ cái, chữ số và ký hiệu.",
+   "en": "A strong password is long and mixes letters, numbers and symbols.",
+   "ipa": "/ə strɔŋ ˈpæsˌwərd ɪz lɔŋ ənd ˈmɪksɪz ˈlɛtərz, ˈnəmbərz ənd ˈsɪmbəlz/",
+   "am": "/audio/C1000/C1000_14-3-01.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Một cụm mật khẩu dài gồm vài từ ngẫu nhiên thì rất khó đoán.",
+   "en": "A long passphrase of several random words is hard to guess.",
+   "ipa": "/ə lɔŋ ˈpæsˌfreɪz əv ˈsɛvərəl ˈrændəm wərdz ɪz hɑrd tɪ gɛs/",
+   "am": "/audio/C1000/C1000_14-3-02.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Dùng cùng một mật khẩu cho nhiều tài khoản là rất rủi ro.",
+   "en": "Using the same password for many accounts is very risky.",
+   "ipa": "/ˈjuzɪŋ ðə seɪm ˈpæsˌwərd fər ˈmɛni əˈkaʊnts ɪz ˈvɛri ˈrɪski/",
+   "am": "/audio/C1000/C1000_14-3-03.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Trình quản lý mật khẩu ghi nhớ an toàn một mật khẩu khác nhau cho mỗi tài khoản.",
+   "en": "A password manager safely remembers a different password for each account.",
+   "ipa": "/ə ˈpæsˌwərd ˈmænɪʤər ˈseɪfli rɪˈmɛmbərz ə ˈdɪfərənt ˈpæsˌwərd fər iʧ əˈkaʊnt/",
+   "am": "/audio/C1000/C1000_14-3-04.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Xác minh hai bước thêm một lớp kiểm tra thứ hai, chẳng hạn mã gửi về điện thoại.",
+   "en": "Two-step verification adds a second check, such as a code on your phone.",
+   "ipa": "/tustɛp ˌvɛrəfəˈkeɪʃən ædz ə ˈsɛkənd ʧɛk, səʧ ɛz ə koʊd ɔn jʊr foʊn/",
+   "am": "/audio/C1000/C1000_14-3-05.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Ngân hàng thật không bao giờ hỏi mật khẩu hay mã dùng một lần của bạn qua điện thoại.",
+   "en": "Real banks never ask for your password or one-time code by phone.",
+   "ipa": "/ril bæŋks ˈnɛvər æsk fər jʊr ˈpæsˌwərd ər wəntaɪm koʊd baɪ foʊn/",
+   "am": "/audio/C1000/C1000_14-3-06.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Biểu tượng ổ khoá trên trình duyệt nghĩa là kết nối đã được mã hoá.",
+   "en": "A padlock icon in the browser means the connection is encrypted.",
+   "ipa": "/ə ˈpæˌdlɑk ˈaɪkɑn ɪn ðə ˈbraʊzər minz ðə kəˈnɛkʃən ɪz ɪnˈkrɪptɪd/",
+   "am": "/audio/C1000/C1000_14-3-07.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Biểu tượng ổ khoá không chứng minh rằng trang web đó trung thực.",
+   "en": "A padlock icon does not prove that a website is honest.",
+   "ipa": "/ə ˈpæˌdlɑk ˈaɪkɑn dɪz nɑt pruv ðət ə ˈwɛbˌsaɪt ɪz ˈɑnəst/",
+   "am": "/audio/C1000/C1000_14-3-08.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Mạng Wi-Fi công cộng có thể kém an toàn hơn mạng riêng ở nhà bạn.",
+   "en": "Public Wi-Fi networks can be less safe than your own home network.",
+   "ipa": "/ˈpəblɪk ˈwaɪfaɪ ˈnɛtˌwərks kən bi lɛs seɪf ðən jʊr oʊn hoʊm ˈnɛtˌwərk/",
+   "am": "/audio/C1000/C1000_14-3-09.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Sao lưu tệp quan trọng giúp bảo vệ chúng nếu thiết bị bị mất hoặc hỏng.",
+   "en": "Backing up important files protects them if your device is lost or broken.",
+   "ipa": "/ˈbækɪŋ əp ˌɪmˈpɔrtənt faɪlz prəˈtɛkts ðɛm ɪf jʊr dɪˈvaɪs ɪz lɔst ər ˈbroʊkən/",
+   "am": "/audio/C1000/C1000_14-3-10.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Tin nhắn lừa đảo giả danh các công ty đáng tin cậy để đánh cắp thông tin.",
+   "en": "Phishing messages pretend to come from trusted companies to steal information.",
+   "ipa": "/ˈfɪʃɪŋ ˈmɛsɪʤɪz priˈtɛnd tɪ kəm frəm ˈtrəstɪd ˈkəmpəˌniz tɪ stil ˌɪnˌfɔrˈmeɪʃən/",
+   "am": "/audio/C1000/C1000_14-4-01.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Kẻ lừa đảo thường tạo cảm giác gấp gáp để nạn nhân hành động mà không suy nghĩ.",
+   "en": "Scammers often create a sense of urgency so victims act without thinking.",
+   "ipa": "/ˈskæmərz ˈɔfən kriˈeɪt ə sɛns əv ˈərʤənsi soʊ ˈvɪktɪmz ækt wɪˈθaʊt ˈθɪŋkɪŋ/",
+   "am": "/audio/C1000/C1000_14-4-02.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Một lời mời chào tốt đến khó tin thường là lừa đảo.",
+   "en": "An offer that seems too good to be true is usually a scam.",
+   "ipa": "/ən ˈɔfər ðət simz tu gʊd tɪ bi tru ɪz ˈjuʒəwəli ə skæm/",
+   "am": "/audio/C1000/C1000_14-4-03.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Bấm vào đường liên kết lạ trong tin nhắn có thể cài phần mềm độc hại lên thiết bị của bạn.",
+   "en": "Clicking unknown links in messages can install harmful software on your device.",
+   "ipa": "/ˈklɪkɪŋ ənˈnoʊn lɪŋks ɪn ˈmɛsɪʤɪz kən ˌɪnˈstɔl ˈhɑrmfəl ˈsɔfˌwɛr ɔn jʊr dɪˈvaɪs/",
+   "am": "/audio/C1000/C1000_14-4-04.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Mã độc là phần mềm có hại có thể đánh cắp dữ liệu hoặc làm hỏng thiết bị.",
+   "en": "Malware is harmful software that can steal data or damage devices.",
+   "ipa": "/ˈmælˌwɛr ɪz ˈhɑrmfəl ˈsɔfˌwɛr ðət kən stil ˈdætə ər ˈdæmɪʤ dɪˈvaɪsɪz/",
+   "am": "/audio/C1000/C1000_14-4-05.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Mã độc tống tiền khoá các tệp của bạn và đòi tiền để mở khoá.",
+   "en": "Ransomware locks your files and demands money to unlock them.",
+   "ipa": "/ˈrænsəmˌwɛr lɑks jʊr faɪlz ənd dɪˈmændz ˈməni tɪ ənˈlɑk ðɛm/",
+   "am": "/audio/C1000/C1000_14-4-06.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Kẻ lừa đảo đôi khi giả làm người thân đang cần tiền gấp.",
+   "en": "Scammers sometimes pretend to be relatives who urgently need money.",
+   "ipa": "/ˈskæmərz ˈsəmˌtaɪmz priˈtɛnd tɪ bi ˈrɛlətɪvz hu ˈərʤəntli nid ˈməni/",
+   "am": "/audio/C1000/C1000_14-4-07.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Tin giả thường dùng tiêu đề gây sốc để khiến người ta chia sẻ thật nhanh.",
+   "en": "Fake news often uses shocking headlines to make people share it quickly.",
+   "ipa": "/feɪk nuz ˈɔfən ˈjuzɪz ˈʃɑkɪŋ ˈhɛˌdlaɪnz tɪ meɪk ˈpipəl ʃɛr ɪt ˈkwɪkli/",
+   "am": "/audio/C1000/C1000_14-4-08.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Đối chiếu nhiều nguồn đáng tin cậy giúp bạn phát hiện thông tin sai.",
+   "en": "Checking several reliable sources helps you spot false information.",
+   "ipa": "/ˈʧɛkɪŋ ˈsɛvərəl rɪˈlaɪəbəl ˈsɔrsəz hɛlps ju spɑt fɔls ˌɪnˌfɔrˈmeɪʃən/",
+   "am": "/audio/C1000/C1000_14-4-09.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Ngày nay, ảnh và video có thể bị máy tính chỉnh sửa hoặc làm giả rất giống thật.",
+   "en": "Today, photos and videos can be edited or faked very convincingly by computers.",
+   "ipa": "/təˈdeɪ, ˈfoʊˌtoʊz ənd ˈvɪdioʊz kən bi ˈɛdɪtɪd ər feɪkt ˈvɛri kənˈvɪnsɪŋli baɪ kəmˈpjutərz/",
+   "am": "/audio/C1000/C1000_14-4-10.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Mọi thứ đăng lên mạng đều có thể bị sao chép và tồn tại mãi mãi.",
+   "en": "Anything posted online can be copied and may stay there forever.",
+   "ipa": "/ˈɛniˌθɪŋ ˈpoʊstɪd ˈɔnˌlaɪn kən bi ˈkɑpid ənd meɪ steɪ ðɛr fərˈɛvər/",
+   "am": "/audio/C1000/C1000_14-5-01.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Công khai địa chỉ nhà trên mạng có thể đe doạ sự an toàn của bạn.",
+   "en": "Sharing your home address publicly online can put your safety at risk.",
+   "ipa": "/ˈʃɛrɪŋ jʊr hoʊm ˈæˌdrɛs ˈpəblɪkli ˈɔnˌlaɪn kən pʊt jʊr ˈseɪfti æt rɪsk/",
+   "am": "/audio/C1000/C1000_14-5-02.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Nhiều ứng dụng miễn phí kiếm tiền bằng cách thu thập và sử dụng dữ liệu cá nhân.",
+   "en": "Many free apps make money by collecting and using personal data.",
+   "ipa": "/ˈmɛni fri æps meɪk ˈməni baɪ kəˈlɛktɪŋ ənd ˈjuzɪŋ ˈpərsɪnəl ˈdætə/",
+   "am": "/audio/C1000/C1000_14-5-03.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Kiểm tra quyền truy cập của ứng dụng giúp bảo vệ vị trí, danh bạ và ảnh của bạn.",
+   "en": "Checking app permissions helps protect your location, contacts and photos.",
+   "ipa": "/ˈʧɛkɪŋ æp pərˈmɪʃənz hɛlps prəˈtɛkt jʊr loʊˈkeɪʃən, ˈkɑnˌtækts ənd ˈfoʊˌtoʊz/",
+   "am": "/audio/C1000/C1000_14-5-04.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Dùng màn hình vào đêm khuya có thể khiến bạn khó ngủ hơn.",
+   "en": "Using screens late at night can make it harder to fall asleep.",
+   "ipa": "/ˈjuzɪŋ skrinz leɪt æt naɪt kən meɪk ɪt ˈhɑrdər tɪ fɔl əsˈlip/",
+   "am": "/audio/C1000/C1000_14-5-05.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Thường xuyên rời mắt khỏi màn hình giúp giảm mỏi mắt.",
+   "en": "Looking away from the screen regularly helps reduce tired eyes.",
+   "ipa": "/ˈlʊkɪŋ əˈweɪ frəm ðə skrin ˈrɛgjələrli hɛlps rɪˈdus taɪərd aɪz/",
+   "am": "/audio/C1000/C1000_14-5-06.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Tổ chức Y tế Thế giới khuyên trẻ dưới một tuổi không nên xem màn hình.",
+   "en": "The World Health Organization advises no screen time for babies under one year old.",
+   "ipa": "/ðə wərld hɛlθ ˌɔrgənəˈzeɪʃən ædˈvaɪzɪz noʊ skrin taɪm fər ˈbeɪbiz ˈəndər wən jɪr oʊld/",
+   "am": "/audio/C1000/C1000_14-5-07.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Bắt nạt trên mạng có thể gây tổn hại nghiêm trọng và nên được báo cho một người lớn đáng tin cậy.",
+   "en": "Cyberbullying can cause serious harm and should be reported to a trusted adult.",
+   "ipa": "/ˈsaɪbərˌbʊliɪŋ kən kɔz ˈsɪriəs hɑrm ənd ʃʊd bi ˌriˈpɔrtəd tɪ ə ˈtrəstɪd ˈædəlt/",
+   "am": "/audio/C1000/C1000_14-5-08.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Người lạ trên mạng có thể nói dối về tuổi tác và danh tính của họ.",
+   "en": "Strangers online may lie about their age and identity.",
+   "ipa": "/ˈstreɪnʤərz ˈɔnˌlaɪn meɪ laɪ əˈbaʊt ðɛr eɪʤ ənd aɪˈdɛntəˌti/",
+   "am": "/audio/C1000/C1000_14-5-09.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Nhiều ứng dụng mạng xã hội được thiết kế để giữ người dùng lướt lâu hơn.",
+   "en": "Many social media apps are designed to keep users scrolling longer.",
+   "ipa": "/ˈmɛni ˈsoʊʃəl ˈmidiə æps ər dɪˈzaɪnd tɪ kip ˈjuzərz ˈskroʊlɪŋ ˈlɔŋgər/",
+   "am": "/audio/C1000/C1000_14-5-10.mp3",
+   "bang": 5
+  }
+ ]
+}

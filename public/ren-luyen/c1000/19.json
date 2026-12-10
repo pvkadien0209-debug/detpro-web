@@ -1,0 +1,386 @@
+{
+ "id": "19",
+ "ten": "Bài 19 · Văn hoá, nghệ thuật & thể thao",
+ "tenEn": "Culture, Arts and Sports",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "bang": [
+  {
+   "id": "19-1",
+   "so": 1,
+   "ten": "Âm nhạc"
+  },
+  {
+   "id": "19-2",
+   "so": 2,
+   "ten": "Hội hoạ & kiến trúc"
+  },
+  {
+   "id": "19-3",
+   "so": 3,
+   "ten": "Văn học, sân khấu & điện ảnh"
+  },
+  {
+   "id": "19-4",
+   "so": 4,
+   "ten": "Thể thao & Thế vận hội"
+  },
+  {
+   "id": "19-5",
+   "so": 5,
+   "ten": "Phong tục & lễ hội"
+  }
+ ],
+ "dong": [
+  {
+   "vi": "Beethoven vẫn tiếp tục sáng tác nhạc ngay cả khi ông gần như bị điếc hoàn toàn.",
+   "en": "Beethoven kept composing music even after he became almost completely deaf.",
+   "ipa": "/ˈbeɪtoʊvən kɛpt kəmˈpoʊzɪŋ ˈmjuzɪk ˈivɪn ˈæftər hi bɪˈkeɪm ˈɔlˌmoʊst kəmˈplitli dɛf/",
+   "am": "/audio/C1000/C1000_19-1-01.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Mozart bắt đầu sáng tác nhạc khi mới năm tuổi.",
+   "en": "Mozart started writing music when he was only five years old.",
+   "ipa": "/ˈmoʊzɑrt ˈstɑrtɪd ˈraɪtɪŋ ˈmjuzɪk wɪn hi wɑz ˈoʊnli faɪv jɪrz oʊld/",
+   "am": "/audio/C1000/C1000_19-1-02.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Một cây đàn piano tiêu chuẩn có tám mươi tám phím, cả đen lẫn trắng.",
+   "en": "A standard piano has eighty-eight keys, both black and white.",
+   "ipa": "/ə ˈstændərd piˈænə həz ˈeɪtieɪt kiz, boʊθ blæk ənd waɪt/",
+   "am": "/audio/C1000/C1000_19-1-03.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Dàn nhạc giao hưởng có bốn nhóm nhạc cụ chính.",
+   "en": "A symphony orchestra has four main families of instruments.",
+   "ipa": "/ə ˈsɪmfəni ˈɔrkəstrə həz fɔr meɪn ˈfæməliz əv ˈɪnstrəmənts/",
+   "am": "/audio/C1000/C1000_19-1-04.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Đàn bầu của Việt Nam là một nhạc cụ chỉ có một dây.",
+   "en": "The Vietnamese dan bau is an instrument with only one string.",
+   "ipa": "/ðə viˌɛtnɑˈmis dæn baʊ ɪz ən ˈɪnstrəmənt wɪθ ˈoʊnli wən strɪŋ/",
+   "am": "/audio/C1000/C1000_19-1-05.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "UNESCO công nhận dân ca quan họ là di sản văn hoá phi vật thể.",
+   "en": "UNESCO recognizes Quan ho folk singing as an intangible cultural heritage.",
+   "ipa": "/juˈnɛˌskoʊ ˈrɛkəgˌnaɪzɪz kwɔn hoʊ foʊk ˈsɪŋɪŋ ɛz ən ˌɪnˈtænʤəbəl ˈkəlʧərəl ˈhɛrɪtɪʤ/",
+   "am": "/audio/C1000/C1000_19-1-06.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Nhịp độ cho nhạc công biết nên chơi bản nhạc nhanh hay chậm.",
+   "en": "Tempo tells musicians how fast or slow to play a piece.",
+   "ipa": "/ˈtɛmˌpoʊ tɛlz mjuˈzɪʃənz haʊ fæst ər sloʊ tɪ pleɪ ə pis/",
+   "am": "/audio/C1000/C1000_19-1-07.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Học chơi một nhạc cụ có thể cải thiện trí nhớ và sự tập trung.",
+   "en": "Learning to play an instrument can improve memory and concentration.",
+   "ipa": "/ˈlərnɪŋ tɪ pleɪ ən ˈɪnstrəmənt kən ˌɪmˈpruv ˈmɛməri ənd ˌkɑnsənˈtreɪʃən/",
+   "am": "/audio/C1000/C1000_19-1-08.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Phần lớn âm nhạc phương Tây được xây dựng trên thang âm bảy nốt.",
+   "en": "Most Western music is built on a scale of seven notes.",
+   "ipa": "/moʊst ˈwɛstərn ˈmjuzɪk ɪz bɪlt ɔn ə skeɪl əv ˈsɛvən noʊts/",
+   "am": "/audio/C1000/C1000_19-1-09.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Nhạc jazz ra đời ở Hoa Kỳ vào đầu thế kỷ hai mươi.",
+   "en": "Jazz was born in the United States in the early twentieth century.",
+   "ipa": "/ʤæz wɑz bɔrn ɪn ðə juˈnaɪtɪd steɪts ɪn ðə ˈərli ˈtwɛnˌtiɛθ ˈsɛnʧəri/",
+   "am": "/audio/C1000/C1000_19-1-10.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Claude Monet là một trong những người đi đầu trường phái hội hoạ Ấn tượng.",
+   "en": "Claude Monet was one of the leaders of Impressionist painting.",
+   "ipa": "/klɔd moʊˈneɪ wɑz wən əv ðə ˈlidərz əv ˌɪmˈprɛʃənɪst ˈpeɪnɪŋ/",
+   "am": "/audio/C1000/C1000_19-2-01.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Vincent van Gogh bán được rất ít tranh khi còn sống.",
+   "en": "Vincent van Gogh sold very few paintings during his lifetime.",
+   "ipa": "/ˈvɪnsɪnt væn goʊ soʊld ˈvɛri fju ˈpeɪnɪŋz ˈdʊrɪŋ hɪz ˈlaɪfˌtaɪm/",
+   "am": "/audio/C1000/C1000_19-2-02.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Picasso đã góp phần tạo ra trường phái hội hoạ gọi là Lập thể.",
+   "en": "Picasso helped create a painting style called Cubism.",
+   "ipa": "/pɪˈkɑsoʊ hɛlpt kriˈeɪt ə ˈpeɪnɪŋ staɪl kɔld ˈkjubɪzəm/",
+   "am": "/audio/C1000/C1000_19-2-03.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Ba màu cơ bản trong hội hoạ là đỏ, vàng và xanh lam.",
+   "en": "The three primary colors in painting are red, yellow and blue.",
+   "ipa": "/ðə θri ˈpraɪˌmɛri ˈkələrz ɪn ˈpeɪnɪŋ ər rɛd, ˈjɛloʊ ənd blu/",
+   "am": "/audio/C1000/C1000_19-2-04.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Pha sơn xanh lam với sơn vàng sẽ cho ra màu xanh lá.",
+   "en": "Mixing blue and yellow paint gives you green.",
+   "ipa": "/ˈmɪksɪŋ blu ənd ˈjɛloʊ peɪnt gɪvz ju grin/",
+   "am": "/audio/C1000/C1000_19-2-05.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Tranh dân gian Đông Hồ được in từ những bản khắc gỗ.",
+   "en": "Dong Ho folk paintings are printed from carved wooden blocks.",
+   "ipa": "/dɔŋg hoʊ foʊk ˈpeɪnɪŋz ər ˈprɪnɪd frəm kɑrvd ˈwʊdən blɑks/",
+   "am": "/audio/C1000/C1000_19-2-06.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Đại kim tự tháp Giza được xây dựng cách đây hơn bốn nghìn năm.",
+   "en": "The Great Pyramid of Giza was built more than four thousand years ago.",
+   "ipa": "/ðə greɪt ˈpɪrəmɪd əv ˈgɪzə wɑz bɪlt mɔr ðən fɔr ˈθaʊzənd jɪrz əˈgoʊ/",
+   "am": "/audio/C1000/C1000_19-2-07.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Một vị hoàng đế đã xây lăng Taj Mahal để tưởng nhớ vợ mình.",
+   "en": "An emperor built the Taj Mahal in memory of his wife.",
+   "ipa": "/ən ˈɛmpərər bɪlt ðə tɑʒ məˈhɑl ɪn ˈmɛməri əv hɪz waɪf/",
+   "am": "/audio/C1000/C1000_19-2-08.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Kinh thành Huế từng là nơi đóng đô của triều Nguyễn.",
+   "en": "The Hue Imperial City was the seat of the Nguyen dynasty.",
+   "ipa": "/ðə hju ˌɪmˈpɪriəl ˈsɪti wɑz ðə sit əv ðə nuˈjɛn ˈdaɪnəsti/",
+   "am": "/audio/C1000/C1000_19-2-09.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Tháp Eiffel được xây ở Paris vào cuối thế kỷ mười chín.",
+   "en": "The Eiffel Tower was built in Paris in the late nineteenth century.",
+   "ipa": "/ðə ˈaɪfəl taʊər wɑz bɪlt ɪn ˈpɛrɪs ɪn ðə leɪt ˈnaɪnˈtinθ ˈsɛnʧəri/",
+   "am": "/audio/C1000/C1000_19-2-10.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Shakespeare viết Romeo và Juliet, một bi kịch nổi tiếng về tình yêu tuổi trẻ.",
+   "en": "Shakespeare wrote Romeo and Juliet, a famous tragedy about young love.",
+   "ipa": "/ˈʃeɪkˌspir roʊt ˈroʊmiˌoʊ ənd ˈʤuliˌɛt, ə ˈfeɪməs ˈtræʤədi əˈbaʊt jəŋ ləv/",
+   "am": "/audio/C1000/C1000_19-3-01.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Nguyễn Du viết Truyện Kiều với hơn ba nghìn câu thơ.",
+   "en": "Nguyen Du wrote The Tale of Kieu in over three thousand lines of verse.",
+   "ipa": "/nuˈjɛn də roʊt ðə teɪl əv kju ɪn ˈoʊvər θri ˈθaʊzənd laɪnz əv vərs/",
+   "am": "/audio/C1000/C1000_19-3-02.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Truyện Kiều được viết theo một thể thơ Việt Nam gọi là lục bát.",
+   "en": "The Tale of Kieu is written in a Vietnamese verse form called luc bat.",
+   "ipa": "/ðə teɪl əv kju ɪz ˈrɪtən ɪn ə viˌɛtnɑˈmis vərs fɔrm kɔld luk bæt/",
+   "am": "/audio/C1000/C1000_19-3-03.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Tiểu thuyết là một câu chuyện dài về những con người và sự việc hư cấu.",
+   "en": "A novel is a long story about imaginary people and events.",
+   "ipa": "/ə ˈnɑvəl ɪz ə lɔŋ ˈstɔri əˈbaʊt ˌɪˈmæʤəˌnɛri ˈpipəl ənd ɪˈvɛnts/",
+   "am": "/audio/C1000/C1000_19-3-04.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Đọc truyện hư cấu có thể giúp con người hiểu cảm xúc của người khác.",
+   "en": "Reading fiction can help people understand the feelings of others.",
+   "ipa": "/ˈrɛdɪŋ ˈfɪkʃən kən hɛlp ˈpipəl ˌəndərˈstænd ðə ˈfilɪŋz əv ˈəðərz/",
+   "am": "/audio/C1000/C1000_19-3-05.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Truyện cổ tích thường dạy trẻ em bài học về lòng tốt và sự trung thực.",
+   "en": "Fairy tales often teach children lessons about kindness and honesty.",
+   "ipa": "/ˈfɛri teɪlz ˈɔfən tiʧ ˈʧɪldrən ˈlɛsənz əˈbaʊt ˈkaɪndnəs ənd ˈɑnəsti/",
+   "am": "/audio/C1000/C1000_19-3-06.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Hy Lạp cổ đại được xem là cái nôi của sân khấu phương Tây.",
+   "en": "Ancient Greece is known as the birthplace of Western theatre.",
+   "ipa": "/ˈeɪnʧənt gris ɪz noʊn ɛz ðə ˈbərθˌpleɪs əv ˈwɛstərn ˈθiətər/",
+   "am": "/audio/C1000/C1000_19-3-07.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Múa rối nước là một nghệ thuật truyền thống Việt Nam được biểu diễn trên mặt nước.",
+   "en": "Water puppetry is a traditional Vietnamese art performed on water.",
+   "ipa": "/ˈwɔtər ˈpəpətri ɪz ə trəˈdɪʃənəl viˌɛtnɑˈmis ɑrt pərˈfɔrmd ɔn ˈwɔtər/",
+   "am": "/audio/C1000/C1000_19-3-08.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Những bộ phim đầu tiên không có âm thanh, nên diễn viên kể chuyện bằng cử chỉ.",
+   "en": "Early films had no sound, so actors told stories through movement.",
+   "ipa": "/ˈərli fɪlmz hæd noʊ saʊnd, soʊ ˈæktərz toʊld ˈstɔriz θru ˈmuvmənt/",
+   "am": "/audio/C1000/C1000_19-3-09.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Charlie Chaplin nổi tiếng khắp thế giới nhờ những bộ phim hài câm.",
+   "en": "Charlie Chaplin became famous around the world for his silent comedies.",
+   "ipa": "/ˈʧɑrli ˈʧæplɪn bɪˈkeɪm ˈfeɪməs əraʊnd ðə wərld fər hɪz ˈsaɪlənt ˈkɑmədiz/",
+   "am": "/audio/C1000/C1000_19-3-10.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Thế vận hội hiện đại bắt đầu tại Athens năm một nghìn tám trăm chín mươi sáu.",
+   "en": "The modern Olympic Games began in Athens in eighteen ninety-six.",
+   "ipa": "/ðə ˈmɑdərn oʊˈlɪmpɪk geɪmz bɪˈgæn ɪn ˈæθənz ɪn ˈeɪˈtin ˈnaɪntisɪks/",
+   "am": "/audio/C1000/C1000_19-4-01.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Thế vận hội Mùa hè được tổ chức bốn năm một lần.",
+   "en": "The Summer Olympics are held once every four years.",
+   "ipa": "/ðə ˈsəmər oʊˈlɪmpɪks ər hɛld wəns ˈɛvəri fɔr jɪrz/",
+   "am": "/audio/C1000/C1000_19-4-02.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Năm vòng tròn Olympic tượng trưng cho sự đoàn kết của năm châu lục.",
+   "en": "The five Olympic rings stand for the unity of five continents.",
+   "ipa": "/ðə faɪv oʊˈlɪmpɪk rɪŋz stænd fər ðə ˈjunɪti əv faɪv ˈkɑntənənts/",
+   "am": "/audio/C1000/C1000_19-4-03.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Bóng đá được xem là môn thể thao phổ biến nhất thế giới.",
+   "en": "Football is widely considered the most popular sport in the world.",
+   "ipa": "/ˈfʊtˌbɔl ɪz ˈwaɪdli kənˈsɪdərd ðə moʊst ˈpɑpjələr spɔrt ɪn ðə wərld/",
+   "am": "/audio/C1000/C1000_19-4-04.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Một đội bóng đá có mười một cầu thủ trên sân.",
+   "en": "A football team has eleven players on the field.",
+   "ipa": "/ə ˈfʊtˌbɔl tim həz ˈilɛvən pleɪərz ɔn ðə fild/",
+   "am": "/audio/C1000/C1000_19-4-05.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Chạy marathon là cuộc đua dài khoảng bốn mươi hai ki-lô-mét.",
+   "en": "A marathon is a running race of about forty-two kilometers.",
+   "ipa": "/ə ˈmɛrəˌθɑn ɪz ə ˈrənɪŋ reɪs əv əˈbaʊt ˈfɔrtitu ˈkɪləˌmitərz/",
+   "am": "/audio/C1000/C1000_19-4-06.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Bóng rổ được phát minh ở Hoa Kỳ vào năm một nghìn tám trăm chín mươi mốt.",
+   "en": "Basketball was invented in the United States in eighteen ninety-one.",
+   "ipa": "/ˈbæskətˌbɔl wɑz ˌɪnˈvɛntɪd ɪn ðə juˈnaɪtɪd steɪts ɪn ˈeɪˈtin ˈnaɪntiwən/",
+   "am": "/audio/C1000/C1000_19-4-07.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Vovinam là một môn võ được sáng lập tại Việt Nam.",
+   "en": "Vovinam is a martial art that was founded in Vietnam.",
+   "ipa": "/ˈvoʊvɪnæm ɪz ə ˈmɑrʃəl ɑrt ðət wɑz ˈfaʊndɪd ɪn viˌɛtˈnɑm/",
+   "am": "/audio/C1000/C1000_19-4-08.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Khởi động trước khi tập luyện giúp phòng ngừa chấn thương cơ.",
+   "en": "Warming up before exercise helps prevent muscle injuries.",
+   "ipa": "/ˈwɔrmɪŋ əp ˌbiˈfɔr ˈɛksərˌsaɪz hɛlps prɪˈvɛnt ˈməsəl ˈɪnʤəriz/",
+   "am": "/audio/C1000/C1000_19-4-09.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Thể thao đồng đội dạy con người tinh thần hợp tác, kỷ luật và chơi đẹp.",
+   "en": "Team sports teach people cooperation, discipline and fair play.",
+   "ipa": "/tim spɔrts tiʧ ˈpipəl ˌkwɔpərˈeɪʃən, ˈdɪsəplən ənd fɛr pleɪ/",
+   "am": "/audio/C1000/C1000_19-4-10.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Tết, tức năm mới âm lịch, là dịp lễ quan trọng nhất ở Việt Nam.",
+   "en": "Tet, the Lunar New Year, is the most important holiday in Vietnam.",
+   "ipa": "/tɛt, ðə ˈlunər nu jɪr, ɪz ðə moʊst ˌɪmˈpɔrtənt ˈhɑlɪˌdeɪ ɪn viˌɛtˈnɑm/",
+   "am": "/audio/C1000/C1000_19-5-01.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Dịp Tết, trẻ em thường được nhận tiền mừng tuổi trong phong bao đỏ.",
+   "en": "During Tet, children often receive lucky money in red envelopes.",
+   "ipa": "/ˈdʊrɪŋ tɛt, ˈʧɪldrən ˈɔfən rɪˈsiv ˈləki ˈməni ɪn rɛd ˈɛnvəˌloʊps/",
+   "am": "/audio/C1000/C1000_19-5-02.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Bánh chưng là loại bánh nếp hình vuông được làm vào dịp Tết.",
+   "en": "Banh chung is a square sticky rice cake made for Tet.",
+   "ipa": "/bæn ʧəŋ ɪz ə skwɛr ˈstɪki raɪs keɪk meɪd fər tɛt/",
+   "am": "/audio/C1000/C1000_19-5-03.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Tết Trung thu rơi vào ngày mười lăm tháng tám âm lịch.",
+   "en": "The Mid-Autumn Festival falls on the fifteenth day of the eighth lunar month.",
+   "ipa": "/ðə mɪdˈɔtəm ˈfɛstɪvəl fɔlz ɔn ðə fɪfˈtinθ deɪ əv ðə eɪθ ˈlunər mənθ/",
+   "am": "/audio/C1000/C1000_19-5-04.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Trẻ em rước đèn lồng nhiều màu sắc trong dịp Tết Trung thu.",
+   "en": "Children carry colorful lanterns during the Mid-Autumn Festival.",
+   "ipa": "/ˈʧɪldrən ˈkɛri ˈkələrfəl ˈlæntərnz ˈdʊrɪŋ ðə mɪdˈɔtəm ˈfɛstɪvəl/",
+   "am": "/audio/C1000/C1000_19-5-05.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Áo dài là chiếc áo truyền thống của Việt Nam, được mặc cùng quần dài.",
+   "en": "The ao dai is a traditional Vietnamese long tunic worn over trousers.",
+   "ipa": "/ðə aʊ daɪ ɪz ə trəˈdɪʃənəl viˌɛtnɑˈmis lɔŋ ˈtunɪk wɔrn ˈoʊvər ˈtraʊzərz/",
+   "am": "/audio/C1000/C1000_19-5-06.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Kính trọng người lớn tuổi là một giá trị quan trọng trong văn hoá Việt Nam.",
+   "en": "Respecting elders is an important value in Vietnamese culture.",
+   "ipa": "/riˈspɛktɪŋ ˈɛldərz ɪz ən ˌɪmˈpɔrtənt ˈvælju ɪn viˌɛtnɑˈmis ˈkəlʧər/",
+   "am": "/audio/C1000/C1000_19-5-07.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Phố cổ Hội An là di sản thế giới được UNESCO công nhận.",
+   "en": "Hoi An Ancient Town is a World Heritage Site recognized by UNESCO.",
+   "ipa": "/hɔɪ ən ˈeɪnʧənt taʊn ɪz ə wərld ˈhɛrɪtɪʤ saɪt ˈrɛkəgˌnaɪzd baɪ juˈnɛˌskoʊ/",
+   "am": "/audio/C1000/C1000_19-5-08.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Ở Nhật Bản, mọi người cúi đầu để chào nhau một cách lịch sự.",
+   "en": "In Japan, people bow to greet each other politely.",
+   "ipa": "/ɪn ʤəˈpæn, ˈpipəl boʊ tɪ grit iʧ ˈəðər pəˈlaɪtli/",
+   "am": "/audio/C1000/C1000_19-5-09.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Cử chỉ có thể mang ý nghĩa khác nhau ở những nền văn hoá khác nhau.",
+   "en": "Gestures can have different meanings in different cultures.",
+   "ipa": "/ˈʤɛsʧərz kən hæv ˈdɪfərənt ˈminɪŋz ɪn ˈdɪfərənt ˈkəlʧərz/",
+   "am": "/audio/C1000/C1000_19-5-10.mp3",
+   "bang": 5
+  }
+ ]
+}

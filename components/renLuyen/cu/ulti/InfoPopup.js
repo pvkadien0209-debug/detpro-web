@@ -4,6 +4,7 @@ import React, { useEffect, useState } from "react";
 import { compareTwoStrings } from "string-similarity";
 import { socket } from "@/components/renLuyen/cu/appShim";
 import BangUEOAI from "@/components/renLuyen/cu/A1_BangUEOAI";
+import { docDaNoi, xoaDaNoi } from "./daNoi"; // #1241 tab "Đã nói"
 /* ════════════════════════════════════════════════════════════════════
    HÀM CHUẨN HÓA TEXT
 ════════════════════════════════════════════════════════════════════ */
@@ -401,6 +402,94 @@ function MatchResults({ searchQuery, data }) {
 /* ════════════════════════════════════════════════════════════════════
    INFO POPUP
 ════════════════════════════════════════════════════════════════════ */
+/* ════════════════════════════════════════════════════════════════════
+   #1241 (anh 10/12) Tab "Đã nói": mọi lần nói — so với câu cần nói — khớp % — dạng bảng
+════════════════════════════════════════════════════════════════════ */
+const mauPct = (p) => (p >= 90 ? "#059669" : p >= 70 ? "#65a30d" : p >= 50 ? "#d97706" : "#dc2626");
+function DaNoiBang() {
+  const [ds, setDs] = useState([]);
+  const [chiPhong, setChiPhong] = useState(true);
+  useEffect(() => {
+    const nap = () => setDs(docDaNoi());
+    nap();
+    window.addEventListener("hkt-danoi", nap);
+    return () => window.removeEventListener("hkt-danoi", nap);
+  }, []);
+  const phong = (typeof window !== "undefined" ? window.location.pathname.split("/phong/")[1] || "" : "").split("/")[0];
+  const loc = (chiPhong ? ds.filter((x) => x.phong === phong) : ds).slice().reverse();
+  const tb = loc.length ? Math.round(loc.reduce((a, x) => a + (x.pct || 0), 0) / loc.length) : 0;
+  const dat = loc.filter((x) => (x.pct || 0) >= 50).length;
+  const gio = (t) => {
+    try {
+      const d = new Date(t);
+      return `${String(d.getDate()).padStart(2, "0")}/${String(d.getMonth() + 1).padStart(2, "0")} ${d.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })}`;
+    } catch {
+      return "";
+    }
+  };
+  return (
+    <div className="dtph-danoi">
+      <div className="dtph-danoi-tom">
+        <span>
+          <b>{loc.length}</b> lượt nói
+        </span>
+        <span>
+          Khớp trung bình <b style={{ color: mauPct(tb) }}>{tb}%</b>
+        </span>
+        <span>
+          Đạt (≥ 50%) <b>{dat}</b> / {loc.length}
+        </span>
+        <label className="dtph-danoi-loc">
+          <input type="checkbox" checked={chiPhong} onChange={(e) => setChiPhong(e.target.checked)} /> Chỉ phòng này
+        </label>
+        <button
+          type="button"
+          className="btn btn-sm btn-outline-danger py-0 px-2"
+          onClick={() => {
+            if (window.confirm("Xoá toàn bộ sổ Đã nói trên máy này?")) xoaDaNoi();
+          }}
+        >
+          Xoá sổ
+        </button>
+      </div>
+      {loc.length === 0 ? (
+        <div className="dtph-info-empty">Chưa có lượt nói nào. Bấm Bật, nói câu tiếng Anh rồi Gửi — mỗi lần sẽ hiện ở đây.</div>
+      ) : (
+        <div className="dtph-danoi-cuon">
+          <table className="dtph-danoi-tb">
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Lúc</th>
+                <th>Câu tiếng Việt</th>
+                <th>Câu cần nói</th>
+                <th>Bạn đã nói</th>
+                <th>Khớp</th>
+              </tr>
+            </thead>
+            <tbody>
+              {loc.map((x, i) => (
+                <tr key={x.luc + "-" + i}>
+                  <td className="dtph-danoi-so">{loc.length - i}</td>
+                  <td className="dtph-danoi-gio">{gio(x.luc)}</td>
+                  <td>{x.vi}</td>
+                  <td>
+                    <b>{x.can}</b>
+                  </td>
+                  <td>{x.noi}</td>
+                  <td className="dtph-danoi-pct" style={{ color: mauPct(x.pct || 0) }}>
+                    {x.pct || 0}%
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+    </div>
+  );
+}
+
 const BOTTOM_HEIGHT_EXPANDED = 400;
 const BOTTOM_HEIGHT_COLLAPSED = 200;
 
@@ -415,6 +504,7 @@ export default function InfoPopup({
   dataTable,
 }) {
   const [expanded, setExpanded] = useState(false);
+  const [tab, setTab] = useState("tra"); // #1241 "tra" = tra cứu (cũ) · "noi" = Đã nói
 
   const bottomHeight = expanded
     ? BOTTOM_HEIGHT_EXPANDED
@@ -504,6 +594,20 @@ export default function InfoPopup({
           cursor: pointer;
           box-shadow: 0 2px 10px rgba(239,68,68,0.45);
         }
+
+        /* #1241 tab + bảng Đã nói */
+        .dtph-info-tabs { display: flex; gap: 6px; margin-bottom: 12px; flex-shrink: 0; }
+        .dtph-info-tab { border: 2px solid #cfe9e1; background: #fff; color: #0b5747; border-radius: 10px; padding: 6px 14px; font-weight: 700; cursor: pointer; }
+        .dtph-info-tab.is-on { background: #0f6e5a; border-color: #0f6e5a; color: #fff; }
+        .dtph-danoi { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+        .dtph-danoi-tom { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-bottom: 10px; color: #334155; }
+        .dtph-danoi-loc { display: flex; align-items: center; gap: 4px; font-size: 0.9rem; margin: 0; }
+        .dtph-danoi-cuon { flex: 1; min-height: 0; overflow: auto; border: 1px solid #cfe9e1; border-radius: 10px; background: #fff; }
+        .dtph-danoi-tb { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+        .dtph-danoi-tb th { position: sticky; top: 0; background: #eef7f3; color: #0b5747; text-align: left; padding: 8px; font-size: 0.82rem; white-space: nowrap; }
+        .dtph-danoi-tb td { padding: 7px 8px; border-top: 1px solid #e2efe9; vertical-align: top; }
+        .dtph-danoi-so, .dtph-danoi-gio { color: #64748b; white-space: nowrap; }
+        .dtph-danoi-pct { font-weight: 800; text-align: right; white-space: nowrap; }
 
         .dtph-info-search-row {
           display: flex;
@@ -932,6 +1036,20 @@ export default function InfoPopup({
             </div>
           </div>
 
+          {/* #1241 tab: Tra cứu (cũ) · Đã nói */}
+          <div className="dtph-info-tabs" role="tablist">
+            <button type="button" role="tab" aria-selected={tab === "tra"} className={`dtph-info-tab ${tab === "tra" ? "is-on" : ""}`} onClick={() => setTab("tra")}>
+              <i className="bi bi-search me-1"></i>Tra cứu
+            </button>
+            <button type="button" role="tab" aria-selected={tab === "noi"} className={`dtph-info-tab ${tab === "noi" ? "is-on" : ""}`} onClick={() => setTab("noi")}>
+              <i className="bi bi-mic me-1"></i>Đã nói
+            </button>
+          </div>
+
+          {tab === "noi" && <DaNoiBang />}
+
+          {tab === "tra" && (
+          <>
           {/* ══════════════════════════════════════════════════════════
               SEARCH
           ══════════════════════════════════════════════════════════ */}
@@ -1101,6 +1219,8 @@ export default function InfoPopup({
               </div>
             </div>
           </div>
+          </>
+          )}
         </div>
       </div>
     </>

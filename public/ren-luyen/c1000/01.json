@@ -1,0 +1,386 @@
+{
+ "id": "01",
+ "ten": "Bài 1 · Cơ thể người & sức khoẻ",
+ "tenEn": "The Human Body and Health",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "bang": [
+  {
+   "id": "01-1",
+   "so": 1,
+   "ten": "Xương và cơ"
+  },
+  {
+   "id": "01-2",
+   "so": 2,
+   "ten": "Tim, máu và hơi thở"
+  },
+  {
+   "id": "01-3",
+   "so": 3,
+   "ten": "Não và giác quan"
+  },
+  {
+   "id": "01-4",
+   "so": 4,
+   "ten": "Tiêu hóa và các cơ quan"
+  },
+  {
+   "id": "01-5",
+   "so": 5,
+   "ten": "Thói quen sống khỏe"
+  }
+ ],
+ "dong": [
+  {
+   "vi": "Cơ thể người trưởng thành có hai trăm linh sáu chiếc xương.",
+   "en": "An adult human body has two hundred and six bones.",
+   "ipa": "/ən ˈædəlt ˈjumən ˈbɑdi həz tu ˈhənərd ənd sɪks boʊnz/",
+   "am": "/audio/C1000/C1000_01-1-01.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Em bé sinh ra có nhiều xương hơn người lớn.",
+   "en": "Babies are born with more bones than adults have.",
+   "ipa": "/ˈbeɪbiz ər bɔrn wɪθ mɔr boʊnz ðən ˈædəlts hæv/",
+   "am": "/audio/C1000/C1000_01-1-02.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Xương đùi là xương dài nhất trong cơ thể người.",
+   "en": "The thigh bone is the longest bone in the human body.",
+   "ipa": "/ðə θaɪ boʊn ɪz ðə ˈlɔŋgɪst boʊn ɪn ðə ˈjumən ˈbɑdi/",
+   "am": "/audio/C1000/C1000_01-1-03.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Xương nhỏ nhất trong cơ thể nằm bên trong tai.",
+   "en": "The smallest bone in the body is found inside the ear.",
+   "ipa": "/ðə ˈsmɔləst boʊn ɪn ðə ˈbɑdi ɪz faʊnd ˌɪnˈsaɪd ðə ɪr/",
+   "am": "/audio/C1000/C1000_01-1-04.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Hộp sọ bảo vệ não khỏi bị tổn thương.",
+   "en": "The skull protects the brain from injury.",
+   "ipa": "/ðə skəl prəˈtɛkts ðə breɪn frəm ˈɪnʤəri/",
+   "am": "/audio/C1000/C1000_01-1-05.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Khớp là nơi hai xương gặp nhau.",
+   "en": "Joints are the places where two bones meet.",
+   "ipa": "/ʤɔɪnts ər ðə ˈpleɪsɪz wɛr tu boʊnz mit/",
+   "am": "/audio/C1000/C1000_01-1-06.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Cơ thể người có hơn sáu trăm cơ.",
+   "en": "The human body has more than six hundred muscles.",
+   "ipa": "/ðə ˈjumən ˈbɑdi həz mɔr ðən sɪks ˈhənərd ˈməsəlz/",
+   "am": "/audio/C1000/C1000_01-1-07.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Cơ làm xương chuyển động bằng cách kéo, không bao giờ bằng cách đẩy.",
+   "en": "Muscles move our bones by pulling, never by pushing.",
+   "ipa": "/ˈməsəlz muv ɑr boʊnz baɪ ˈpʊlɪŋ, ˈnɛvər baɪ ˈpʊʃɪŋ/",
+   "am": "/audio/C1000/C1000_01-1-08.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Canxi và vitamin D giúp xương của chúng ta chắc khỏe.",
+   "en": "Calcium and vitamin D help keep our bones strong.",
+   "ipa": "/ˈkælsiəm ənd ˈvaɪtəmən di hɛlp kip ɑr boʊnz strɔŋ/",
+   "am": "/audio/C1000/C1000_01-1-09.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Tập thể dục đều đặn làm cả cơ và xương khỏe hơn.",
+   "en": "Regular exercise makes both muscles and bones stronger.",
+   "ipa": "/ˈrɛgjələr ˈɛksərˌsaɪz meɪks boʊθ ˈməsəlz ənd boʊnz ˈstrɔŋgər/",
+   "am": "/audio/C1000/C1000_01-1-10.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Tim bơm máu đến mọi bộ phận của cơ thể.",
+   "en": "The heart pumps blood to every part of the body.",
+   "ipa": "/ðə hɑrt pəmps bləd tɪ ˈɛvəri pɑrt əv ðə ˈbɑdi/",
+   "am": "/audio/C1000/C1000_01-2-01.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Khi nghỉ ngơi, tim người lớn đập từ sáu mươi đến một trăm lần mỗi phút.",
+   "en": "At rest, an adult heart beats sixty to one hundred times a minute.",
+   "ipa": "/æt rɛst, ən ˈædəlt hɑrt bits ˈsɪksti tɪ wən ˈhənərd taɪmz ə ˈmɪnət/",
+   "am": "/audio/C1000/C1000_01-2-02.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Cơ thể người lớn chứa khoảng năm lít máu.",
+   "en": "An adult body contains about five liters of blood.",
+   "ipa": "/ən ˈædəlt ˈbɑdi kənˈteɪnz əˈbaʊt faɪv ˈlitərz əv bləd/",
+   "am": "/audio/C1000/C1000_01-2-03.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Động mạch đưa máu đi khỏi tim.",
+   "en": "Arteries carry blood away from the heart.",
+   "ipa": "/ˈɑrtəriz ˈkɛri bləd əˈweɪ frəm ðə hɑrt/",
+   "am": "/audio/C1000/C1000_01-2-04.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Tĩnh mạch đưa máu trở về tim.",
+   "en": "Veins carry blood back to the heart.",
+   "ipa": "/veɪnz ˈkɛri bləd bæk tɪ ðə hɑrt/",
+   "am": "/audio/C1000/C1000_01-2-05.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Hồng cầu mang oxy từ phổi đến phần còn lại của cơ thể.",
+   "en": "Red blood cells carry oxygen from the lungs to the rest of the body.",
+   "ipa": "/rɛd bləd sɛlz ˈkɛri ˈɑksɪʤən frəm ðə ləŋz tɪ ðə rɛst əv ðə ˈbɑdi/",
+   "am": "/audio/C1000/C1000_01-2-06.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Bạch cầu giúp cơ thể chống lại nhiễm trùng.",
+   "en": "White blood cells help the body fight infections.",
+   "ipa": "/waɪt bləd sɛlz hɛlp ðə ˈbɑdi faɪt ˌɪnˈfɛkʃənz/",
+   "am": "/audio/C1000/C1000_01-2-07.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Tiểu cầu giúp máu đông lại khi chúng ta bị đứt tay.",
+   "en": "Platelets help the blood to clot when we get a cut.",
+   "ipa": "/ˈpleɪtləts hɛlp ðə bləd tɪ klɑt wɪn wi gɪt ə kət/",
+   "am": "/audio/C1000/C1000_01-2-08.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Khi hít vào, phổi của chúng ta nhận oxy.",
+   "en": "When we breathe in, our lungs take in oxygen.",
+   "ipa": "/wɪn wi brið ɪn, ɑr ləŋz teɪk ɪn ˈɑksɪʤən/",
+   "am": "/audio/C1000/C1000_01-2-09.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Khi thở ra, chúng ta thải ra khí cacbonic.",
+   "en": "When we breathe out, we release carbon dioxide.",
+   "ipa": "/wɪn wi brið aʊt, wi riˈlis ˈkɑrbən daɪˈɑkˌsaɪd/",
+   "am": "/audio/C1000/C1000_01-2-10.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Não điều khiển suy nghĩ, cảm xúc và cử động của chúng ta.",
+   "en": "The brain controls our thoughts, feelings and movements.",
+   "ipa": "/ðə breɪn kənˈtroʊlz ɑr θɔts, ˈfilɪŋz ənd ˈmuvmənts/",
+   "am": "/audio/C1000/C1000_01-3-01.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Não gửi tín hiệu đến cơ thể qua các dây thần kinh.",
+   "en": "The brain sends signals to the body through nerves.",
+   "ipa": "/ðə breɪn sɛndz ˈsɪgnəlz tɪ ðə ˈbɑdi θru nərvz/",
+   "am": "/audio/C1000/C1000_01-3-02.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Tủy sống nối não với phần còn lại của cơ thể.",
+   "en": "The spinal cord connects the brain to the rest of the body.",
+   "ipa": "/ðə ˈspaɪnəl kɔrd kəˈnɛkts ðə breɪn tɪ ðə rɛst əv ðə ˈbɑdi/",
+   "am": "/audio/C1000/C1000_01-3-03.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Con người có năm giác quan chính, trong đó có thị giác, thính giác và xúc giác.",
+   "en": "Humans have five main senses, including sight, hearing and touch.",
+   "ipa": "/ˈjumənz hæv faɪv meɪn ˈsɛnsɪz, ˌɪnˈkludɪŋ saɪt, ˈhirɪŋ ənd təʧ/",
+   "am": "/audio/C1000/C1000_01-3-04.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Mắt gửi hình ảnh đến não qua dây thần kinh thị giác.",
+   "en": "The eyes send images to the brain through the optic nerve.",
+   "ipa": "/ðə aɪz sɛnd ˈɪmɪʤɪz tɪ ðə breɪn θru ðə ˈɑptɪk nərv/",
+   "am": "/audio/C1000/C1000_01-3-05.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Tai giúp chúng ta nghe và cũng giúp giữ thăng bằng.",
+   "en": "Our ears help us hear and also keep our balance.",
+   "ipa": "/ɑr ɪrz hɛlp ˈjuˈɛs hir ənd ˈɔlsoʊ kip ɑr ˈbæləns/",
+   "am": "/audio/C1000/C1000_01-3-06.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Phần lớn hương vị của thức ăn thực ra đến từ khứu giác.",
+   "en": "Much of the flavor of food actually comes from our sense of smell.",
+   "ipa": "/məʧ əv ðə ˈfleɪvər əv fud ˈæˌkʧuəli kəmz frəm ɑr sɛns əv smɛl/",
+   "am": "/audio/C1000/C1000_01-3-07.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Da chứa các đầu dây thần kinh cảm nhận nóng, lạnh và đau.",
+   "en": "Skin contains nerve endings that sense heat, cold and pain.",
+   "ipa": "/skɪn kənˈteɪnz nərv ˈɛndɪŋz ðət sɛns hit, koʊld ənd peɪn/",
+   "am": "/audio/C1000/C1000_01-3-08.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Mắt cần vài phút để thích nghi với bóng tối.",
+   "en": "Our eyes need several minutes to adjust to the dark.",
+   "ipa": "/ɑr aɪz nid ˈsɛvərəl ˈmɪnəts tɪ əˈʤəst tɪ ðə dɑrk/",
+   "am": "/audio/C1000/C1000_01-3-09.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Tiếng ồn lớn trong thời gian dài có thể làm hỏng thính lực vĩnh viễn.",
+   "en": "Loud noise over a long time can permanently damage hearing.",
+   "ipa": "/laʊd nɔɪz ˈoʊvər ə lɔŋ taɪm kən ˈpərmɑˌnɛnˌtli ˈdæmɪʤ ˈhirɪŋ/",
+   "am": "/audio/C1000/C1000_01-3-10.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Quá trình tiêu hóa bắt đầu trong miệng khi chúng ta nhai thức ăn.",
+   "en": "Digestion begins in the mouth when we chew food.",
+   "ipa": "/daɪˈʤɛsʧən bɪˈgɪnz ɪn ðə maʊθ wɪn wi ʧu fud/",
+   "am": "/audio/C1000/C1000_01-4-01.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Nước bọt bắt đầu phân giải thức ăn trước khi chúng ta nuốt.",
+   "en": "Saliva starts breaking down food before we swallow it.",
+   "ipa": "/səˈlaɪvə stɑrts ˈbreɪkɪŋ daʊn fud ˌbiˈfɔr wi ˈswɔloʊ ɪt/",
+   "am": "/audio/C1000/C1000_01-4-02.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Dạ dày dùng axit mạnh để phân giải thức ăn.",
+   "en": "The stomach uses strong acid to break down food.",
+   "ipa": "/ðə ˈstəmək ˈjuzɪz strɔŋ ˈæsəd tɪ breɪk daʊn fud/",
+   "am": "/audio/C1000/C1000_01-4-03.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Phần lớn chất dinh dưỡng được hấp thụ ở ruột non.",
+   "en": "Most nutrients are absorbed in the small intestine.",
+   "ipa": "/moʊst ˈnutriənts ər əbˈzɔrbd ɪn ðə smɔl ˌɪnˈtɛˌstaɪn/",
+   "am": "/audio/C1000/C1000_01-4-04.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Ruột già hấp thụ nước từ chất thải còn lại.",
+   "en": "The large intestine absorbs water from the remaining waste.",
+   "ipa": "/ðə lɑrʤ ˌɪnˈtɛˌstaɪn əbˈzɔrbz ˈwɔtər frəm ðə rɪˈmeɪnɪŋ weɪst/",
+   "am": "/audio/C1000/C1000_01-4-05.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Gan loại bỏ các chất độc hại khỏi máu.",
+   "en": "The liver removes harmful substances from the blood.",
+   "ipa": "/ðə ˈlɪvər riˈmuvz ˈhɑrmfəl ˈsəbstənsɪz frəm ðə bləd/",
+   "am": "/audio/C1000/C1000_01-4-06.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Thận lọc máu và tạo ra nước tiểu.",
+   "en": "The kidneys filter blood and produce urine.",
+   "ipa": "/ðə ˈkɪdniz ˈfɪltər bləd ənd ˈproʊdus ˈjʊrən/",
+   "am": "/audio/C1000/C1000_01-4-07.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Phần lớn mọi người có hai quả thận nhưng có thể sống với một quả.",
+   "en": "Most people have two kidneys but can live with one.",
+   "ipa": "/moʊst ˈpipəl hæv tu ˈkɪdniz bət kən lɪv wɪθ wən/",
+   "am": "/audio/C1000/C1000_01-4-08.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Da là cơ quan lớn nhất của cơ thể người.",
+   "en": "The skin is the largest organ of the human body.",
+   "ipa": "/ðə skɪn ɪz ðə ˈlɑrʤəst ˈɔrgən əv ðə ˈjumən ˈbɑdi/",
+   "am": "/audio/C1000/C1000_01-4-09.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Khoảng sáu mươi phần trăm cơ thể người lớn là nước.",
+   "en": "About sixty percent of an adult body is water.",
+   "ipa": "/əˈbaʊt ˈsɪksti pərˈsɛnt əv ən ˈædəlt ˈbɑdi ɪz ˈwɔtər/",
+   "am": "/audio/C1000/C1000_01-4-10.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Thắt dây an toàn giúp giảm mạnh nguy cơ tử vong khi xảy ra tai nạn ô tô.",
+   "en": "Wearing a seatbelt greatly lowers the risk of dying in a car crash.",
+   "ipa": "/ˈwɛrɪŋ ə ˈsitˌbɛlt ˈgreɪtli loʊərz ðə rɪsk əv daɪɪŋ ɪn ə kɑr kræʃ/",
+   "am": "/audio/C1000/C1000_01-5-01.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Người lớn nên vận động ít nhất một trăm năm mươi phút mỗi tuần.",
+   "en": "Adults should be active for at least one hundred fifty minutes a week.",
+   "ipa": "/ˈædəlts ʃʊd bi ˈæktɪv fər æt list wən ˈhənərd ˈfɪfti ˈmɪnəts ə wik/",
+   "am": "/audio/C1000/C1000_01-5-02.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Rửa tay bằng xà phòng giúp ngăn ngừa lây lan bệnh tật.",
+   "en": "Washing hands with soap helps prevent the spread of disease.",
+   "ipa": "/ˈwɑʃɪŋ hænz wɪθ soʊp hɛlps prɪˈvɛnt ðə sprɛd əv dɪˈziz/",
+   "am": "/audio/C1000/C1000_01-5-03.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Vắc-xin huấn luyện hệ miễn dịch chống lại những bệnh cụ thể.",
+   "en": "Vaccines train the immune system to fight specific diseases.",
+   "ipa": "/ˌvækˈsinz treɪn ðə ˌɪmˈjun ˈsɪstəm tɪ faɪt spɪˈsɪfɪk dɪˈzizɪz/",
+   "am": "/audio/C1000/C1000_01-5-04.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Hút thuốc làm hại phổi và làm tăng mạnh nguy cơ ung thư.",
+   "en": "Smoking damages the lungs and greatly increases the risk of cancer.",
+   "ipa": "/ˈsmoʊkɪŋ ˈdæmɪʤɪz ðə ləŋz ənd ˈgreɪtli ˌɪnˈkrisɪz ðə rɪsk əv ˈkænsər/",
+   "am": "/audio/C1000/C1000_01-5-05.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Đánh răng hai lần mỗi ngày giúp ngăn ngừa sâu răng.",
+   "en": "Brushing teeth twice a day helps prevent tooth decay.",
+   "ipa": "/ˈbrəʃɪŋ tiθ twaɪs ə deɪ hɛlps prɪˈvɛnt tuθ dɪˈkeɪ/",
+   "am": "/audio/C1000/C1000_01-5-06.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Ngồi nhiều giờ liền không vận động có hại cho sức khỏe.",
+   "en": "Sitting for long hours without moving is bad for health.",
+   "ipa": "/ˈsɪtɪŋ fər lɔŋ aʊərz wɪˈθaʊt ˈmuvɪŋ ɪz bæd fər hɛlθ/",
+   "am": "/audio/C1000/C1000_01-5-07.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Phơi nắng quá nhiều có thể làm bỏng da và gây ung thư da.",
+   "en": "Too much sun can burn the skin and cause skin cancer.",
+   "ipa": "/tu məʧ sən kən bərn ðə skɪn ənd kɔz skɪn ˈkænsər/",
+   "am": "/audio/C1000/C1000_01-5-08.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Căng thẳng kéo dài có thể làm suy yếu hệ miễn dịch.",
+   "en": "Long-term stress can weaken the immune system.",
+   "ipa": "/lɔŋtərm strɛs kən ˈwikən ðə ˌɪmˈjun ˈsɪstəm/",
+   "am": "/audio/C1000/C1000_01-5-09.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Khám sức khỏe định kỳ giúp phát hiện bệnh sớm.",
+   "en": "Regular health checks help find diseases early.",
+   "ipa": "/ˈrɛgjələr hɛlθ ʧɛks hɛlp faɪnd dɪˈzizɪz ˈərli/",
+   "am": "/audio/C1000/C1000_01-5-10.mp3",
+   "bang": 5
+  }
+ ]
+}

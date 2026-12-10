@@ -1,0 +1,386 @@
+{
+ "id": "13",
+ "ten": "Bài 13 · Khoa học quanh ta",
+ "tenEn": "Everyday Science",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "bang": [
+  {
+   "id": "13-1",
+   "so": 1,
+   "ten": "Nhiệt và nhiệt độ"
+  },
+  {
+   "id": "13-2",
+   "so": 2,
+   "ten": "Ánh sáng, màu sắc và âm thanh"
+  },
+  {
+   "id": "13-3",
+   "so": 3,
+   "ten": "Điện và từ trong nhà"
+  },
+  {
+   "id": "13-4",
+   "so": 4,
+   "ten": "Hoá học trong bếp"
+  },
+  {
+   "id": "13-5",
+   "so": 5,
+   "ten": "Lực và chuyển động quanh ta"
+  }
+ ],
+ "dong": [
+  {
+   "vi": "Ở mực nước biển, nước sôi ở một trăm độ C.",
+   "en": "Water boils at one hundred degrees Celsius at sea level.",
+   "ipa": "/ˈwɔtər bɔɪlz æt wən ˈhənərd dɪˈgriz ˈsɛlsiəs æt si ˈlɛvəl/",
+   "am": "/audio/C1000/C1000_13-1-01.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Nước đóng băng thành đá ở không độ C.",
+   "en": "Water freezes into ice at zero degrees Celsius.",
+   "ipa": "/ˈwɔtər ˈfrizɪz ˈɪntu aɪs æt ˈziroʊ dɪˈgriz ˈsɛlsiəs/",
+   "am": "/audio/C1000/C1000_13-1-02.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Trên núi cao, nước sôi ở nhiệt độ thấp hơn.",
+   "en": "On high mountains, water boils at a lower temperature.",
+   "ipa": "/ɔn haɪ ˈmaʊntənz, ˈwɔtər bɔɪlz æt ə loʊər ˈtɛmpərəʧər/",
+   "am": "/audio/C1000/C1000_13-1-03.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Kim loại có cảm giác lạnh hơn gỗ vì nó dẫn nhiệt đi nhanh hơn.",
+   "en": "Metal feels colder than wood because it carries heat away faster.",
+   "ipa": "/ˈmɛtəl filz ˈkoʊldər ðən wʊd bɪˈkəz ɪt ˈkɛriz hit əˈweɪ ˈfæstər/",
+   "am": "/audio/C1000/C1000_13-1-04.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Hầu hết vật liệu nở ra khi nóng lên và co lại khi nguội đi.",
+   "en": "Most materials expand when they get hot and shrink when they cool.",
+   "ipa": "/moʊst məˈtɪriəlz ɪkˈspænd wɪn ðeɪ gɪt hɑt ənd ʃrɪŋk wɪn ðeɪ kul/",
+   "am": "/audio/C1000/C1000_13-1-05.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Quần áo màu tối hấp thụ nhiều ánh nắng hơn quần áo màu sáng.",
+   "en": "Dark clothes absorb more sunlight than light colored clothes.",
+   "ipa": "/dɑrk kloʊðz əbˈzɔrb mɔr ˈsənˌlaɪt ðən laɪt ˈkələrd kloʊðz/",
+   "am": "/audio/C1000/C1000_13-1-06.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Đổ mồ hôi làm mát cơ thể vì nước bay hơi mang nhiệt đi.",
+   "en": "Sweating cools the body because evaporating water takes heat away.",
+   "ipa": "/ˈswɛtɪŋ kulz ðə ˈbɑdi bɪˈkəz ɪˈvæpərˌeɪtɪŋ ˈwɔtər teɪks hit əˈweɪ/",
+   "am": "/audio/C1000/C1000_13-1-07.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Không khí nóng bốc lên vì nó có khối lượng riêng nhỏ hơn không khí lạnh.",
+   "en": "Hot air rises because it is less dense than cold air.",
+   "ipa": "/hɑt ɛr ˈraɪzɪz bɪˈkəz ɪt ɪz lɛs dɛns ðən koʊld ɛr/",
+   "am": "/audio/C1000/C1000_13-1-08.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Bình giữ nhiệt giữ đồ uống nóng bằng cách làm chậm sự thoát nhiệt.",
+   "en": "A vacuum flask keeps drinks hot by slowing down heat loss.",
+   "ipa": "/ə ˈvækjum flæsk kips drɪŋks hɑt baɪ sloʊɪŋ daʊn hit lɔs/",
+   "am": "/audio/C1000/C1000_13-1-09.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Nước đá nổi trên nước vì nó có khối lượng riêng nhỏ hơn nước lỏng.",
+   "en": "Ice floats on water because it is less dense than liquid water.",
+   "ipa": "/aɪs floʊts ɔn ˈwɔtər bɪˈkəz ɪt ɪz lɛs dɛns ðən ˈlɪkwɪd ˈwɔtər/",
+   "am": "/audio/C1000/C1000_13-1-10.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Âm thanh cao do rung động nhanh tạo ra, còn âm thanh trầm do rung động chậm.",
+   "en": "High sounds come from fast vibrations, and low sounds from slow ones.",
+   "ipa": "/haɪ saʊnz kəm frəm fæst vaɪˈbreɪʃənz, ənd loʊ saʊnz frəm sloʊ wənz/",
+   "am": "/audio/C1000/C1000_13-2-01.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Ánh nắng trắng là hỗn hợp của tất cả các màu cầu vồng.",
+   "en": "White sunlight is a mixture of all the colors of the rainbow.",
+   "ipa": "/waɪt ˈsənˌlaɪt ɪz ə ˈmɪksʧər əv ɔl ðə ˈkələrz əv ðə ˈreɪnˌboʊ/",
+   "am": "/audio/C1000/C1000_13-2-02.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Vật màu đen hấp thụ phần lớn ánh sáng nên nóng lên khi để ngoài nắng.",
+   "en": "Black objects absorb most light, so they get hot in the sun.",
+   "ipa": "/blæk ˈɑbʤɛkts əbˈzɔrb moʊst laɪt, soʊ ðeɪ gɪt hɑt ɪn ðə sən/",
+   "am": "/audio/C1000/C1000_13-2-03.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Quả táo đỏ trông có màu đỏ vì nó phản xạ ánh sáng đỏ.",
+   "en": "A red apple looks red because it reflects red light.",
+   "ipa": "/ə rɛd ˈæpəl lʊks rɛd bɪˈkəz ɪt rɪˈflɛkts rɛd laɪt/",
+   "am": "/audio/C1000/C1000_13-2-04.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Trong không khí, âm thanh đi khoảng ba trăm bốn mươi mét mỗi giây.",
+   "en": "In air, sound travels about three hundred forty meters per second.",
+   "ipa": "/ɪn ɛr, saʊnd ˈtrævəlz əˈbaʊt θri ˈhənərd ˈfɔrti ˈmitərz pər ˈsɛkənd/",
+   "am": "/audio/C1000/C1000_13-2-05.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Âm thanh cần không khí, nước hoặc một vật chất khác để truyền đi.",
+   "en": "Sound needs air, water or another material to travel through.",
+   "ipa": "/saʊnd nidz ɛr, ˈwɔtər ər əˈnəðər məˈtɪriəl tɪ ˈtrævəl θru/",
+   "am": "/audio/C1000/C1000_13-2-06.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Âm thanh truyền trong nước nhanh hơn trong không khí.",
+   "en": "Sound travels faster in water than in air.",
+   "ipa": "/saʊnd ˈtrævəlz ˈfæstər ɪn ˈwɔtər ðən ɪn ɛr/",
+   "am": "/audio/C1000/C1000_13-2-07.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Tiếng vang là âm thanh dội lại từ một bề mặt cứng.",
+   "en": "An echo is a sound that bounces back from a hard surface.",
+   "ipa": "/ən ˈɛkoʊ ɪz ə saʊnd ðət ˈbaʊnsɪz bæk frəm ə hɑrd ˈsərfəs/",
+   "am": "/audio/C1000/C1000_13-2-08.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Ống hút trong cốc nước trông như bị gãy vì ánh sáng bị bẻ cong.",
+   "en": "A straw in a glass of water looks bent because light bends.",
+   "ipa": "/ə strɔ ɪn ə glæs əv ˈwɔtər lʊks bɛnt bɪˈkəz laɪt bɛndz/",
+   "am": "/audio/C1000/C1000_13-2-09.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Bầu trời có màu xanh vì không khí tán xạ ánh sáng xanh nhiều hơn ánh sáng đỏ.",
+   "en": "The sky looks blue because air scatters blue light more than red light.",
+   "ipa": "/ðə skaɪ lʊks blu bɪˈkəz ɛr ˈskætərz blu laɪt mɔr ðən rɛd laɪt/",
+   "am": "/audio/C1000/C1000_13-2-10.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Kim loại như đồng dẫn điện tốt, còn nhựa và cao su thì không.",
+   "en": "Metals like copper conduct electricity well, while plastic and rubber do not.",
+   "ipa": "/ˈmɛtəlz laɪk ˈkɑpər ˈkɑndəkt ɪˌlɛkˈtrɪsəti wɛl, waɪl ˈplæstɪk ənd ˈrəbər du nɑt/",
+   "am": "/audio/C1000/C1000_13-3-01.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Dây điện được bọc nhựa để giữ an toàn cho chúng ta.",
+   "en": "Electric wires are covered in plastic to keep us safe.",
+   "ipa": "/ɪˈlɛktrɪk waɪərz ər ˈkəvərd ɪn ˈplæstɪk tɪ kip ˈjuˈɛs seɪf/",
+   "am": "/audio/C1000/C1000_13-3-02.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Dùng thiết bị điện khi tay ướt có thể gây điện giật nguy hiểm.",
+   "en": "Using electrical devices with wet hands can cause a dangerous shock.",
+   "ipa": "/ˈjuzɪŋ ɪˈlɛktrɪkəl dɪˈvaɪsɪz wɪθ wɛt hænz kən kɔz ə ˈdeɪnʤərəs ʃɑk/",
+   "am": "/audio/C1000/C1000_13-3-03.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Cầu chì hoặc cầu dao tự ngắt điện khi dòng điện quá lớn.",
+   "en": "A fuse or circuit breaker cuts the power when the current is too high.",
+   "ipa": "/ə fjuz ər ˈsərkət ˈbreɪkər kəts ðə paʊər wɪn ðə ˈkɑrənt ɪz tu haɪ/",
+   "am": "/audio/C1000/C1000_13-3-04.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Động cơ điện biến năng lượng điện thành chuyển động.",
+   "en": "An electric motor changes electrical energy into movement.",
+   "ipa": "/ən ɪˈlɛktrɪk ˈmoʊtər ˈʧeɪnʤɪz ɪˈlɛktrɪkəl ˈɛnərʤi ˈɪntu ˈmuvmənt/",
+   "am": "/audio/C1000/C1000_13-3-05.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Cọ quả bóng bay vào tóc sẽ tạo ra tĩnh điện.",
+   "en": "Rubbing a balloon on your hair creates static electricity.",
+   "ipa": "/ˈrəbɪŋ ə bəˈlun ɔn jʊr hɛr kriˈeɪts ˈstætɪk ɪˌlɛkˈtrɪsəti/",
+   "am": "/audio/C1000/C1000_13-3-06.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Mỗi nam châm đều có một cực bắc và một cực nam.",
+   "en": "Every magnet has a north pole and a south pole.",
+   "ipa": "/ˈɛvəri ˈmægnət həz ə nɔrθ poʊl ənd ə saʊθ poʊl/",
+   "am": "/audio/C1000/C1000_13-3-07.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Hai cực từ khác tên hút nhau, còn hai cực cùng tên đẩy nhau.",
+   "en": "Opposite magnetic poles attract, while the same poles push each other away.",
+   "ipa": "/ˈɑpəzɪt mægˈnɛtɪk poʊlz əˈtrækt, waɪl ðə seɪm poʊlz pʊʃ iʧ ˈəðər əˈweɪ/",
+   "am": "/audio/C1000/C1000_13-3-08.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Kim la bàn chỉ hướng bắc vì Trái Đất giống như một nam châm khổng lồ.",
+   "en": "A compass needle points north because the Earth acts like a giant magnet.",
+   "ipa": "/ə ˈkəmpəs ˈnidəl pɔɪnts nɔrθ bɪˈkəz ðə ərθ ækts laɪk ə ʤaɪənt ˈmægnət/",
+   "am": "/audio/C1000/C1000_13-3-09.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Pin lưu trữ năng lượng hoá học và giải phóng nó dưới dạng điện.",
+   "en": "A battery stores chemical energy and releases it as electricity.",
+   "ipa": "/ə ˈbætəri stɔrz ˈkɛmɪkəl ˈɛnərʤi ənd rɪˈlisɪz ɪt ɛz ɪˌlɛkˈtrɪsəti/",
+   "am": "/audio/C1000/C1000_13-3-10.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Nước được tạo thành từ hydro và oxy.",
+   "en": "Water is made of hydrogen and oxygen.",
+   "ipa": "/ˈwɔtər ɪz meɪd əv ˈhaɪdrəʤən ənd ˈɑksɪʤən/",
+   "am": "/audio/C1000/C1000_13-4-01.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Muối ăn là hợp chất của natri và clo.",
+   "en": "Table salt is a compound of sodium and chlorine.",
+   "ipa": "/ˈteɪbəl sɔlt ɪz ə ˈkɑmpaʊnd əv ˈsoʊdiəm ənd ˈklɔrin/",
+   "am": "/audio/C1000/C1000_13-4-02.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Giấm có vị chua vì nó chứa axit axetic.",
+   "en": "Vinegar tastes sour because it contains acetic acid.",
+   "ipa": "/ˈvɪnəgər teɪsts saʊər bɪˈkəz ɪt kənˈteɪnz əˈsɛtɪk ˈæsəd/",
+   "am": "/audio/C1000/C1000_13-4-03.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Muối nở và giấm phản ứng với nhau tạo ra bọt khí cacbon điôxít.",
+   "en": "Baking soda and vinegar react to produce bubbles of carbon dioxide.",
+   "ipa": "/ˈbeɪkɪŋ ˈsoʊdə ənd ˈvɪnəgər riækt tɪ ˈproʊdus ˈbəbəlz əv ˈkɑrbən daɪˈɑkˌsaɪd/",
+   "am": "/audio/C1000/C1000_13-4-04.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Men làm bánh mì nở lên bằng cách tạo ra khí cacbon điôxít.",
+   "en": "Yeast makes bread rise by producing carbon dioxide gas.",
+   "ipa": "/jist meɪks brɛd raɪz baɪ prəˈdusɪŋ ˈkɑrbən daɪˈɑkˌsaɪd gæs/",
+   "am": "/audio/C1000/C1000_13-4-05.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Sắt bị gỉ khi tiếp xúc với nước và oxy.",
+   "en": "Iron rusts when it is exposed to water and oxygen.",
+   "ipa": "/aɪərn rəsts wɪn ɪt ɪz ɪkˈspoʊzd tɪ ˈwɔtər ənd ˈɑksɪʤən/",
+   "am": "/audio/C1000/C1000_13-4-06.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Quả táo cắt ra bị thâm nâu khi phản ứng với oxy trong không khí.",
+   "en": "A cut apple turns brown when it reacts with oxygen in the air.",
+   "ipa": "/ə kət ˈæpəl tərnz braʊn wɪn ɪt riækts wɪθ ˈɑksɪʤən ɪn ðə ɛr/",
+   "am": "/audio/C1000/C1000_13-4-07.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Lửa cần nhiên liệu, oxy và nhiệt để tiếp tục cháy.",
+   "en": "Fire needs fuel, oxygen and heat to keep burning.",
+   "ipa": "/faɪər nidz fjuəl, ˈɑksɪʤən ənd hit tɪ kip ˈbərnɪŋ/",
+   "am": "/audio/C1000/C1000_13-4-08.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Đường tan trong nước nóng nhanh hơn trong nước lạnh.",
+   "en": "Sugar dissolves faster in hot water than in cold water.",
+   "ipa": "/ˈʃʊgər dɪˈzɑlvz ˈfæstər ɪn hɑt ˈwɔtər ðən ɪn koʊld ˈwɔtər/",
+   "am": "/audio/C1000/C1000_13-4-09.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Trộn thuốc tẩy với các chất tẩy rửa khác có thể sinh ra khí độc.",
+   "en": "Mixing bleach with other cleaning products can release toxic gases.",
+   "ipa": "/ˈmɪksɪŋ bliʧ wɪθ ˈəðər ˈklinɪŋ ˈprɑdəkts kən riˈlis ˈtɑksɪk ˈgæsɪz/",
+   "am": "/audio/C1000/C1000_13-4-10.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Trọng lực kéo mọi vật về phía tâm Trái Đất.",
+   "en": "Gravity pulls everything toward the center of the Earth.",
+   "ipa": "/ˈgrævɪti pʊlz ˈɛvriˌθɪŋ təˈwɔrd ðə ˈsɛnər əv ðə ərθ/",
+   "am": "/audio/C1000/C1000_13-5-01.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Ma sát làm chậm vật đang chuyển động và biến chuyển động thành nhiệt.",
+   "en": "Friction slows moving objects and turns motion into heat.",
+   "ipa": "/ˈfrɪkʃən sloʊz ˈmuvɪŋ ˈɑbʤɛkts ənd tərnz ˈmoʊʃən ˈɪntu hit/",
+   "am": "/audio/C1000/C1000_13-5-02.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Lốp xe có rãnh để bám đường tốt hơn khi trời ướt.",
+   "en": "Car tires have grooves to grip the road better when it is wet.",
+   "ipa": "/kɑr taɪərz hæv gruvz tɪ grɪp ðə roʊd ˈbɛtər wɪn ɪt ɪz wɛt/",
+   "am": "/audio/C1000/C1000_13-5-03.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Dây an toàn giữ cơ thể ta không lao về phía trước khi xe phanh gấp.",
+   "en": "Seat belts stop our bodies from flying forward when a car brakes suddenly.",
+   "ipa": "/sit bɛlts stɑp ɑr ˈbɑdiz frəm flaɪɪŋ ˈfɔrwərd wɪn ə kɑr breɪks ˈsədənli/",
+   "am": "/audio/C1000/C1000_13-5-04.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Đòn bẩy giúp ta nâng vật nặng với ít lực hơn.",
+   "en": "A lever lets us lift heavy things with less force.",
+   "ipa": "/ə ˈlɛvər lɛts ˈjuˈɛs lɪft ˈhɛvi θɪŋz wɪθ lɛs fɔrs/",
+   "am": "/audio/C1000/C1000_13-5-05.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Trong chân không, lông chim và cái búa rơi nhanh như nhau.",
+   "en": "In a vacuum, a feather and a hammer fall at the same speed.",
+   "ipa": "/ɪn ə ˈvækjum, ə ˈfɛðər ənd ə ˈhæmər fɔl æt ðə seɪm spid/",
+   "am": "/audio/C1000/C1000_13-5-06.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Một con tàu đang nổi chiếm chỗ lượng nước nặng đúng bằng trọng lượng của nó.",
+   "en": "A floating ship pushes aside water equal to its own weight.",
+   "ipa": "/ə ˈfloʊtɪŋ ʃɪp ˈpʊʃɪz əˈsaɪd ˈwɔtər ˈikwəl tɪ ɪts oʊn weɪt/",
+   "am": "/audio/C1000/C1000_13-5-07.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Mọi tác động đều có một phản tác động bằng và ngược chiều.",
+   "en": "Every action has an equal and opposite reaction.",
+   "ipa": "/ˈɛvəri ˈækʃən həz ən ˈikwəl ənd ˈɑpəzɪt riˈækʃən/",
+   "am": "/audio/C1000/C1000_13-5-08.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Trên Mặt Trăng, bạn chỉ nặng khoảng một phần sáu so với trên Trái Đất.",
+   "en": "On the Moon, you would weigh about one sixth of your weight on Earth.",
+   "ipa": "/ɔn ðə mun, ju wʊd weɪ əˈbaʊt wən sɪksθ əv jʊr weɪt ɔn ərθ/",
+   "am": "/audio/C1000/C1000_13-5-09.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Xe chạy càng nhanh thì càng cần quãng đường dài hơn để dừng lại.",
+   "en": "The faster a car goes, the longer distance it needs to stop.",
+   "ipa": "/ðə ˈfæstər ə kɑr goʊz, ðə ˈlɔŋgər ˈdɪstəns ɪt nidz tɪ stɑp/",
+   "am": "/audio/C1000/C1000_13-5-10.mp3",
+   "bang": 5
+  }
+ ]
+}

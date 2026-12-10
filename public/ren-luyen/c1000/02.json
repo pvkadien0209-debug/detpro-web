@@ -1,0 +1,386 @@
+{
+ "id": "02",
+ "ten": "Bài 2 · Ăn uống & dinh dưỡng",
+ "tenEn": "Food and Nutrition",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "bang": [
+  {
+   "id": "02-1",
+   "so": 1,
+   "ten": "Các nhóm chất dinh dưỡng"
+  },
+  {
+   "id": "02-2",
+   "so": 2,
+   "ten": "Chất dinh dưỡng có trong thực phẩm nào"
+  },
+  {
+   "id": "02-3",
+   "so": 3,
+   "ten": "Ăn uống cân bằng"
+  },
+  {
+   "id": "02-4",
+   "so": 4,
+   "ten": "Những thứ nên hạn chế"
+  },
+  {
+   "id": "02-5",
+   "so": 5,
+   "ten": "An toàn thực phẩm"
+  }
+ ],
+ "dong": [
+  {
+   "vi": "Chất bột đường là nguồn năng lượng chính của cơ thể.",
+   "en": "Carbohydrates are the body's main source of energy.",
+   "ipa": "/ˌkɑrboʊˈhaɪdreɪts ər ðə ˈbɑdiz meɪn sɔrs əv ˈɛnərʤi/",
+   "am": "/audio/C1000/C1000_02-1-01.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Chất đạm giúp cơ thể xây dựng và phục hồi cơ bắp.",
+   "en": "Protein helps the body build and repair muscles.",
+   "ipa": "/ˈproʊˌtin hɛlps ðə ˈbɑdi bɪld ənd rɪˈpɛr ˈməsəlz/",
+   "am": "/audio/C1000/C1000_02-1-02.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Chất béo dự trữ năng lượng và giúp cơ thể hấp thụ một số vitamin.",
+   "en": "Fat stores energy and helps the body absorb some vitamins.",
+   "ipa": "/fæt stɔrz ˈɛnərʤi ənd hɛlps ðə ˈbɑdi əbˈzɔrb səm ˈvaɪtəmənz/",
+   "am": "/audio/C1000/C1000_02-1-03.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Một gam chất béo chứa năng lượng gấp hơn hai lần chất đạm.",
+   "en": "A gram of fat contains more than twice the energy of protein.",
+   "ipa": "/ə græm əv fæt kənˈteɪnz mɔr ðən twaɪs ðə ˈɛnərʤi əv ˈproʊˌtin/",
+   "am": "/audio/C1000/C1000_02-1-04.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Vitamin và khoáng chất chỉ cần với lượng nhỏ.",
+   "en": "Vitamins and minerals are needed only in small amounts.",
+   "ipa": "/ˈvaɪtəmənz ənd ˈmɪnərəlz ər ˈnidɪd ˈoʊnli ɪn smɔl əˈmaʊnts/",
+   "am": "/audio/C1000/C1000_02-1-05.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Chất xơ giúp hệ tiêu hóa hoạt động trơn tru.",
+   "en": "Fiber helps the digestive system work smoothly.",
+   "ipa": "/ˈfaɪbər hɛlps ðə daɪˈʤɛstɪv ˈsɪstəm wərk ˈsmuðli/",
+   "am": "/audio/C1000/C1000_02-1-06.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Nước cần thiết cho hầu hết mọi quá trình trong cơ thể.",
+   "en": "Water is essential for almost every process in the body.",
+   "ipa": "/ˈwɔtər ɪz ɛˈsɛnʃəl fər ˈɔlˌmoʊst ˈɛvəri ˈprɔˌsɛs ɪn ðə ˈbɑdi/",
+   "am": "/audio/C1000/C1000_02-1-07.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Sắt giúp hồng cầu vận chuyển oxy đi khắp cơ thể.",
+   "en": "Iron helps red blood cells carry oxygen around the body.",
+   "ipa": "/aɪərn hɛlps rɛd bləd sɛlz ˈkɛri ˈɑksɪʤən əraʊnd ðə ˈbɑdi/",
+   "am": "/audio/C1000/C1000_02-1-08.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Cơ thể cần i-ốt để tuyến giáp hoạt động bình thường.",
+   "en": "The body needs iodine for the thyroid gland to work properly.",
+   "ipa": "/ðə ˈbɑdi nidz ˈaɪəˌdaɪn fər ðə ˈθaɪrɔɪd glænd tɪ wərk ˈprɑpərli/",
+   "am": "/audio/C1000/C1000_02-1-09.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Cơ thể tạo ra vitamin D khi da tiếp xúc với ánh nắng.",
+   "en": "The body makes vitamin D when skin is exposed to sunlight.",
+   "ipa": "/ðə ˈbɑdi meɪks ˈvaɪtəmən di wɪn skɪn ɪz ɪkˈspoʊzd tɪ ˈsənˌlaɪt/",
+   "am": "/audio/C1000/C1000_02-1-10.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Cam và các loại quả họ cam quýt giàu vitamin C.",
+   "en": "Oranges and other citrus fruits are rich in vitamin C.",
+   "ipa": "/ˈɔrɪnʤɪz ənd ˈəðər ˈsɪtrəs fruts ər rɪʧ ɪn ˈvaɪtəmən si/",
+   "am": "/audio/C1000/C1000_02-2-01.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Cà rốt chứa beta-caroten, chất mà cơ thể chuyển thành vitamin A.",
+   "en": "Carrots contain beta carotene, which the body turns into vitamin A.",
+   "ipa": "/ˈkɛrəts kənˈteɪn ˈbeɪtə ˈkɛrəˌtin, wɪʧ ðə ˈbɑdi tərnz ˈɪntu ˈvaɪtəmən ə/",
+   "am": "/audio/C1000/C1000_02-2-02.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Sữa, sữa chua và phô mai là nguồn canxi tốt.",
+   "en": "Milk, yogurt and cheese are good sources of calcium.",
+   "ipa": "/mɪlk, ˈjoʊgərt ənd ʧiz ər gʊd ˈsɔrsəz əv ˈkælsiəm/",
+   "am": "/audio/C1000/C1000_02-2-03.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Cá, trứng, thịt và đậu là nguồn chất đạm tốt.",
+   "en": "Fish, eggs, meat and beans are good sources of protein.",
+   "ipa": "/fɪʃ, ɛgz, mit ənd binz ər gʊd ˈsɔrsəz əv ˈproʊˌtin/",
+   "am": "/audio/C1000/C1000_02-2-04.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Ngũ cốc nguyên hạt chứa nhiều chất xơ hơn gạo trắng hay bánh mì trắng.",
+   "en": "Whole grains contain more fiber than white rice or white bread.",
+   "ipa": "/hoʊl greɪnz kənˈteɪn mɔr ˈfaɪbər ðən waɪt raɪs ər waɪt brɛd/",
+   "am": "/audio/C1000/C1000_02-2-05.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Cá béo như cá hồi và cá mòi rất tốt cho tim mạch.",
+   "en": "Oily fish such as salmon and sardines are good for the heart.",
+   "ipa": "/ˈɔɪli fɪʃ səʧ ɛz ˈsæmən ənd sɑrˈdinz ər gʊd fər ðə hɑrt/",
+   "am": "/audio/C1000/C1000_02-2-06.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Các loại hạt chứa chất béo lành mạnh và nhiều khoáng chất.",
+   "en": "Nuts and seeds contain healthy fats and many minerals.",
+   "ipa": "/nəts ənd sidz kənˈteɪn ˈhɛlθi fæts ənd ˈmɛni ˈmɪnərəlz/",
+   "am": "/audio/C1000/C1000_02-2-07.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Rau xanh đậm giàu vitamin và khoáng chất.",
+   "en": "Dark green vegetables are rich in vitamins and minerals.",
+   "ipa": "/dɑrk grin ˈvɛʤtəbəlz ər rɪʧ ɪn ˈvaɪtəmənz ənd ˈmɪnərəlz/",
+   "am": "/audio/C1000/C1000_02-2-08.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Cơ thể hấp thụ sắt từ thịt dễ hơn từ thực vật.",
+   "en": "The body absorbs iron from meat more easily than from plants.",
+   "ipa": "/ðə ˈbɑdi əbˈzɔrbz aɪərn frəm mit mɔr ˈizəli ðən frəm plænts/",
+   "am": "/audio/C1000/C1000_02-2-09.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Chuối là nguồn kali tốt.",
+   "en": "Bananas are a good source of potassium.",
+   "ipa": "/bəˈnænəz ər ə gʊd sɔrs əv pəˈtæsiəm/",
+   "am": "/audio/C1000/C1000_02-2-10.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Một chế độ ăn cân bằng gồm nhiều loại thực phẩm khác nhau.",
+   "en": "A balanced diet includes many different kinds of food.",
+   "ipa": "/ə ˈbælənst daɪət ˌɪnˈkludz ˈmɛni ˈdɪfərənt kaɪnz əv fud/",
+   "am": "/audio/C1000/C1000_02-3-01.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Người lớn nên ăn ít nhất bốn trăm gam rau và trái cây mỗi ngày.",
+   "en": "Adults should eat at least four hundred grams of fruit and vegetables daily.",
+   "ipa": "/ˈædəlts ʃʊd it æt list fɔr ˈhənərd græmz əv frut ənd ˈvɛʤtəbəlz ˈdeɪli/",
+   "am": "/audio/C1000/C1000_02-3-02.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Một nửa đĩa thức ăn mỗi bữa nên là rau và trái cây.",
+   "en": "Half of each meal plate should be vegetables and fruit.",
+   "ipa": "/hæf əv iʧ mil pleɪt ʃʊd bi ˈvɛʤtəbəlz ənd frut/",
+   "am": "/audio/C1000/C1000_02-3-03.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Rau củ có màu sắc khác nhau cung cấp các vitamin và khoáng chất khác nhau.",
+   "en": "Different colored vegetables provide different vitamins and minerals.",
+   "ipa": "/ˈdɪfərənt ˈkələrd ˈvɛʤtəbəlz prəˈvaɪd ˈdɪfərənt ˈvaɪtəmənz ənd ˈmɪnərəlz/",
+   "am": "/audio/C1000/C1000_02-3-04.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Ăn chậm giúp chúng ta nhận ra khi nào mình đã no.",
+   "en": "Eating slowly helps us notice when we are full.",
+   "ipa": "/ˈitɪŋ ˈsloʊli hɛlps ˈjuˈɛs ˈnoʊtɪs wɪn wi ər fʊl/",
+   "am": "/audio/C1000/C1000_02-3-05.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Uống đủ nước mỗi ngày giữ cho cơ thể đủ nước.",
+   "en": "Drinking enough water every day keeps the body hydrated.",
+   "ipa": "/ˈdrɪŋkɪŋ ɪˈnəf ˈwɔtər ˈɛvəri deɪ kips ðə ˈbɑdi ˈhaɪˌdreɪtəd/",
+   "am": "/audio/C1000/C1000_02-3-06.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Ăn nhiều calo hơn lượng ta đốt cháy dẫn đến tăng cân.",
+   "en": "Eating more calories than we burn leads to weight gain.",
+   "ipa": "/ˈitɪŋ mɔr ˈkælɔˌriz ðən wi bərn lidz tɪ weɪt geɪn/",
+   "am": "/audio/C1000/C1000_02-3-07.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Bữa ăn nấu tại nhà thường ít muối và chất béo hơn đồ ăn nhanh.",
+   "en": "Home-cooked meals usually contain less salt and fat than fast food.",
+   "ipa": "/hoʊmkʊkt milz ˈjuʒəwəli kənˈteɪn lɛs sɔlt ənd fæt ðən fæst fud/",
+   "am": "/audio/C1000/C1000_02-3-08.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Trẻ em cần đủ chất dinh dưỡng để lớn lên và phát triển tốt.",
+   "en": "Children need enough nutrients to grow and develop well.",
+   "ipa": "/ˈʧɪldrən nid ɪˈnəf ˈnutriənts tɪ groʊ ənd dɪˈvɛləp wɛl/",
+   "am": "/audio/C1000/C1000_02-3-09.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Phụ nữ mang thai cần bổ sung axit folic để em bé phát triển khỏe mạnh.",
+   "en": "Pregnant women need extra folic acid for the baby's healthy development.",
+   "ipa": "/ˈprɛgnənt ˈwɪmən nid ˈɛkstrə ˈfɑlɪk ˈæsəd fər ðə ˈbeɪbiz ˈhɛlθi dɪˈvɛləpmənt/",
+   "am": "/audio/C1000/C1000_02-3-10.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Ăn quá nhiều muối có thể làm tăng huyết áp.",
+   "en": "Eating too much salt can raise blood pressure.",
+   "ipa": "/ˈitɪŋ tu məʧ sɔlt kən reɪz bləd ˈprɛʃər/",
+   "am": "/audio/C1000/C1000_02-4-01.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Tổ chức Y tế Thế giới khuyên dùng dưới năm gam muối mỗi ngày.",
+   "en": "The World Health Organization advises less than five grams of salt daily.",
+   "ipa": "/ðə wərld hɛlθ ˌɔrgənəˈzeɪʃən ædˈvaɪzɪz lɛs ðən faɪv græmz əv sɔlt ˈdeɪli/",
+   "am": "/audio/C1000/C1000_02-4-02.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Đường bổ sung nên chiếm dưới mười phần trăm lượng calo hằng ngày.",
+   "en": "Added sugar should make up less than ten percent of daily calories.",
+   "ipa": "/ˈædɪd ˈʃʊgər ʃʊd meɪk əp lɛs ðən tɛn pərˈsɛnt əv ˈdeɪli ˈkælɔˌriz/",
+   "am": "/audio/C1000/C1000_02-4-03.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Đồ uống có đường là một nguyên nhân lớn gây sâu răng và tăng cân.",
+   "en": "Sugary drinks are a major cause of tooth decay and weight gain.",
+   "ipa": "/ˈʃʊgəri drɪŋks ər ə ˈmeɪʤər kɔz əv tuθ dɪˈkeɪ ənd weɪt geɪn/",
+   "am": "/audio/C1000/C1000_02-4-04.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Chất béo chuyển hóa làm tăng nguy cơ bệnh tim.",
+   "en": "Trans fats raise the risk of heart disease.",
+   "ipa": "/trænz fæts reɪz ðə rɪsk əv hɑrt dɪˈziz/",
+   "am": "/audio/C1000/C1000_02-4-05.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Ăn nhiều thịt chế biến sẵn làm tăng nguy cơ ung thư ruột.",
+   "en": "Eating a lot of processed meat increases the risk of bowel cancer.",
+   "ipa": "/ˈitɪŋ ə lɔt əv ˈprɑsɛst mit ˌɪnˈkrisɪz ðə rɪsk əv baʊəl ˈkænsər/",
+   "am": "/audio/C1000/C1000_02-4-06.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Đồ chiên rán thường nhiều chất béo và calo.",
+   "en": "Fried foods are usually high in fat and calories.",
+   "ipa": "/frid fudz ər ˈjuʒəwəli haɪ ɪn fæt ənd ˈkælɔˌriz/",
+   "am": "/audio/C1000/C1000_02-4-07.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Uống rượu bia gây hại cho gan và nhiều cơ quan khác.",
+   "en": "Drinking alcohol harms the liver and many other organs.",
+   "ipa": "/ˈdrɪŋkɪŋ ˈælkəˌhɑl hɑrmz ðə ˈlɪvər ənd ˈmɛni ˈəðər ˈɔrgənz/",
+   "am": "/audio/C1000/C1000_02-4-08.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Nước tăng lực thường chứa nhiều caffeine và đường.",
+   "en": "Energy drinks often contain large amounts of caffeine and sugar.",
+   "ipa": "/ˈɛnərʤi drɪŋks ˈɔfən kənˈteɪn lɑrʤ əˈmaʊnts əv kæˈfin ənd ˈʃʊgər/",
+   "am": "/audio/C1000/C1000_02-4-09.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Nhãn thực phẩm cho biết sản phẩm chứa bao nhiêu đường, muối và chất béo.",
+   "en": "Food labels show how much sugar, salt and fat a product contains.",
+   "ipa": "/fud ˈleɪbəlz ʃoʊ haʊ məʧ ˈʃʊgər, sɔlt ənd fæt ə ˈprɑdəkt kənˈteɪnz/",
+   "am": "/audio/C1000/C1000_02-4-10.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Rửa tay trước khi nấu ăn giúp ngăn ngừa ngộ độc thực phẩm.",
+   "en": "Washing hands before cooking helps prevent food poisoning.",
+   "ipa": "/ˈwɑʃɪŋ hænz ˌbiˈfɔr ˈkʊkɪŋ hɛlps prɪˈvɛnt fud ˈpɔɪzənɪŋ/",
+   "am": "/audio/C1000/C1000_02-5-01.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Thịt sống nên được để riêng với thức ăn đã nấu chín.",
+   "en": "Raw meat should be kept separate from cooked food.",
+   "ipa": "/rɑ mit ʃʊd bi kɛpt ˈsɛpərˌeɪt frəm kʊkt fud/",
+   "am": "/audio/C1000/C1000_02-5-02.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Nấu chín kỹ thức ăn tiêu diệt hầu hết vi khuẩn có hại.",
+   "en": "Cooking food thoroughly kills most harmful bacteria.",
+   "ipa": "/ˈkʊkɪŋ fud ˈθəroʊli kɪlz moʊst ˈhɑrmfəl bækˈtɪriə/",
+   "am": "/audio/C1000/C1000_02-5-03.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Vi khuẩn sinh sôi nhanh trong thức ăn để ở nhiệt độ phòng.",
+   "en": "Bacteria grow quickly in food left at room temperature.",
+   "ipa": "/bækˈtɪriə groʊ ˈkwɪkli ɪn fud lɛft æt rum ˈtɛmpərəʧər/",
+   "am": "/audio/C1000/C1000_02-5-04.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Tủ lạnh làm chậm sự phát triển của vi khuẩn trong thức ăn.",
+   "en": "A refrigerator slows down the growth of bacteria in food.",
+   "ipa": "/ə rɪˈfrɪʤərˌeɪtər sloʊz daʊn ðə groʊθ əv bækˈtɪriə ɪn fud/",
+   "am": "/audio/C1000/C1000_02-5-05.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Rau và trái cây nên được rửa bằng nước sạch trước khi ăn.",
+   "en": "Fruit and vegetables should be washed with clean water before eating.",
+   "ipa": "/frut ənd ˈvɛʤtəbəlz ʃʊd bi wɑʃt wɪθ klin ˈwɔtər ˌbiˈfɔr ˈitɪŋ/",
+   "am": "/audio/C1000/C1000_02-5-06.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Thức ăn thừa nên được cho vào tủ lạnh trong vòng hai giờ sau khi nấu.",
+   "en": "Leftovers should be put in the refrigerator within two hours of cooking.",
+   "ipa": "/ˈlɛfˌtoʊvərz ʃʊd bi pʊt ɪn ðə rɪˈfrɪʤərˌeɪtər wɪˈθɪn tu aʊərz əv ˈkʊkɪŋ/",
+   "am": "/audio/C1000/C1000_02-5-07.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Thực phẩm đông lạnh nên được rã đông trong tủ lạnh để an toàn nhất.",
+   "en": "Frozen food is safest when thawed in the refrigerator.",
+   "ipa": "/ˈfroʊzən fud ɪz ˈseɪfəst wɪn θɔd ɪn ðə rɪˈfrɪʤərˌeɪtər/",
+   "am": "/audio/C1000/C1000_02-5-08.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Thực phẩm đã quá hạn sử dụng có thể không an toàn để ăn.",
+   "en": "Food past its expiry date may not be safe to eat.",
+   "ipa": "/fud pæst ɪts ˌɛkˈspaɪri deɪt meɪ nɑt bi seɪf tɪ it/",
+   "am": "/audio/C1000/C1000_02-5-09.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Nước uống nên được đun sôi nếu không chắc nó an toàn.",
+   "en": "Drinking water should be boiled if its safety is uncertain.",
+   "ipa": "/ˈdrɪŋkɪŋ ˈwɔtər ʃʊd bi bɔɪld ɪf ɪts ˈseɪfti ɪz ənˈsərtən/",
+   "am": "/audio/C1000/C1000_02-5-10.mp3",
+   "bang": 5
+  }
+ ]
+}

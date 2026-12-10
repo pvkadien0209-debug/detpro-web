@@ -1,0 +1,69 @@
+{
+ "id": "01-2",
+ "ten": "Bài 1 · Bảng 2 · Tim, máu và hơi thở",
+ "tenEn": "Heart, Blood and Breathing",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "dong": [
+  {
+   "vi": "Tim bơm máu đến mọi bộ phận của cơ thể.",
+   "en": "The heart pumps blood to every part of the body.",
+   "ipa": "/ðə hɑrt pəmps bləd tɪ ˈɛvəri pɑrt əv ðə ˈbɑdi/",
+   "am": "/audio/C1000/C1000_01-2-01.mp3"
+  },
+  {
+   "vi": "Khi nghỉ ngơi, tim người lớn đập từ sáu mươi đến một trăm lần mỗi phút.",
+   "en": "At rest, an adult heart beats sixty to one hundred times a minute.",
+   "ipa": "/æt rɛst, ən ˈædəlt hɑrt bits ˈsɪksti tɪ wən ˈhənərd taɪmz ə ˈmɪnət/",
+   "am": "/audio/C1000/C1000_01-2-02.mp3"
+  },
+  {
+   "vi": "Cơ thể người lớn chứa khoảng năm lít máu.",
+   "en": "An adult body contains about five liters of blood.",
+   "ipa": "/ən ˈædəlt ˈbɑdi kənˈteɪnz əˈbaʊt faɪv ˈlitərz əv bləd/",
+   "am": "/audio/C1000/C1000_01-2-03.mp3"
+  },
+  {
+   "vi": "Động mạch đưa máu đi khỏi tim.",
+   "en": "Arteries carry blood away from the heart.",
+   "ipa": "/ˈɑrtəriz ˈkɛri bləd əˈweɪ frəm ðə hɑrt/",
+   "am": "/audio/C1000/C1000_01-2-04.mp3"
+  },
+  {
+   "vi": "Tĩnh mạch đưa máu trở về tim.",
+   "en": "Veins carry blood back to the heart.",
+   "ipa": "/veɪnz ˈkɛri bləd bæk tɪ ðə hɑrt/",
+   "am": "/audio/C1000/C1000_01-2-05.mp3"
+  },
+  {
+   "vi": "Hồng cầu mang oxy từ phổi đến phần còn lại của cơ thể.",
+   "en": "Red blood cells carry oxygen from the lungs to the rest of the body.",
+   "ipa": "/rɛd bləd sɛlz ˈkɛri ˈɑksɪʤən frəm ðə ləŋz tɪ ðə rɛst əv ðə ˈbɑdi/",
+   "am": "/audio/C1000/C1000_01-2-06.mp3"
+  },
+  {
+   "vi": "Bạch cầu giúp cơ thể chống lại nhiễm trùng.",
+   "en": "White blood cells help the body fight infections.",
+   "ipa": "/waɪt bləd sɛlz hɛlp ðə ˈbɑdi faɪt ˌɪnˈfɛkʃənz/",
+   "am": "/audio/C1000/C1000_01-2-07.mp3"
+  },
+  {
+   "vi": "Tiểu cầu giúp máu đông lại khi chúng ta bị đứt tay.",
+   "en": "Platelets help the blood to clot when we get a cut.",
+   "ipa": "/ˈpleɪtləts hɛlp ðə bləd tɪ klɑt wɪn wi gɪt ə kət/",
+   "am": "/audio/C1000/C1000_01-2-08.mp3"
+  },
+  {
+   "vi": "Khi hít vào, phổi của chúng ta nhận oxy.",
+   "en": "When we breathe in, our lungs take in oxygen.",
+   "ipa": "/wɪn wi brið ɪn, ɑr ləŋz teɪk ɪn ˈɑksɪʤən/",
+   "am": "/audio/C1000/C1000_01-2-09.mp3"
+  },
+  {
+   "vi": "Khi thở ra, chúng ta thải ra khí cacbonic.",
+   "en": "When we breathe out, we release carbon dioxide.",
+   "ipa": "/wɪn wi brið aʊt, wi riˈlis ˈkɑrbən daɪˈɑkˌsaɪd/",
+   "am": "/audio/C1000/C1000_01-2-10.mp3"
+  }
+ ]
+}

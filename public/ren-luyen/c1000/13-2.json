@@ -1,0 +1,69 @@
+{
+ "id": "13-2",
+ "ten": "Bài 13 · Bảng 2 · Ánh sáng, màu sắc và âm thanh",
+ "tenEn": "Light, Color and Sound",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "dong": [
+  {
+   "vi": "Âm thanh cao do rung động nhanh tạo ra, còn âm thanh trầm do rung động chậm.",
+   "en": "High sounds come from fast vibrations, and low sounds from slow ones.",
+   "ipa": "/haɪ saʊnz kəm frəm fæst vaɪˈbreɪʃənz, ənd loʊ saʊnz frəm sloʊ wənz/",
+   "am": "/audio/C1000/C1000_13-2-01.mp3"
+  },
+  {
+   "vi": "Ánh nắng trắng là hỗn hợp của tất cả các màu cầu vồng.",
+   "en": "White sunlight is a mixture of all the colors of the rainbow.",
+   "ipa": "/waɪt ˈsənˌlaɪt ɪz ə ˈmɪksʧər əv ɔl ðə ˈkələrz əv ðə ˈreɪnˌboʊ/",
+   "am": "/audio/C1000/C1000_13-2-02.mp3"
+  },
+  {
+   "vi": "Vật màu đen hấp thụ phần lớn ánh sáng nên nóng lên khi để ngoài nắng.",
+   "en": "Black objects absorb most light, so they get hot in the sun.",
+   "ipa": "/blæk ˈɑbʤɛkts əbˈzɔrb moʊst laɪt, soʊ ðeɪ gɪt hɑt ɪn ðə sən/",
+   "am": "/audio/C1000/C1000_13-2-03.mp3"
+  },
+  {
+   "vi": "Quả táo đỏ trông có màu đỏ vì nó phản xạ ánh sáng đỏ.",
+   "en": "A red apple looks red because it reflects red light.",
+   "ipa": "/ə rɛd ˈæpəl lʊks rɛd bɪˈkəz ɪt rɪˈflɛkts rɛd laɪt/",
+   "am": "/audio/C1000/C1000_13-2-04.mp3"
+  },
+  {
+   "vi": "Trong không khí, âm thanh đi khoảng ba trăm bốn mươi mét mỗi giây.",
+   "en": "In air, sound travels about three hundred forty meters per second.",
+   "ipa": "/ɪn ɛr, saʊnd ˈtrævəlz əˈbaʊt θri ˈhənərd ˈfɔrti ˈmitərz pər ˈsɛkənd/",
+   "am": "/audio/C1000/C1000_13-2-05.mp3"
+  },
+  {
+   "vi": "Âm thanh cần không khí, nước hoặc một vật chất khác để truyền đi.",
+   "en": "Sound needs air, water or another material to travel through.",
+   "ipa": "/saʊnd nidz ɛr, ˈwɔtər ər əˈnəðər məˈtɪriəl tɪ ˈtrævəl θru/",
+   "am": "/audio/C1000/C1000_13-2-06.mp3"
+  },
+  {
+   "vi": "Âm thanh truyền trong nước nhanh hơn trong không khí.",
+   "en": "Sound travels faster in water than in air.",
+   "ipa": "/saʊnd ˈtrævəlz ˈfæstər ɪn ˈwɔtər ðən ɪn ɛr/",
+   "am": "/audio/C1000/C1000_13-2-07.mp3"
+  },
+  {
+   "vi": "Tiếng vang là âm thanh dội lại từ một bề mặt cứng.",
+   "en": "An echo is a sound that bounces back from a hard surface.",
+   "ipa": "/ən ˈɛkoʊ ɪz ə saʊnd ðət ˈbaʊnsɪz bæk frəm ə hɑrd ˈsərfəs/",
+   "am": "/audio/C1000/C1000_13-2-08.mp3"
+  },
+  {
+   "vi": "Ống hút trong cốc nước trông như bị gãy vì ánh sáng bị bẻ cong.",
+   "en": "A straw in a glass of water looks bent because light bends.",
+   "ipa": "/ə strɔ ɪn ə glæs əv ˈwɔtər lʊks bɛnt bɪˈkəz laɪt bɛndz/",
+   "am": "/audio/C1000/C1000_13-2-09.mp3"
+  },
+  {
+   "vi": "Bầu trời có màu xanh vì không khí tán xạ ánh sáng xanh nhiều hơn ánh sáng đỏ.",
+   "en": "The sky looks blue because air scatters blue light more than red light.",
+   "ipa": "/ðə skaɪ lʊks blu bɪˈkəz ɛr ˈskætərz blu laɪt mɔr ðən rɛd laɪt/",
+   "am": "/audio/C1000/C1000_13-2-10.mp3"
+  }
+ ]
+}

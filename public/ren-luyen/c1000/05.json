@@ -1,0 +1,386 @@
+{
+ "id": "05",
+ "ten": "Bài 5 · Công việc & nghề nghiệp",
+ "tenEn": "Work and Careers",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "bang": [
+  {
+   "id": "05-1",
+   "so": 1,
+   "ten": "Tìm việc & phỏng vấn"
+  },
+  {
+   "id": "05-2",
+   "so": 2,
+   "ten": "Giao tiếp & làm việc nhóm"
+  },
+  {
+   "id": "05-3",
+   "so": 3,
+   "ten": "Năng suất & quản lý thời gian"
+  },
+  {
+   "id": "05-4",
+   "so": 4,
+   "ten": "Lương, hợp đồng & quyền lợi"
+  },
+  {
+   "id": "05-5",
+   "so": 5,
+   "ten": "Phát triển sự nghiệp & sức khoẻ"
+  }
+ ],
+ "dong": [
+  {
+   "vi": "Một bản sơ yếu lý lịch tốt thường ngắn, rõ ràng và dễ đọc lướt.",
+   "en": "A good resume is usually short, clear and easy to scan.",
+   "ipa": "/ə gʊd ˈrɛzəˌmeɪ ɪz ˈjuʒəwəli ʃɔrt, klɪr ənd ˈizi tɪ skæn/",
+   "am": "/audio/C1000/C1000_05-1-01.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Lỗi chính tả trong sơ yếu lý lịch có thể tạo ấn tượng ban đầu không tốt.",
+   "en": "Spelling mistakes on a resume can create a poor first impression.",
+   "ipa": "/ˈspɛlɪŋ mɪˈsteɪks ɔn ə ˈrɛzəˌmeɪ kən kriˈeɪt ə pur fərst ˌɪmˈprɛʃən/",
+   "am": "/audio/C1000/C1000_05-1-02.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Nhiều công việc được tuyển qua các mối quan hệ cá nhân thay vì quảng cáo công khai.",
+   "en": "Many jobs are filled through personal contacts rather than public ads.",
+   "ipa": "/ˈmɛni ʤɑbz ər fɪld θru ˈpərsɪnəl ˈkɑnˌtækts ˈrəðər ðən ˈpəblɪk ædz/",
+   "am": "/audio/C1000/C1000_05-1-03.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Thư xin việc giải thích vì sao bạn muốn chính công việc này.",
+   "en": "A cover letter explains why you want this particular job.",
+   "ipa": "/ə ˈkəvər ˈlɛtər ɪkˈspleɪnz waɪ ju wɔnt ðɪs ˌpɑˈtɪkjələr ʤɑb/",
+   "am": "/audio/C1000/C1000_05-1-04.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Hồ sơ trực tuyến của bạn thường được nhà tuyển dụng xem trước khi gặp bạn.",
+   "en": "Employers often see your online profile before they meet you.",
+   "ipa": "/ɪmˈplɔɪərz ˈɔfən si jʊr ˈɔnˌlaɪn ˈproʊˌfaɪl ˌbiˈfɔr ðeɪ mit ju/",
+   "am": "/audio/C1000/C1000_05-1-05.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Tìm hiểu về công ty trước buổi phỏng vấn giúp bạn trả lời tốt hơn.",
+   "en": "Researching the company before an interview helps you give better answers.",
+   "ipa": "/riˈsərʧɪŋ ðə ˈkəmpəˌni ˌbiˈfɔr ən ˈɪntərvˌju hɛlps ju gɪv ˈbɛtər ˈænsərz/",
+   "am": "/audio/C1000/C1000_05-1-06.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Đến sớm vài phút trước buổi phỏng vấn thể hiện sự tôn trọng.",
+   "en": "Arriving a few minutes early for an interview shows respect.",
+   "ipa": "/ərˈaɪvɪŋ ə fju ˈmɪnəts ˈərli fər ən ˈɪntərvˌju ʃoʊz rɪˈspɛkt/",
+   "am": "/audio/C1000/C1000_05-1-07.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Người phỏng vấn thường hỏi về một lần bạn đã giải quyết một vấn đề khó.",
+   "en": "Interviewers often ask about a time you solved a difficult problem.",
+   "ipa": "/ˈɪntərvˌjuərz ˈɔfən æsk əˈbaʊt ə taɪm ju sɑlvd ə ˈdɪfəkəlt ˈprɑbləm/",
+   "am": "/audio/C1000/C1000_05-1-08.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Đặt câu hỏi sâu sắc ở cuối buổi phỏng vấn cho thấy bạn thật sự quan tâm.",
+   "en": "Asking thoughtful questions at the end of an interview shows real interest.",
+   "ipa": "/ˈæskɪŋ ˈθɔtfəl ˈkwɛsʧənz æt ðə ɛnd əv ən ˈɪntərvˌju ʃoʊz ril ˈɪntəˌrɛst/",
+   "am": "/audio/C1000/C1000_05-1-09.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Gửi một lời cảm ơn ngắn sau buổi phỏng vấn để lại ấn tượng tốt.",
+   "en": "Sending a short thank you note after an interview leaves a good impression.",
+   "ipa": "/ˈsɛndɪŋ ə ʃɔrt θæŋk ju noʊt ˈæftər ən ˈɪntərvˌju livz ə gʊd ˌɪmˈprɛʃən/",
+   "am": "/audio/C1000/C1000_05-1-10.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Nhà tuyển dụng thường coi trọng kỹ năng giao tiếp ngang với kỹ năng chuyên môn.",
+   "en": "Employers often value communication skills as much as technical skills.",
+   "ipa": "/ɪmˈplɔɪərz ˈɔfən ˈvælju kəmˌjunəˈkeɪʃən skɪlz ɛz məʧ ɛz ˈtɛknɪkəl skɪlz/",
+   "am": "/audio/C1000/C1000_05-2-01.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Kỹ năng mềm gồm làm việc nhóm, giao tiếp và cùng người khác giải quyết vấn đề.",
+   "en": "Soft skills include teamwork, communication and solving problems with others.",
+   "ipa": "/sɔft skɪlz ˌɪnˈklud ˈtimˌwərk, kəmˌjunəˈkeɪʃən ənd ˈsɑlvɪŋ ˈprɑbləmz wɪθ ˈəðərz/",
+   "am": "/audio/C1000/C1000_05-2-02.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Lắng nghe chủ động nghĩa là tập trung hoàn toàn và kiểm tra xem mình đã hiểu đúng chưa.",
+   "en": "Active listening means paying full attention and checking that you understood.",
+   "ipa": "/ˈæktɪv ˈlɪsənɪŋ minz peɪɪŋ fʊl əˈtɛnʃən ənd ˈʧɛkɪŋ ðət ju ˌəndərˈstʊd/",
+   "am": "/audio/C1000/C1000_05-2-03.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Một email rõ ràng có một mục đích chính và một tiêu đề hữu ích.",
+   "en": "A clear email has one main purpose and a helpful subject line.",
+   "ipa": "/ə klɪr iˈmeɪl həz wən meɪn ˈpərpəs ənd ə ˈhɛlpfəl ˈsəbʤɪkt laɪn/",
+   "am": "/audio/C1000/C1000_05-2-04.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Các nhóm giỏi chia sẻ thông tin cởi mở và hỗ trợ công việc của nhau.",
+   "en": "Good teams share information openly and support each other's work.",
+   "ipa": "/gʊd timz ʃɛr ˌɪnˌfɔrˈmeɪʃən ˈoʊpənli ənd səˈpɔrt iʧ ˈəðərz wərk/",
+   "am": "/audio/C1000/C1000_05-2-05.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Góp ý hữu ích mô tả hành vi cụ thể, không nhận xét tính cách của người đó.",
+   "en": "Useful feedback describes specific behavior, not the person's character.",
+   "ipa": "/ˈjusfəl ˈfidˌbæk dɪˈskraɪbz spɪˈsɪfɪk bɪˈheɪvjər, nɑt ðə ˈpərsənz ˈkɛrɪktər/",
+   "am": "/audio/C1000/C1000_05-2-06.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Cuộc họp hiệu quả hơn khi có chương trình rõ ràng và giờ kết thúc cố định.",
+   "en": "Meetings work better with a clear agenda and a fixed end time.",
+   "ipa": "/ˈmitɪŋz wərk ˈbɛtər wɪθ ə klɪr əˈʤɛndə ənd ə fɪkst ɛnd taɪm/",
+   "am": "/audio/C1000/C1000_05-2-07.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Thừa nhận sai sót sớm giúp sửa chúng dễ hơn và rẻ hơn.",
+   "en": "Admitting mistakes early makes them easier and cheaper to fix.",
+   "ipa": "/ədˈmɪtɪŋ mɪˈsteɪks ˈərli meɪks ðɛm ˈiziər ənd ˈʧipər tɪ fɪks/",
+   "am": "/audio/C1000/C1000_05-2-08.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Sự tin tưởng ở nơi làm việc được xây dựng dần qua việc giữ những lời hứa nhỏ.",
+   "en": "Trust at work is built slowly by keeping small promises.",
+   "ipa": "/trəst æt wərk ɪz bɪlt ˈsloʊli baɪ ˈkipɪŋ smɔl ˈprɑməsəz/",
+   "am": "/audio/C1000/C1000_05-2-09.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Bất đồng một cách tôn trọng có thể giúp nhóm đưa ra quyết định tốt hơn.",
+   "en": "Respectful disagreement can help a team make better decisions.",
+   "ipa": "/rɪˈspɛktfəl dɪsəˈgrimənt kən hɛlp ə tim meɪk ˈbɛtər dɪˈsɪʒənz/",
+   "am": "/audio/C1000/C1000_05-2-10.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Liên tục chuyển đổi giữa các việc làm lãng phí thời gian và tăng sai sót.",
+   "en": "Constantly switching between tasks wastes time and increases mistakes.",
+   "ipa": "/ˈkɑnstəntli ˈswɪʧɪŋ bɪtˈwin tæsks weɪsts taɪm ənd ˌɪnˈkrisɪz mɪˈsteɪks/",
+   "am": "/audio/C1000/C1000_05-3-01.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Kỹ thuật Pomodoro gồm hai mươi lăm phút tập trung rồi nghỉ ngắn.",
+   "en": "The Pomodoro technique uses twenty five minutes of focus followed by a short break.",
+   "ipa": "/ðə ˌpɑməˈdɔroʊ tɛkˈnik ˈjuzɪz ˈtwɛnti faɪv ˈmɪnəts əv ˈfoʊkɪs ˈfɑloʊd baɪ ə ʃɔrt breɪk/",
+   "am": "/audio/C1000/C1000_05-3-02.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Viết danh sách việc cần làm giúp bạn nhớ việc và sắp xếp thứ tự ưu tiên.",
+   "en": "Writing a to-do list helps you remember tasks and set priorities.",
+   "ipa": "/ˈraɪtɪŋ ə tɪdu lɪst hɛlps ju rɪˈmɛmbər tæsks ənd sɛt praɪˈɔrətiz/",
+   "am": "/audio/C1000/C1000_05-3-03.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Việc gấp không phải lúc nào cũng là việc quan trọng nhất.",
+   "en": "Urgent tasks are not always the most important tasks.",
+   "ipa": "/ˈərʤənt tæsks ər nɑt ˈɔlˌweɪz ðə moʊst ˌɪmˈpɔrtənt tæsks/",
+   "am": "/audio/C1000/C1000_05-3-04.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Nhiều người thấy làm việc khó nhất trước giúp họ không trì hoãn nó.",
+   "en": "Many people find that doing the hardest task first stops them delaying it.",
+   "ipa": "/ˈmɛni ˈpipəl faɪnd ðət duɪŋ ðə ˈhɑrdəst tæsk fərst stɑps ðɛm dɪˈleɪɪŋ ɪt/",
+   "am": "/audio/C1000/C1000_05-3-05.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Chia một dự án lớn thành các bước nhỏ giúp bắt đầu dễ hơn.",
+   "en": "Breaking a big project into small steps makes it easier to start.",
+   "ipa": "/ˈbreɪkɪŋ ə bɪg ˈprɑʤɛkt ˈɪntu smɔl stɛps meɪks ɪt ˈiziər tɪ stɑrt/",
+   "am": "/audio/C1000/C1000_05-3-06.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Tắt thông báo điện thoại giúp bạn tập trung được lâu hơn.",
+   "en": "Turning off phone notifications helps you stay focused for longer.",
+   "ipa": "/ˈtərnɪŋ ɔf foʊn ˌnoʊtəfəˈkeɪʃənz hɛlps ju steɪ ˈfoʊkɪst fər ˈlɔŋgər/",
+   "am": "/audio/C1000/C1000_05-3-07.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Những lần nghỉ ngắn đều đặn giúp não tỉnh táo suốt ngày làm việc dài.",
+   "en": "Short regular breaks help the brain stay alert during long workdays.",
+   "ipa": "/ʃɔrt ˈrɛgjələr breɪks hɛlp ðə breɪn steɪ əˈlərt ˈdʊrɪŋ lɔŋ ˈwərkˌdeɪz/",
+   "am": "/audio/C1000/C1000_05-3-08.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Từ chối một số yêu cầu giúp giữ thời gian cho các mục tiêu chính.",
+   "en": "Saying no to some requests protects time for your main goals.",
+   "ipa": "/seɪɪŋ noʊ tɪ səm rɪkˈwɛsts prəˈtɛkts taɪm fər jʊr meɪn goʊlz/",
+   "am": "/audio/C1000/C1000_05-3-09.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Hạn chót rõ ràng và thực tế giúp mọi người lên kế hoạch công việc.",
+   "en": "Clear and realistic deadlines help people plan their work.",
+   "ipa": "/klɪr ənd ˌriəˈlɪstɪk ˈdɛˌdlaɪnz hɛlp ˈpipəl plæn ðɛr wərk/",
+   "am": "/audio/C1000/C1000_05-3-10.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Hợp đồng lao động bằng văn bản nên ghi rõ nhiệm vụ, tiền lương và giờ làm việc.",
+   "en": "A written employment contract should state your duties, pay and working hours.",
+   "ipa": "/ə ˈrɪtən ɪmˈplɔɪmənt ˈkɑnˌtrækt ʃʊd steɪt jʊr ˈdutiz, peɪ ənd ˈwərkɪŋ aʊərz/",
+   "am": "/audio/C1000/C1000_05-4-01.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Người lao động nên giữ một bản hợp đồng lao động đã ký.",
+   "en": "Workers should keep a copy of their signed employment contract.",
+   "ipa": "/ˈwərkərz ʃʊd kip ə ˈkɑpi əv ðɛr saɪnd ɪmˈplɔɪmənt ˈkɑnˌtrækt/",
+   "am": "/audio/C1000/C1000_05-4-02.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Thời gian thử việc giúp cả người sử dụng lao động và người lao động kiểm tra sự phù hợp.",
+   "en": "A probation period lets both employer and worker test the fit.",
+   "ipa": "/ə proʊˈbeɪʃən ˈpɪriəd lɛts boʊθ ɪmˈplɔɪər ənd ˈwərkər tɛst ðə fɪt/",
+   "am": "/audio/C1000/C1000_05-4-03.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Lương gộp là số tiền trước khi trừ thuế và các khoản khấu trừ khác.",
+   "en": "Gross salary is the amount before taxes and other deductions.",
+   "ipa": "/groʊs ˈsæləri ɪz ðə əˈmaʊnt ˌbiˈfɔr ˈtæksɪz ənd ˈəðər dɪˈdəkʃənz/",
+   "am": "/audio/C1000/C1000_05-4-04.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Lương thực nhận là số tiền bạn thật sự nhận được sau các khoản khấu trừ.",
+   "en": "Net salary is the money you actually receive after deductions.",
+   "ipa": "/nɛt ˈsæləri ɪz ðə ˈməni ju ˈæˌkʧuəli rɪˈsiv ˈæftər dɪˈdəkʃənz/",
+   "am": "/audio/C1000/C1000_05-4-05.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Biết mức lương phổ biến của một vị trí giúp bạn thương lượng công bằng.",
+   "en": "Knowing the typical pay for a role helps you negotiate fairly.",
+   "ipa": "/noʊɪŋ ðə ˈtɪpɪkəl peɪ fər ə roʊl hɛlps ju nɪˈgoʊʃiˌeɪt ˈfɛrli/",
+   "am": "/audio/C1000/C1000_05-4-06.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Nhiều quốc gia yêu cầu người sử dụng lao động cho nghỉ phép năm có lương.",
+   "en": "Many countries require employers to provide paid annual leave.",
+   "ipa": "/ˈmɛni ˈkəntriz ˌrikˈwaɪər ɪmˈplɔɪərz tɪ prəˈvaɪd peɪd ˈænjuəl liv/",
+   "am": "/audio/C1000/C1000_05-4-07.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Bảo hiểm xã hội giúp bảo vệ người lao động khi ốm đau, về già hoặc thất nghiệp.",
+   "en": "Social insurance helps protect workers when they are sick, old or unemployed.",
+   "ipa": "/ˈsoʊʃəl ˌɪnˈʃʊrəns hɛlps prəˈtɛkt ˈwərkərz wɪn ðeɪ ər sɪk, oʊld ər ˌənɛmˈplɔɪd/",
+   "am": "/audio/C1000/C1000_05-4-08.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Trả lương ngang nhau cho công việc như nhau là nguyên tắc then chốt của tuyển dụng công bằng.",
+   "en": "Equal pay for equal work is a key principle of fair employment.",
+   "ipa": "/ˈikwəl peɪ fər ˈikwəl wərk ɪz ə ki ˈprɪnsəpəl əv fɛr ɪmˈplɔɪmənt/",
+   "am": "/audio/C1000/C1000_05-4-09.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Tổ chức Lao động Quốc tế được thành lập năm một nghìn chín trăm mười chín.",
+   "en": "The International Labour Organization was founded in nineteen nineteen.",
+   "ipa": "/ðə ˌɪnərˈnæʃənɑl ˈleɪbər ˌɔrgənəˈzeɪʃən wɑz ˈfaʊndɪd ɪn ˈnaɪnˈtin ˈnaɪnˈtin/",
+   "am": "/audio/C1000/C1000_05-4-10.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Học tập suốt đời giúp người lao động thích nghi khi công nghệ thay đổi công việc.",
+   "en": "Lifelong learning helps workers adapt as technology changes jobs.",
+   "ipa": "/ˈlaɪˈflɔŋ ˈlərnɪŋ hɛlps ˈwərkərz əˈdæpt ɛz tɛkˈnɑləʤi ˈʧeɪnʤɪz ʤɑbz/",
+   "am": "/audio/C1000/C1000_05-5-01.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Người cố vấn có thể chia sẻ kinh nghiệm giúp bạn tránh những sai lầm thường gặp.",
+   "en": "A mentor can share experience that helps you avoid common mistakes.",
+   "ipa": "/ə ˈmɛnˌtɔr kən ʃɛr ɪkˈspɪriəns ðət hɛlps ju əˈvɔɪd ˈkɑmən mɪˈsteɪks/",
+   "am": "/audio/C1000/C1000_05-5-02.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Nhiều người đổi nghề vài lần trong suốt cuộc đời làm việc.",
+   "en": "Many people change careers several times during their working lives.",
+   "ipa": "/ˈmɛni ˈpipəl ʧeɪnʤ kərɪrz ˈsɛvərəl taɪmz ˈdʊrɪŋ ðɛr ˈwərkɪŋ lɪvz/",
+   "am": "/audio/C1000/C1000_05-5-03.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Kỹ năng chuyển đổi được, như viết và lập kế hoạch, hữu ích trong nhiều nghề.",
+   "en": "Transferable skills, like writing and planning, are useful in many jobs.",
+   "ipa": "/trænsˈfərəbəl skɪlz, laɪk ˈraɪtɪŋ ənd ˈplænɪŋ, ər ˈjusfəl ɪn ˈmɛni ʤɑbz/",
+   "am": "/audio/C1000/C1000_05-5-04.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Xây dựng mạng lưới quan hệ nghề nghiệp cần thời gian nhưng mở ra cơ hội mới.",
+   "en": "Building a professional network takes time but opens new opportunities.",
+   "ipa": "/ˈbɪldɪŋ ə prəˈfɛʃənəl ˈnɛtˌwərk teɪks taɪm bət ˈoʊpənz nu ˌɑpərˈtunətiz/",
+   "am": "/audio/C1000/C1000_05-5-05.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Mục tiêu nghề nghiệp rõ ràng giúp bạn chọn khoá đào tạo phù hợp dễ hơn.",
+   "en": "Clear career goals make it easier to choose the right training.",
+   "ipa": "/klɪr kərɪr goʊlz meɪk ɪt ˈiziər tɪ ʧuz ðə raɪt ˈtreɪnɪŋ/",
+   "am": "/audio/C1000/C1000_05-5-06.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Làm tình nguyện có thể giúp bạn có thêm kinh nghiệm và kỹ năng mới.",
+   "en": "Volunteering can help you gain experience and new skills.",
+   "ipa": "/ˌvɔlənˈtɪrɪŋ kən hɛlp ju geɪn ɪkˈspɪriəns ənd nu skɪlz/",
+   "am": "/audio/C1000/C1000_05-5-07.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Tổ chức Y tế Thế giới công nhận kiệt sức nghề nghiệp là một hiện tượng liên quan đến công việc.",
+   "en": "The World Health Organization recognizes burnout as a work-related phenomenon.",
+   "ipa": "/ðə wərld hɛlθ ˌɔrgənəˈzeɪʃən ˈrɛkəgˌnaɪzɪz ˈbərˌnaʊt ɛz ə wərkrɪˈleɪtɪd fəˈnɑməˌnɑn/",
+   "am": "/audio/C1000/C1000_05-5-08.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Tổ chức Y tế Thế giới liên hệ giờ làm việc quá dài với bệnh tim.",
+   "en": "The World Health Organization links very long working hours to heart disease.",
+   "ipa": "/ðə wərld hɛlθ ˌɔrgənəˈzeɪʃən lɪŋks ˈvɛri lɔŋ ˈwərkɪŋ aʊərz tɪ hɑrt dɪˈziz/",
+   "am": "/audio/C1000/C1000_05-5-09.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Đi bộ ngắn trong ngày làm việc giúp giảm tác hại của việc ngồi lâu.",
+   "en": "Taking short walks during the workday reduces the harm of long sitting.",
+   "ipa": "/ˈteɪkɪŋ ʃɔrt wɔks ˈdʊrɪŋ ðə ˈwərkˌdeɪ rɪˈdusɪz ðə hɑrm əv lɔŋ ˈsɪtɪŋ/",
+   "am": "/audio/C1000/C1000_05-5-10.mp3",
+   "bang": 5
+  }
+ ]
+}

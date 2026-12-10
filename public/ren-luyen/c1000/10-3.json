@@ -1,0 +1,69 @@
+{
+ "id": "10-3",
+ "ten": "Bài 10 · Bảng 3 · Thời tiết và vòng tuần hoàn nước",
+ "tenEn": "Weather and the Water Cycle",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "dong": [
+  {
+   "vi": "Thời tiết là trạng thái của không khí tại một nơi và thời điểm nhất định.",
+   "en": "Weather is the state of the air at a certain place and time.",
+   "ipa": "/ˈwɛðər ɪz ðə steɪt əv ðə ɛr æt ə ˈsərtən pleɪs ənd taɪm/",
+   "am": "/audio/C1000/C1000_10-3-01.mp3"
+  },
+  {
+   "vi": "Mặt Trời làm nóng nước ở biển và hồ, biến nó thành hơi nước.",
+   "en": "The sun heats water in oceans and lakes, turning it into vapor.",
+   "ipa": "/ðə sən hits ˈwɔtər ɪn ˈoʊʃənz ənd leɪks, ˈtərnɪŋ ɪt ˈɪntu ˈveɪpər/",
+   "am": "/audio/C1000/C1000_10-3-02.mp3"
+  },
+  {
+   "vi": "Mây hình thành khi hơi nước nguội đi và biến thành những giọt nhỏ li ti.",
+   "en": "Clouds form when water vapor cools and turns into tiny drops.",
+   "ipa": "/klaʊdz fɔrm wɪn ˈwɔtər ˈveɪpər kulz ənd tərnz ˈɪntu ˈtaɪni drɑps/",
+   "am": "/audio/C1000/C1000_10-3-03.mp3"
+  },
+  {
+   "vi": "Khi các giọt nước trong mây trở nên nặng, chúng rơi xuống thành mưa.",
+   "en": "When the drops in clouds grow heavy, they fall as rain.",
+   "ipa": "/wɪn ðə drɑps ɪn klaʊdz groʊ ˈhɛvi, ðeɪ fɔl ɛz reɪn/",
+   "am": "/audio/C1000/C1000_10-3-04.mp3"
+  },
+  {
+   "vi": "Tuyết hình thành khi hơi nước đóng băng thành tinh thể băng trong mây.",
+   "en": "Snow forms when water vapor freezes into ice crystals inside clouds.",
+   "ipa": "/snoʊ fɔrmz wɪn ˈwɔtər ˈveɪpər ˈfrizɪz ˈɪntu aɪs ˈkrɪstəlz ˌɪnˈsaɪd klaʊdz/",
+   "am": "/audio/C1000/C1000_10-3-05.mp3"
+  },
+  {
+   "vi": "Gió là không khí di chuyển từ vùng áp suất cao đến vùng áp suất thấp.",
+   "en": "Wind is air moving from high pressure to low pressure.",
+   "ipa": "/wɪnd ɪz ɛr ˈmuvɪŋ frəm haɪ ˈprɛʃər tɪ loʊ ˈprɛʃər/",
+   "am": "/audio/C1000/C1000_10-3-06.mp3"
+  },
+  {
+   "vi": "Tia chớp là một tia lửa điện khổng lồ trên bầu trời.",
+   "en": "Lightning is a giant spark of electricity in the sky.",
+   "ipa": "/ˈlaɪtnɪŋ ɪz ə ʤaɪənt spɑrk əv ɪˌlɛkˈtrɪsəti ɪn ðə skaɪ/",
+   "am": "/audio/C1000/C1000_10-3-07.mp3"
+  },
+  {
+   "vi": "Ta nghe tiếng sấm sau khi thấy chớp vì ánh sáng đi nhanh hơn âm thanh.",
+   "en": "We hear thunder after lightning because light travels faster than sound.",
+   "ipa": "/wi hir ˈθəndər ˈæftər ˈlaɪtnɪŋ bɪˈkəz laɪt ˈtrævəlz ˈfæstər ðən saʊnd/",
+   "am": "/audio/C1000/C1000_10-3-08.mp3"
+  },
+  {
+   "vi": "Cầu vồng xuất hiện khi ánh nắng chiếu qua những giọt mưa.",
+   "en": "A rainbow appears when sunlight shines through drops of rain.",
+   "ipa": "/ə ˈreɪnˌboʊ əˈpɪrz wɪn ˈsənˌlaɪt ʃaɪnz θru drɑps əv reɪn/",
+   "am": "/audio/C1000/C1000_10-3-09.mp3"
+  },
+  {
+   "vi": "Sương mù là một đám mây hình thành sát mặt đất.",
+   "en": "Fog is a cloud that forms close to the ground.",
+   "ipa": "/fɔg ɪz ə klaʊd ðət fɔrmz kloʊz tɪ ðə graʊnd/",
+   "am": "/audio/C1000/C1000_10-3-10.mp3"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "id": "13-4",
+ "ten": "Bài 13 · Bảng 4 · Hoá học trong bếp",
+ "tenEn": "Chemistry in the Kitchen",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "dong": [
+  {
+   "vi": "Nước được tạo thành từ hydro và oxy.",
+   "en": "Water is made of hydrogen and oxygen.",
+   "ipa": "/ˈwɔtər ɪz meɪd əv ˈhaɪdrəʤən ənd ˈɑksɪʤən/",
+   "am": "/audio/C1000/C1000_13-4-01.mp3"
+  },
+  {
+   "vi": "Muối ăn là hợp chất của natri và clo.",
+   "en": "Table salt is a compound of sodium and chlorine.",
+   "ipa": "/ˈteɪbəl sɔlt ɪz ə ˈkɑmpaʊnd əv ˈsoʊdiəm ənd ˈklɔrin/",
+   "am": "/audio/C1000/C1000_13-4-02.mp3"
+  },
+  {
+   "vi": "Giấm có vị chua vì nó chứa axit axetic.",
+   "en": "Vinegar tastes sour because it contains acetic acid.",
+   "ipa": "/ˈvɪnəgər teɪsts saʊər bɪˈkəz ɪt kənˈteɪnz əˈsɛtɪk ˈæsəd/",
+   "am": "/audio/C1000/C1000_13-4-03.mp3"
+  },
+  {
+   "vi": "Muối nở và giấm phản ứng với nhau tạo ra bọt khí cacbon điôxít.",
+   "en": "Baking soda and vinegar react to produce bubbles of carbon dioxide.",
+   "ipa": "/ˈbeɪkɪŋ ˈsoʊdə ənd ˈvɪnəgər riækt tɪ ˈproʊdus ˈbəbəlz əv ˈkɑrbən daɪˈɑkˌsaɪd/",
+   "am": "/audio/C1000/C1000_13-4-04.mp3"
+  },
+  {
+   "vi": "Men làm bánh mì nở lên bằng cách tạo ra khí cacbon điôxít.",
+   "en": "Yeast makes bread rise by producing carbon dioxide gas.",
+   "ipa": "/jist meɪks brɛd raɪz baɪ prəˈdusɪŋ ˈkɑrbən daɪˈɑkˌsaɪd gæs/",
+   "am": "/audio/C1000/C1000_13-4-05.mp3"
+  },
+  {
+   "vi": "Sắt bị gỉ khi tiếp xúc với nước và oxy.",
+   "en": "Iron rusts when it is exposed to water and oxygen.",
+   "ipa": "/aɪərn rəsts wɪn ɪt ɪz ɪkˈspoʊzd tɪ ˈwɔtər ənd ˈɑksɪʤən/",
+   "am": "/audio/C1000/C1000_13-4-06.mp3"
+  },
+  {
+   "vi": "Quả táo cắt ra bị thâm nâu khi phản ứng với oxy trong không khí.",
+   "en": "A cut apple turns brown when it reacts with oxygen in the air.",
+   "ipa": "/ə kət ˈæpəl tərnz braʊn wɪn ɪt riækts wɪθ ˈɑksɪʤən ɪn ðə ɛr/",
+   "am": "/audio/C1000/C1000_13-4-07.mp3"
+  },
+  {
+   "vi": "Lửa cần nhiên liệu, oxy và nhiệt để tiếp tục cháy.",
+   "en": "Fire needs fuel, oxygen and heat to keep burning.",
+   "ipa": "/faɪər nidz fjuəl, ˈɑksɪʤən ənd hit tɪ kip ˈbərnɪŋ/",
+   "am": "/audio/C1000/C1000_13-4-08.mp3"
+  },
+  {
+   "vi": "Đường tan trong nước nóng nhanh hơn trong nước lạnh.",
+   "en": "Sugar dissolves faster in hot water than in cold water.",
+   "ipa": "/ˈʃʊgər dɪˈzɑlvz ˈfæstər ɪn hɑt ˈwɔtər ðən ɪn koʊld ˈwɔtər/",
+   "am": "/audio/C1000/C1000_13-4-09.mp3"
+  },
+  {
+   "vi": "Trộn thuốc tẩy với các chất tẩy rửa khác có thể sinh ra khí độc.",
+   "en": "Mixing bleach with other cleaning products can release toxic gases.",
+   "ipa": "/ˈmɪksɪŋ bliʧ wɪθ ˈəðər ˈklinɪŋ ˈprɑdəkts kən riˈlis ˈtɑksɪk ˈgæsɪz/",
+   "am": "/audio/C1000/C1000_13-4-10.mp3"
+  }
+ ]
+}

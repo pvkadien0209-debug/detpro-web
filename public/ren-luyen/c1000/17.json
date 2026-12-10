@@ -1,0 +1,386 @@
+{
+ "id": "17",
+ "ten": "Bài 17 · Xã hội & pháp luật cơ bản",
+ "tenEn": "Society and Basic Law",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "bang": [
+  {
+   "id": "17-1",
+   "so": 1,
+   "ten": "Gia đình & cộng đồng"
+  },
+  {
+   "id": "17-2",
+   "so": 2,
+   "ten": "Quyền & nghĩa vụ công dân"
+  },
+  {
+   "id": "17-3",
+   "so": 3,
+   "ten": "Nguyên tắc pháp luật cơ bản"
+  },
+  {
+   "id": "17-4",
+   "so": 4,
+   "ten": "Hợp đồng & đời sống hằng ngày"
+  },
+  {
+   "id": "17-5",
+   "so": 5,
+   "ten": "An toàn & ứng xử nơi công cộng"
+  }
+ ],
+ "dong": [
+  {
+   "vi": "Gia đình là đơn vị cơ bản nhất của xã hội.",
+   "en": "The family is the most basic unit of society.",
+   "ipa": "/ðə ˈfæməli ɪz ðə moʊst ˈbeɪsɪk ˈjunɪt əv soʊˈsaɪɪti/",
+   "am": "/audio/C1000/C1000_17-1-01.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Cha mẹ có trách nhiệm nuôi dưỡng và giáo dục con cái.",
+   "en": "Parents are responsible for raising and educating their children.",
+   "ipa": "/ˈpɛrənts ər riˈspɑnsəbəl fər ˈreɪzɪŋ ənd ˈɛʤəˌkeɪtɪŋ ðɛr ˈʧɪldrən/",
+   "am": "/audio/C1000/C1000_17-1-02.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Con cái trưởng thành có bổn phận chăm sóc cha mẹ già.",
+   "en": "Adult children have a duty to care for their elderly parents.",
+   "ipa": "/ˈædəlt ˈʧɪldrən hæv ə ˈduti tɪ kɛr fər ðɛr ˈɛldərli ˈpɛrənts/",
+   "am": "/audio/C1000/C1000_17-1-03.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Hàng xóm tốt thường giúp đỡ nhau trong lúc khó khăn.",
+   "en": "Good neighbors often help each other in difficult times.",
+   "ipa": "/gʊd ˈneɪbərz ˈɔfən hɛlp iʧ ˈəðər ɪn ˈdɪfəkəlt taɪmz/",
+   "am": "/audio/C1000/C1000_17-1-04.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Công việc tình nguyện giúp xây dựng một cộng đồng gắn bó và vững mạnh hơn.",
+   "en": "Volunteer work helps build a closer and stronger community.",
+   "ipa": "/ˌvɑlənˈtɪr wərk hɛlps bɪld ə ˈkloʊzər ənd ˈstrɔŋgər kəmˈjunɪti/",
+   "am": "/audio/C1000/C1000_17-1-05.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Tôn trọng người già là một giá trị truyền thống ở nhiều nền văn hoá.",
+   "en": "Respect for older people is a traditional value in many cultures.",
+   "ipa": "/rɪˈspɛkt fər ˈoʊldər ˈpipəl ɪz ə trəˈdɪʃənəl ˈvælju ɪn ˈmɛni ˈkəlʧərz/",
+   "am": "/audio/C1000/C1000_17-1-06.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Trẻ em thường học cách cư xử bằng cách quan sát người lớn.",
+   "en": "Children often learn how to behave by watching adults.",
+   "ipa": "/ˈʧɪldrən ˈɔfən lərn haʊ tɪ bɪˈheɪv baɪ ˈwɑʧɪŋ ˈædəlts/",
+   "am": "/audio/C1000/C1000_17-1-07.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Bạo lực gia đình là sai trái và bị pháp luật nhiều nước nghiêm cấm.",
+   "en": "Domestic violence is wrong and is against the law in many countries.",
+   "ipa": "/dəˈmɛstɪk ˈvaɪələns ɪz rɔŋ ənd ɪz əˈgɛnst ðə lɔ ɪn ˈmɛni ˈkəntriz/",
+   "am": "/audio/C1000/C1000_17-1-08.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Một cộng đồng an toàn cần mọi người cùng tuân theo những quy tắc chung.",
+   "en": "A safe community needs everyone to follow shared rules.",
+   "ipa": "/ə seɪf kəmˈjunɪti nidz ˈɛvriˌwən tɪ ˈfɑloʊ ʃɛrd rulz/",
+   "am": "/audio/C1000/C1000_17-1-09.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Sự đa dạng về văn hoá làm cho xã hội phong phú hơn về nhiều mặt.",
+   "en": "Cultural diversity makes a society richer in many ways.",
+   "ipa": "/ˈkəlʧərəl dɪˈvərsɪti meɪks ə soʊˈsaɪɪti ˈrɪʧər ɪn ˈmɛni weɪz/",
+   "am": "/audio/C1000/C1000_17-1-10.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Mọi người đều bình đẳng trước pháp luật.",
+   "en": "Everyone is equal before the law.",
+   "ipa": "/ˈɛvriˌwən ɪz ˈikwəl ˌbiˈfɔr ðə lɔ/",
+   "am": "/audio/C1000/C1000_17-2-01.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Mỗi người có quyền được bảo vệ tính mạng và sức khoẻ.",
+   "en": "Every person has the right to protection of life and health.",
+   "ipa": "/ˈɛvəri ˈpərsən həz ðə raɪt tɪ prəˈtɛkʃən əv laɪf ənd hɛlθ/",
+   "am": "/audio/C1000/C1000_17-2-02.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Trẻ em có quyền được đi học và được bảo vệ.",
+   "en": "Children have the right to education and protection.",
+   "ipa": "/ˈʧɪldrən hæv ðə raɪt tɪ ˌɛʤəˈkeɪʃən ənd prəˈtɛkʃən/",
+   "am": "/audio/C1000/C1000_17-2-03.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Công dân có nghĩa vụ tuân thủ pháp luật của đất nước mình.",
+   "en": "Citizens have a duty to obey the laws of their country.",
+   "ipa": "/ˈsɪtɪzənz hæv ə ˈduti tɪ oʊˈbeɪ ðə lɔz əv ðɛr ˈkəntri/",
+   "am": "/audio/C1000/C1000_17-2-04.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Nộp thuế là một nghĩa vụ quan trọng của công dân.",
+   "en": "Paying taxes is an important duty of every citizen.",
+   "ipa": "/peɪɪŋ ˈtæksɪz ɪz ən ˌɪmˈpɔrtənt ˈduti əv ˈɛvəri ˈsɪtɪzən/",
+   "am": "/audio/C1000/C1000_17-2-05.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Bầu cử cho phép công dân chọn người đại diện cho mình.",
+   "en": "Voting allows citizens to choose people who represent them.",
+   "ipa": "/ˈvoʊtɪŋ əˈlaʊz ˈsɪtɪzənz tɪ ʧuz ˈpipəl hu ˌrɛprɪˈzɛnt ðɛm/",
+   "am": "/audio/C1000/C1000_17-2-06.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Quyền riêng tư bảo vệ thông tin cá nhân của mỗi người.",
+   "en": "The right to privacy protects each person's personal information.",
+   "ipa": "/ðə raɪt tɪ ˈpraɪvəsi prəˈtɛkts iʧ ˈpərsənz ˈpərsɪnəl ˌɪnˌfɔrˈmeɪʃən/",
+   "am": "/audio/C1000/C1000_17-2-07.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Tự do của bạn kết thúc ở nơi quyền của người khác bắt đầu.",
+   "en": "Your freedom ends where the rights of other people begin.",
+   "ipa": "/jʊr ˈfridəm ɛndz wɛr ðə raɪts əv ˈəðər ˈpipəl bɪˈgɪn/",
+   "am": "/audio/C1000/C1000_17-2-08.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Phân biệt đối xử vì giới tính hay chủng tộc là không công bằng.",
+   "en": "Discrimination because of gender or race is unfair.",
+   "ipa": "/dɪˌskrɪməˈneɪʃən bɪˈkəz əv ˈʤɛndər ər reɪs ɪz ˌɔnˈfɛr/",
+   "am": "/audio/C1000/C1000_17-2-09.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Mọi người lao động đều có quyền được làm việc trong điều kiện an toàn.",
+   "en": "All workers have the right to work in safe conditions.",
+   "ipa": "/ɔl ˈwərkərz hæv ðə raɪt tɪ wərk ɪn seɪf kənˈdɪʃənz/",
+   "am": "/audio/C1000/C1000_17-2-10.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Pháp luật là hệ thống quy tắc chung do nhà nước ban hành.",
+   "en": "Law is a system of common rules made by the state.",
+   "ipa": "/lɔ ɪz ə ˈsɪstəm əv ˈkɑmən rulz meɪd baɪ ðə steɪt/",
+   "am": "/audio/C1000/C1000_17-3-01.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Không biết luật không phải là lý do để được miễn trách nhiệm.",
+   "en": "Not knowing the law is not an excuse for breaking it.",
+   "ipa": "/nɑt noʊɪŋ ðə lɔ ɪz nɑt ən ɪkˈskjuz fər ˈbreɪkɪŋ ɪt/",
+   "am": "/audio/C1000/C1000_17-3-02.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Một người được coi là vô tội cho đến khi bị chứng minh là có tội.",
+   "en": "A person is considered innocent until proven guilty.",
+   "ipa": "/ə ˈpərsən ɪz kənˈsɪdərd ˈɪnəsənt ənˈtɪl ˈpruvən ˈgɪlti/",
+   "am": "/audio/C1000/C1000_17-3-03.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Mọi người bị buộc tội đều có quyền được bào chữa.",
+   "en": "Every accused person has the right to a defense.",
+   "ipa": "/ˈɛvəri əˈkjuzd ˈpərsən həz ðə raɪt tɪ ə dɪˈfɛns/",
+   "am": "/audio/C1000/C1000_17-3-04.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Toà án giải quyết tranh chấp và xét xử các vụ án theo pháp luật.",
+   "en": "Courts settle disputes and judge cases according to the law.",
+   "ipa": "/kɔrts ˈsɛtəl dɪˈspjuts ənd ʤəʤ ˈkeɪsɪz əˈkɔrdɪŋ tɪ ðə lɔ/",
+   "am": "/audio/C1000/C1000_17-3-05.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Hình phạt nên tương xứng với mức độ nghiêm trọng của hành vi sai trái.",
+   "en": "A punishment should match how serious the wrong act was.",
+   "ipa": "/ə ˈpənɪʃmənt ʃʊd mæʧ haʊ ˈsɪriəs ðə rɔŋ ækt wɑz/",
+   "am": "/audio/C1000/C1000_17-3-06.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Luật hình sự xử lý các tội phạm gây hại cho xã hội.",
+   "en": "Criminal law deals with crimes that harm society.",
+   "ipa": "/ˈkrɪmənəl lɔ dilz wɪθ kraɪmz ðət hɑrm soʊˈsaɪɪti/",
+   "am": "/audio/C1000/C1000_17-3-07.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Luật dân sự giải quyết tranh chấp giữa các cá nhân và tổ chức.",
+   "en": "Civil law settles disputes between people and organizations.",
+   "ipa": "/ˈsɪvəl lɔ ˈsɛtəlz dɪˈspjuts bɪtˈwin ˈpipəl ənd ˌɔrgənəˈzeɪʃənz/",
+   "am": "/audio/C1000/C1000_17-3-08.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Hiến pháp là văn bản luật cao nhất của một quốc gia.",
+   "en": "The constitution is the highest law of a country.",
+   "ipa": "/ðə ˌkɑnstəˈtuʃən ɪz ðə haɪəst lɔ əv ə ˈkəntri/",
+   "am": "/audio/C1000/C1000_17-3-09.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Bằng chứng rõ ràng là nền tảng của một phán quyết công bằng.",
+   "en": "Clear evidence is the foundation of a fair judgment.",
+   "ipa": "/klɪr ˈɛvədəns ɪz ðə faʊnˈdeɪʃən əv ə fɛr ˈʤəʤmənt/",
+   "am": "/audio/C1000/C1000_17-3-10.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Hợp đồng là một thoả thuận mà các bên phải tôn trọng.",
+   "en": "A contract is an agreement that all parties must respect.",
+   "ipa": "/ə ˈkɑnˌtrækt ɪz ən əˈgrimənt ðət ɔl ˈpɑrtiz məst rɪˈspɛkt/",
+   "am": "/audio/C1000/C1000_17-4-01.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Người bán phải thực hiện đúng chế độ bảo hành đã cam kết cho sản phẩm.",
+   "en": "Sellers must honor the warranty they promise for their products.",
+   "ipa": "/ˈsɛlərz məst ˈɑnər ðə ˈwɔrənti ðeɪ ˈprɑməs fər ðɛr ˈprɑdəkts/",
+   "am": "/audio/C1000/C1000_17-4-02.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Một thoả thuận bằng văn bản dễ chứng minh hơn một lời hứa miệng.",
+   "en": "A written agreement is easier to prove than a spoken promise.",
+   "ipa": "/ə ˈrɪtən əˈgrimənt ɪz ˈiziər tɪ pruv ðən ə ˈspoʊkən ˈprɑməs/",
+   "am": "/audio/C1000/C1000_17-4-03.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Hợp đồng chỉ có giá trị khi các bên tự nguyện đồng ý.",
+   "en": "A contract is valid only when the parties agree freely.",
+   "ipa": "/ə ˈkɑnˌtrækt ɪz ˈvælɪd ˈoʊnli wɪn ðə ˈpɑrtiz əˈgri ˈfrili/",
+   "am": "/audio/C1000/C1000_17-4-04.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Người tiêu dùng có quyền được biết thông tin đúng về sản phẩm.",
+   "en": "Consumers have the right to true information about products.",
+   "ipa": "/kənˈsumərz hæv ðə raɪt tɪ tru ˌɪnˌfɔrˈmeɪʃən əˈbaʊt ˈprɑdəkts/",
+   "am": "/audio/C1000/C1000_17-4-05.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Giữ hoá đơn giúp bạn có thể đổi hoặc trả hàng khi cần.",
+   "en": "Keeping your receipt lets you exchange or return items when needed.",
+   "ipa": "/ˈkipɪŋ jʊr rɪˈsit lɛts ju ɪksˈʧeɪnʤ ər rɪˈtərn ˈaɪtəmz wɪn ˈnidɪd/",
+   "am": "/audio/C1000/C1000_17-4-06.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Người gây thiệt hại cho người khác thường phải bồi thường.",
+   "en": "A person who causes damage to others usually must pay compensation.",
+   "ipa": "/ə ˈpərsən hu ˈkɔzɪz ˈdæmɪʤ tɪ ˈəðərz ˈjuʒəwəli məst peɪ ˌkɑmpənˈseɪʃən/",
+   "am": "/audio/C1000/C1000_17-4-07.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Bản quyền bảo vệ tác phẩm của nhà văn, nhạc sĩ và nghệ sĩ.",
+   "en": "Copyright protects the work of writers, musicians and artists.",
+   "ipa": "/ˈkɑpiˌraɪt prəˈtɛkts ðə wərk əv ˈraɪtərz, mjuˈzɪʃənz ənd ˈɑrtɪsts/",
+   "am": "/audio/C1000/C1000_17-4-08.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Khi có vấn đề pháp lý phức tạp, bạn nên hỏi ý kiến luật sư.",
+   "en": "For a complex legal problem, you should ask a lawyer for advice.",
+   "ipa": "/fər ə ˈkɑmplɛks ˈligəl ˈprɑbləm, ju ʃʊd æsk ə ˈlɔjər fər ədˈvaɪs/",
+   "am": "/audio/C1000/C1000_17-4-09.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Người thuê nhà và chủ nhà đều có quyền và nghĩa vụ riêng.",
+   "en": "Tenants and landlords both have their own rights and duties.",
+   "ipa": "/ˈtɛnənts ənd ˈlænˌdlɔrdz boʊθ hæv ðɛr oʊn raɪts ənd ˈdutiz/",
+   "am": "/audio/C1000/C1000_17-4-10.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Luật giao thông tồn tại để bảo vệ tính mạng của mọi người.",
+   "en": "Traffic laws exist to protect the lives of everyone.",
+   "ipa": "/ˈtræfɪk lɔz ɪgˈzɪst tɪ prəˈtɛkt ðə lɪvz əv ˈɛvriˌwən/",
+   "am": "/audio/C1000/C1000_17-5-01.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Đội mũ bảo hiểm giúp giảm mạnh nguy cơ chấn thương đầu.",
+   "en": "Wearing a helmet greatly reduces the risk of head injuries.",
+   "ipa": "/ˈwɛrɪŋ ə ˈhɛlmət ˈgreɪtli rɪˈdusɪz ðə rɪsk əv hɛd ˈɪnʤəriz/",
+   "am": "/audio/C1000/C1000_17-5-02.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Lái xe khi say rượu là rất nguy hiểm và trái luật.",
+   "en": "Drunk driving is very dangerous and against the law.",
+   "ipa": "/drəŋk ˈdraɪvɪŋ ɪz ˈvɛri ˈdeɪnʤərəs ənd əˈgɛnst ðə lɔ/",
+   "am": "/audio/C1000/C1000_17-5-03.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Xả rác nơi công cộng làm hại môi trường và sức khoẻ cộng đồng.",
+   "en": "Littering in public places harms the environment and public health.",
+   "ipa": "/ˈlɪtərɪŋ ɪn ˈpəblɪk ˈpleɪsɪz hɑrmz ðə ɪnˈvaɪrənmənt ənd ˈpəblɪk hɛlθ/",
+   "am": "/audio/C1000/C1000_17-5-04.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Đăng thông tin sai sự thật trên mạng có thể gây hại cho người khác.",
+   "en": "Posting false information online can cause harm to other people.",
+   "ipa": "/ˈpoʊstɪŋ fɔls ˌɪnˌfɔrˈmeɪʃən ˈɔnˌlaɪn kən kɔz hɑrm tɪ ˈəðər ˈpipəl/",
+   "am": "/audio/C1000/C1000_17-5-05.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Bắt nạt trên mạng có thể gây tổn thương sâu sắc cho nạn nhân.",
+   "en": "Online bullying can deeply hurt its victims.",
+   "ipa": "/ˈɔnˌlaɪn ˈbʊliɪŋ kən ˈdipli hərt ɪts ˈvɪktɪmz/",
+   "am": "/audio/C1000/C1000_17-5-06.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Bạn không nên chia sẻ ảnh của người khác khi chưa được phép.",
+   "en": "You should not share other people's photos without permission.",
+   "ipa": "/ju ʃʊd nɑt ʃɛr ˈəðər ˈpipəlz ˈfoʊˌtoʊz wɪˈθaʊt pərˈmɪʃən/",
+   "am": "/audio/C1000/C1000_17-5-07.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Khi chứng kiến tội phạm, bạn nên báo cho cảnh sát.",
+   "en": "When you witness a crime, you should report it to the police.",
+   "ipa": "/wɪn ju ˈwɪtnəs ə kraɪm, ju ʃʊd rɪˈpɔrt ɪt tɪ ðə pəˈlis/",
+   "am": "/audio/C1000/C1000_17-5-08.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Cảnh sát có nhiệm vụ giữ gìn trật tự và an toàn xã hội.",
+   "en": "The police have the duty to keep public order and safety.",
+   "ipa": "/ðə pəˈlis hæv ðə ˈduti tɪ kip ˈpəblɪk ˈɔrdər ənd ˈseɪfti/",
+   "am": "/audio/C1000/C1000_17-5-09.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Kiên nhẫn xếp hàng là biểu hiện của cách cư xử văn minh nơi công cộng.",
+   "en": "Waiting patiently in line is a sign of good public manners.",
+   "ipa": "/ˈweɪtɪŋ ˈpeɪʃəntli ɪn laɪn ɪz ə saɪn əv gʊd ˈpəblɪk ˈmænərz/",
+   "am": "/audio/C1000/C1000_17-5-10.mp3",
+   "bang": 5
+  }
+ ]
+}

@@ -1,0 +1,386 @@
+{
+ "id": "11",
+ "ten": "Bài 11 · Vũ trụ & thiên văn",
+ "tenEn": "Space and Astronomy",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "bang": [
+  {
+   "id": "11-1",
+   "so": 1,
+   "ten": "Hệ Mặt Trời"
+  },
+  {
+   "id": "11-2",
+   "so": 2,
+   "ten": "Mặt Trời và các vì sao"
+  },
+  {
+   "id": "11-3",
+   "so": 3,
+   "ten": "Trái Đất và Mặt Trăng"
+  },
+  {
+   "id": "11-4",
+   "so": 4,
+   "ten": "Thiên hà và vũ trụ"
+  },
+  {
+   "id": "11-5",
+   "so": 5,
+   "ten": "Khám phá không gian"
+  }
+ ],
+ "dong": [
+  {
+   "vi": "Hệ Mặt Trời có tám hành tinh quay quanh Mặt Trời.",
+   "en": "The Solar System has eight planets that orbit the Sun.",
+   "ipa": "/ðə ˈsoʊlər ˈsɪstəm həz eɪt ˈplænəts ðət ˈɔrbət ðə sən/",
+   "am": "/audio/C1000/C1000_11-1-01.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Sao Thủy là hành tinh gần Mặt Trời nhất.",
+   "en": "Mercury is the closest planet to the Sun.",
+   "ipa": "/ˈmərkjəri ɪz ðə ˈkloʊsəst ˈplænət tɪ ðə sən/",
+   "am": "/audio/C1000/C1000_11-1-02.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Sao Kim là hành tinh nóng nhất vì bầu khí quyển dày giữ nhiệt.",
+   "en": "Venus is the hottest planet because its thick atmosphere traps heat.",
+   "ipa": "/ˈvinəs ɪz ðə ˈhɑtəst ˈplænət bɪˈkəz ɪts θɪk ˈætməsˌfɪr træps hit/",
+   "am": "/audio/C1000/C1000_11-1-03.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Sao Hỏa trông màu đỏ vì bề mặt của nó phủ đầy bụi gỉ sắt.",
+   "en": "Mars looks red because its surface is covered with rusty dust.",
+   "ipa": "/mɑrz lʊks rɛd bɪˈkəz ɪts ˈsərfəs ɪz ˈkəvərd wɪθ ˈrəsti dəst/",
+   "am": "/audio/C1000/C1000_11-1-04.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Sao Mộc là hành tinh lớn nhất trong Hệ Mặt Trời.",
+   "en": "Jupiter is the largest planet in the Solar System.",
+   "ipa": "/ˈʤupɪtər ɪz ðə ˈlɑrʤəst ˈplænət ɪn ðə ˈsoʊlər ˈsɪstəm/",
+   "am": "/audio/C1000/C1000_11-1-05.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Vành đai đẹp của Sao Thổ chủ yếu được tạo từ những mảnh băng.",
+   "en": "Saturn's beautiful rings are made mostly of pieces of ice.",
+   "ipa": "/ˈsætərnz ˈbjutəfəl rɪŋz ər meɪd ˈmoʊstli əv ˈpisɪz əv aɪs/",
+   "am": "/audio/C1000/C1000_11-1-06.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Sao Thiên Vương quay nằm nghiêng, không giống các hành tinh khác.",
+   "en": "Uranus spins on its side, unlike the other planets.",
+   "ipa": "/ˈjərənəs spɪnz ɔn ɪts saɪd, ənˈlaɪk ðə ˈəðər ˈplænəts/",
+   "am": "/audio/C1000/C1000_11-1-07.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Sao Hải Vương là hành tinh xa Mặt Trời nhất.",
+   "en": "Neptune is the farthest planet from the Sun.",
+   "ipa": "/ˈnɛptun ɪz ðə ˈfɑrðəst ˈplænət frəm ðə sən/",
+   "am": "/audio/C1000/C1000_11-1-08.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Sao Diêm Vương nay được gọi là hành tinh lùn, không phải hành tinh thực thụ.",
+   "en": "Pluto is now called a dwarf planet, not a full planet.",
+   "ipa": "/ˈplutoʊ ɪz naʊ kɔld ə dwɔrf ˈplænət, nɑt ə fʊl ˈplænət/",
+   "am": "/audio/C1000/C1000_11-1-09.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Vành đai tiểu hành tinh nằm giữa quỹ đạo của Sao Hỏa và Sao Mộc.",
+   "en": "The asteroid belt lies between the orbits of Mars and Jupiter.",
+   "ipa": "/ðə ˈæstərˌɔɪd bɛlt laɪz bɪtˈwin ðə ˈɔrbəts əv mɑrz ənd ˈʤupɪtər/",
+   "am": "/audio/C1000/C1000_11-1-10.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Mặt Trời là một ngôi sao chủ yếu gồm hiđrô và heli.",
+   "en": "The Sun is a star made mostly of hydrogen and helium.",
+   "ipa": "/ðə sən ɪz ə stɑr meɪd ˈmoʊstli əv ˈhaɪdrəʤən ənd ˈhiliəm/",
+   "am": "/audio/C1000/C1000_11-2-01.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Ánh sáng Mặt Trời mất khoảng tám phút để tới Trái Đất.",
+   "en": "Sunlight takes about eight minutes to reach the Earth.",
+   "ipa": "/ˈsənˌlaɪt teɪks əˈbaʊt eɪt ˈmɪnəts tɪ riʧ ðə ərθ/",
+   "am": "/audio/C1000/C1000_11-2-02.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Mặt Trời tạo ra năng lượng bằng cách kết hợp các nguyên tử hiđrô thành heli.",
+   "en": "The Sun produces energy by joining hydrogen atoms into helium.",
+   "ipa": "/ðə sən prəˈdusɪz ˈɛnərʤi baɪ ˈʤɔɪnɪŋ ˈhaɪdrəʤən ˈætəmz ˈɪntu ˈhiliəm/",
+   "am": "/audio/C1000/C1000_11-2-03.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Hơn một triệu Trái Đất có thể nằm vừa bên trong Mặt Trời.",
+   "en": "More than a million Earths could fit inside the Sun.",
+   "ipa": "/mɔr ðən ə ˈmɪljən ərθs kʊd fɪt ˌɪnˈsaɪd ðə sən/",
+   "am": "/audio/C1000/C1000_11-2-04.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Mặt Trời có tuổi khoảng bốn tỉ rưỡi năm.",
+   "en": "The Sun is about four and a half billion years old.",
+   "ipa": "/ðə sən ɪz əˈbaʊt fɔr ənd ə hæf ˈbɪljən jɪrz oʊld/",
+   "am": "/audio/C1000/C1000_11-2-05.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Các ngôi sao có vẻ lấp lánh vì không khí chuyển động làm lệch ánh sáng của chúng.",
+   "en": "Stars seem to twinkle because moving air bends their light.",
+   "ipa": "/stɑrz sim tɪ ˈtwɪŋkəl bɪˈkəz ˈmuvɪŋ ɛr bɛndz ðɛr laɪt/",
+   "am": "/audio/C1000/C1000_11-2-06.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Màu của một ngôi sao cho biết nó nóng đến mức nào.",
+   "en": "The color of a star shows how hot it is.",
+   "ipa": "/ðə ˈkələr əv ə stɑr ʃoʊz haʊ hɑt ɪt ɪz/",
+   "am": "/audio/C1000/C1000_11-2-07.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Sao màu xanh nóng hơn nhiều so với sao màu đỏ.",
+   "en": "Blue stars are much hotter than red stars.",
+   "ipa": "/blu stɑrz ər məʧ ˈhɑtər ðən rɛd stɑrz/",
+   "am": "/audio/C1000/C1000_11-2-08.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Sau Mặt Trời, ngôi sao gần Trái Đất nhất là sao Proxima Centauri.",
+   "en": "After the Sun, the nearest star to Earth is Proxima Centauri.",
+   "ipa": "/ˈæftər ðə sən, ðə ˈnɪrəst stɑr tɪ ərθ ɪz ˈprɑksəmə sɛnˈtɑri/",
+   "am": "/audio/C1000/C1000_11-2-09.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Những ngôi sao rất lớn có thể phát nổ vào cuối đời.",
+   "en": "Very large stars can explode at the end of their lives.",
+   "ipa": "/ˈvɛri lɑrʤ stɑrz kən ɪkˈsploʊd æt ðə ɛnd əv ðɛr lɪvz/",
+   "am": "/audio/C1000/C1000_11-2-10.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Trái Đất mất khoảng một năm để đi một vòng quanh Mặt Trời.",
+   "en": "The Earth takes about one year to travel around the Sun.",
+   "ipa": "/ðə ərθ teɪks əˈbaʊt wən jɪr tɪ ˈtrævəl əraʊnd ðə sən/",
+   "am": "/audio/C1000/C1000_11-3-01.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Trái Đất tự quay một vòng quanh trục khoảng hai mươi bốn giờ một lần.",
+   "en": "The Earth turns once on its axis about every twenty-four hours.",
+   "ipa": "/ðə ərθ tərnz wəns ɔn ɪts ˈæksəs əˈbaʊt ˈɛvəri ˈtwɛntifɔr aʊərz/",
+   "am": "/audio/C1000/C1000_11-3-02.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Đường kính Mặt Trăng bằng khoảng một phần tư đường kính Trái Đất.",
+   "en": "The Moon's diameter is about one quarter of the Earth's.",
+   "ipa": "/ðə munz daɪˈæmətər ɪz əˈbaʊt wən ˈkwɔrtər əv ðə ərθs/",
+   "am": "/audio/C1000/C1000_11-3-03.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Ánh sáng từ Mặt Trăng mất hơn một giây một chút để đến Trái Đất.",
+   "en": "Light from the Moon takes just over one second to reach Earth.",
+   "ipa": "/laɪt frəm ðə mun teɪks ʤɪst ˈoʊvər wən ˈsɛkənd tɪ riʧ ərθ/",
+   "am": "/audio/C1000/C1000_11-3-04.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Mặt Trăng là vệ tinh tự nhiên duy nhất của Trái Đất.",
+   "en": "The Moon is Earth's only natural satellite.",
+   "ipa": "/ðə mun ɪz ərθs ˈoʊnli ˈnæʧərəl ˈsætəˌlaɪt/",
+   "am": "/audio/C1000/C1000_11-3-05.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Mặt Trăng sáng vì nó phản chiếu ánh sáng từ Mặt Trời.",
+   "en": "The Moon shines because it reflects light from the Sun.",
+   "ipa": "/ðə mun ʃaɪnz bɪˈkəz ɪt rɪˈflɛkts laɪt frəm ðə sən/",
+   "am": "/audio/C1000/C1000_11-3-06.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Từ Trái Đất, chúng ta luôn nhìn thấy cùng một mặt của Mặt Trăng.",
+   "en": "We always see the same side of the Moon from Earth.",
+   "ipa": "/wi ˈɔlˌweɪz si ðə seɪm saɪd əv ðə mun frəm ərθ/",
+   "am": "/audio/C1000/C1000_11-3-07.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Lực hấp dẫn của Mặt Trăng gây ra phần lớn thủy triều trên Trái Đất.",
+   "en": "The Moon's gravity causes most of the ocean tides on Earth.",
+   "ipa": "/ðə munz ˈgrævɪti ˈkɔzɪz moʊst əv ðə ˈoʊʃən taɪdz ɔn ərθ/",
+   "am": "/audio/C1000/C1000_11-3-08.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Nhật thực xảy ra khi Mặt Trăng che khuất Mặt Trời.",
+   "en": "A solar eclipse happens when the Moon blocks the Sun.",
+   "ipa": "/ə ˈsoʊlər ɪˈklɪps ˈhæpənz wɪn ðə mun blɑks ðə sən/",
+   "am": "/audio/C1000/C1000_11-3-09.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Nguyệt thực xảy ra khi bóng của Trái Đất phủ lên Mặt Trăng.",
+   "en": "A lunar eclipse happens when the Earth's shadow falls on the Moon.",
+   "ipa": "/ə ˈlunər ɪˈklɪps ˈhæpənz wɪn ðə ərθs ˈʃæˌdoʊ fɔlz ɔn ðə mun/",
+   "am": "/audio/C1000/C1000_11-3-10.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Hệ Mặt Trời của chúng ta là một phần của dải Ngân Hà.",
+   "en": "Our Solar System is part of the Milky Way galaxy.",
+   "ipa": "/ɑr ˈsoʊlər ˈsɪstəm ɪz pɑrt əv ðə ˈmɪlki weɪ ˈgæləksi/",
+   "am": "/audio/C1000/C1000_11-4-01.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Dải Ngân Hà chứa hàng trăm tỉ ngôi sao.",
+   "en": "The Milky Way contains hundreds of billions of stars.",
+   "ipa": "/ðə ˈmɪlki weɪ kənˈteɪnz ˈhənərdz əv ˈbɪljənz əv stɑrz/",
+   "am": "/audio/C1000/C1000_11-4-02.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Dải Ngân Hà có hình xoắn ốc với những cánh tay cong dài.",
+   "en": "The Milky Way has a spiral shape with long curved arms.",
+   "ipa": "/ðə ˈmɪlki weɪ həz ə ˈspaɪrəl ʃeɪp wɪθ lɔŋ kərvd ɑrmz/",
+   "am": "/audio/C1000/C1000_11-4-03.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Một năm ánh sáng là quãng đường ánh sáng đi được trong một năm.",
+   "en": "A light year is the distance light travels in one year.",
+   "ipa": "/ə laɪt jɪr ɪz ðə ˈdɪstəns laɪt ˈtrævəlz ɪn wən jɪr/",
+   "am": "/audio/C1000/C1000_11-4-04.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Ánh sáng đi được khoảng ba trăm nghìn ki-lô-mét mỗi giây.",
+   "en": "Light travels about three hundred thousand kilometers every second.",
+   "ipa": "/laɪt ˈtrævəlz əˈbaʊt θri ˈhənərd ˈθaʊzənd ˈkɪləˌmitərz ˈɛvəri ˈsɛkənd/",
+   "am": "/audio/C1000/C1000_11-4-05.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Các nhà khoa học tin rằng vũ trụ bắt đầu từ Vụ Nổ Lớn.",
+   "en": "Scientists believe the universe began with the Big Bang.",
+   "ipa": "/ˈsaɪəntɪsts bɪˈliv ðə ˈjunəˌvərs bɪˈgæn wɪθ ðə bɪg bæŋ/",
+   "am": "/audio/C1000/C1000_11-4-06.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Vũ trụ có tuổi gần mười bốn tỉ năm.",
+   "en": "The universe is nearly fourteen billion years old.",
+   "ipa": "/ðə ˈjunəˌvərs ɪz ˈnɪrli ˌfɔrˈtin ˈbɪljən jɪrz oʊld/",
+   "am": "/audio/C1000/C1000_11-4-07.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Vũ trụ vẫn đang giãn nở, nên các thiên hà xa đang rời xa chúng ta.",
+   "en": "The universe is still expanding, so distant galaxies are moving away from us.",
+   "ipa": "/ðə ˈjunəˌvərs ɪz stɪl ɪkˈspændɪŋ, soʊ ˈdɪstənt ˈgæləksiz ər ˈmuvɪŋ əˈweɪ frəm ˈjuˈɛs/",
+   "am": "/audio/C1000/C1000_11-4-08.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Hố đen có lực hấp dẫn mạnh đến mức ánh sáng không thể thoát ra.",
+   "en": "A black hole has gravity so strong that light cannot escape.",
+   "ipa": "/ə blæk hoʊl həz ˈgrævɪti soʊ strɔŋ ðət laɪt ˈkænɑt ɪˈskeɪp/",
+   "am": "/audio/C1000/C1000_11-4-09.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Thiên hà Tiên Nữ là thiên hà lớn gần dải Ngân Hà nhất.",
+   "en": "The Andromeda Galaxy is the nearest large galaxy to the Milky Way.",
+   "ipa": "/ðə ænˈdrɑmədə ˈgæləksi ɪz ðə ˈnɪrəst lɑrʤ ˈgæləksi tɪ ðə ˈmɪlki weɪ/",
+   "am": "/audio/C1000/C1000_11-4-10.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Năm một nghìn chín trăm năm mươi bảy, Sputnik trở thành vệ tinh nhân tạo đầu tiên trong không gian.",
+   "en": "In nineteen fifty-seven, Sputnik became the first artificial satellite in space.",
+   "ipa": "/ɪn ˈnaɪnˈtin ˈfɪftiˈsɛvən, ˈspətnɪk bɪˈkeɪm ðə fərst ˌɑrtəˈfɪʃəl ˈsætəˌlaɪt ɪn speɪs/",
+   "am": "/audio/C1000/C1000_11-5-01.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Yuri Gagarin là người đầu tiên bay vào vũ trụ.",
+   "en": "Yuri Gagarin was the first human to travel into space.",
+   "ipa": "/ˈjʊri gəˈgærən wɑz ðə fərst ˈjumən tɪ ˈtrævəl ˈɪntu speɪs/",
+   "am": "/audio/C1000/C1000_11-5-02.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Năm một nghìn chín trăm sáu mươi chín, Neil Armstrong trở thành người đầu tiên lên Mặt Trăng.",
+   "en": "In nineteen sixty-nine, Neil Armstrong became the first person on the Moon.",
+   "ipa": "/ɪn ˈnaɪnˈtin ˈsɪkstinaɪn, nil ˈɑrmˌstrɔŋ bɪˈkeɪm ðə fərst ˈpərsən ɔn ðə mun/",
+   "am": "/audio/C1000/C1000_11-5-03.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Các phi hành gia lơ lửng trong không gian vì họ liên tục rơi tự do.",
+   "en": "Astronauts float in space because they are in constant free fall.",
+   "ipa": "/ˈæstrəˌnɔts floʊt ɪn speɪs bɪˈkəz ðeɪ ər ɪn ˈkɑnstənt fri fɔl/",
+   "am": "/audio/C1000/C1000_11-5-04.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Trạm Vũ trụ Quốc tế bay một vòng quanh Trái Đất khoảng chín mươi phút một lần.",
+   "en": "The International Space Station circles the Earth about every ninety minutes.",
+   "ipa": "/ðə ˌɪnərˈnæʃənɑl speɪs ˈsteɪʃən ˈsərkəlz ðə ərθ əˈbaʊt ˈɛvəri ˈnaɪnti ˈmɪnəts/",
+   "am": "/audio/C1000/C1000_11-5-05.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Tên lửa phải bay rất nhanh để thoát khỏi lực hấp dẫn của Trái Đất.",
+   "en": "Rockets must travel very fast to escape Earth's gravity.",
+   "ipa": "/ˈrɑkəts məst ˈtrævəl ˈvɛri fæst tɪ ɪˈskeɪp ərθs ˈgrævɪti/",
+   "am": "/audio/C1000/C1000_11-5-06.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Trong không gian không có không khí, nên âm thanh không thể truyền đi ở đó.",
+   "en": "There is no air in space, so sound cannot travel there.",
+   "ipa": "/ðɛr ɪz noʊ ɛr ɪn speɪs, soʊ saʊnd ˈkænɑt ˈtrævəl ðɛr/",
+   "am": "/audio/C1000/C1000_11-5-07.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Kính thiên văn ngoài không gian nhìn rõ hơn vì không khí của Trái Đất không làm mờ tầm nhìn của chúng.",
+   "en": "Space telescopes see more clearly because Earth's air does not blur their view.",
+   "ipa": "/speɪs ˈtɛləˌskoʊps si mɔr ˈklɪrli bɪˈkəz ərθs ɛr dɪz nɑt blər ðɛr vju/",
+   "am": "/audio/C1000/C1000_11-5-08.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Những rô-bốt gọi là xe tự hành đã khám phá bề mặt Sao Hỏa.",
+   "en": "Robots called rovers have explored the surface of Mars.",
+   "ipa": "/ˈroʊˌbəts kɔld ˈroʊvərz hæv ɪkˈsplɔrd ðə ˈsərfəs əv mɑrz/",
+   "am": "/audio/C1000/C1000_11-5-09.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Vệ tinh giúp chúng ta dự báo thời tiết, định vị và liên lạc.",
+   "en": "Satellites help us with weather forecasts, navigation, and communication.",
+   "ipa": "/ˈsætəˌlaɪts hɛlp ˈjuˈɛs wɪθ ˈwɛðər ˈfɔrˌkæsts, ˌnævəˈgeɪʃən, ənd kəmˌjunəˈkeɪʃən/",
+   "am": "/audio/C1000/C1000_11-5-10.mp3",
+   "bang": 5
+  }
+ ]
+}

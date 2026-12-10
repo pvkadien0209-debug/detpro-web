@@ -1,0 +1,386 @@
+{
+ "id": "20",
+ "ten": "Bài 20 · Tư duy, thói quen & phát triển bản thân",
+ "tenEn": "Thinking, Habits and Personal Growth",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "bang": [
+  {
+   "id": "20-1",
+   "so": 1,
+   "ten": "Xây dựng thói quen"
+  },
+  {
+   "id": "20-2",
+   "so": 2,
+   "ten": "Tư duy & học tập"
+  },
+  {
+   "id": "20-3",
+   "so": 3,
+   "ten": "Mục tiêu & quản lý thời gian"
+  },
+  {
+   "id": "20-4",
+   "so": 4,
+   "ten": "Cảm xúc & giao tiếp"
+  },
+  {
+   "id": "20-5",
+   "so": 5,
+   "ten": "Kiên cường & phát triển bản thân"
+  }
+ ],
+ "dong": [
+  {
+   "vi": "Những thói quen nhỏ hằng ngày có thể dẫn đến thay đổi lớn theo thời gian.",
+   "en": "Small daily habits can lead to big changes over time.",
+   "ipa": "/smɔl ˈdeɪli ˈhæbəts kən lɛd tɪ bɪg ˈʧeɪnʤɪz ˈoʊvər taɪm/",
+   "am": "/audio/C1000/C1000_20-1-01.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Thói quen hình thành khi một hành động được lặp lại trong cùng một hoàn cảnh.",
+   "en": "A habit forms when an action is repeated in the same situation.",
+   "ipa": "/ə ˈhæbət fɔrmz wɪn ən ˈækʃən ɪz rɪˈpitɪd ɪn ðə seɪm ˌsɪʧuˈeɪʃən/",
+   "am": "/audio/C1000/C1000_20-1-02.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Xây dựng một thói quen mới thường mất vài tuần, thậm chí vài tháng.",
+   "en": "Building a new habit usually takes several weeks or even months.",
+   "ipa": "/ˈbɪldɪŋ ə nu ˈhæbət ˈjuʒəwəli teɪks ˈsɛvərəl wiks ər ˈivɪn mənθs/",
+   "am": "/audio/C1000/C1000_20-1-03.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Gắn thói quen mới với một thói quen sẵn có giúp ta dễ nhớ hơn.",
+   "en": "Linking a new habit to an existing one makes it easier to remember.",
+   "ipa": "/ˈlɪŋkɪŋ ə nu ˈhæbət tɪ ən ɪgˈzɪstɪŋ wən meɪks ɪt ˈiziər tɪ rɪˈmɛmbər/",
+   "am": "/audio/C1000/C1000_20-1-04.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Làm cho thói quen tốt dễ bắt đầu sẽ giúp bạn duy trì nó.",
+   "en": "Making a good habit easy to start helps you keep doing it.",
+   "ipa": "/ˈmeɪkɪŋ ə gʊd ˈhæbət ˈizi tɪ stɑrt hɛlps ju kip duɪŋ ɪt/",
+   "am": "/audio/C1000/C1000_20-1-05.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Loại bỏ những cám dỗ khỏi môi trường xung quanh giúp bạn bỏ thói quen xấu.",
+   "en": "Removing temptations from your environment helps you break bad habits.",
+   "ipa": "/riˈmuvɪŋ tɛmˈteɪʃənz frəm jʊr ɪnˈvaɪrənmənt hɛlps ju breɪk bæd ˈhæbəts/",
+   "am": "/audio/C1000/C1000_20-1-06.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Những người xung quanh ảnh hưởng mạnh đến thói quen hằng ngày của chúng ta.",
+   "en": "The people around us strongly influence our daily habits.",
+   "ipa": "/ðə ˈpipəl əraʊnd ˈjuˈɛs ˈstrɔŋli ˈɪnfluəns ɑr ˈdeɪli ˈhæbəts/",
+   "am": "/audio/C1000/C1000_20-1-07.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Lỡ một ngày không làm hỏng thói quen nếu bạn bắt đầu lại.",
+   "en": "Missing one day does not ruin a habit if you start again.",
+   "ipa": "/ˈmɪsɪŋ wən deɪ dɪz nɑt ruɪn ə ˈhæbət ɪf ju stɑrt əˈgɛn/",
+   "am": "/audio/C1000/C1000_20-1-08.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Một phần thưởng nhỏ sau khi làm thói quen tốt giúp thói quen đó bền vững.",
+   "en": "A small reward after a good habit helps the habit stick.",
+   "ipa": "/ə smɔl rɪˈwɔrd ˈæftər ə gʊd ˈhæbət hɛlps ðə ˈhæbət stɪk/",
+   "am": "/audio/C1000/C1000_20-1-09.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Thay thói quen xấu bằng một thói quen tốt hơn hiệu quả hơn là chỉ cố bỏ nó.",
+   "en": "Replacing a bad habit with a better one works better than simply stopping.",
+   "ipa": "/rɪˈpleɪsɪŋ ə bæd ˈhæbət wɪθ ə ˈbɛtər wən wərks ˈbɛtər ðən ˈsɪmpli ˈstɑpɪŋ/",
+   "am": "/audio/C1000/C1000_20-1-10.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Chia việc học ra nhiều ngày giúp bạn nhớ lâu hơn.",
+   "en": "Spreading study sessions over several days helps you remember longer.",
+   "ipa": "/ˈsprɛdɪŋ ˈstədi ˈsɛʃənz ˈoʊvər ˈsɛvərəl deɪz hɛlps ju rɪˈmɛmbər ˈlɔŋgər/",
+   "am": "/audio/C1000/C1000_20-2-01.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Suy nghĩ về cách mình học giúp bạn học hiệu quả hơn.",
+   "en": "Thinking about how you learn helps you learn more effectively.",
+   "ipa": "/ˈθɪŋkɪŋ əˈbaʊt haʊ ju lərn hɛlps ju lərn mɔr ˈifɛktɪvli/",
+   "am": "/audio/C1000/C1000_20-2-02.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Nhìn vấn đề từ nhiều góc độ giúp tìm ra giải pháp tốt hơn.",
+   "en": "Looking at a problem from different angles leads to better solutions.",
+   "ipa": "/ˈlʊkɪŋ æt ə ˈprɑbləm frəm ˈdɪfərənt ˈæŋgəlz lidz tɪ ˈbɛtər səˈluʃənz/",
+   "am": "/audio/C1000/C1000_20-2-03.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Giải thích một ý tưởng cho người khác giúp bạn hiểu sâu hơn.",
+   "en": "Explaining an idea to someone else deepens your own understanding.",
+   "ipa": "/ɪkˈspleɪnɪŋ ən aɪˈdiə tɪ ˈsəmˌwən ɛls ˈdipənz jʊr oʊn ˌəndərˈstændɪŋ/",
+   "am": "/audio/C1000/C1000_20-2-04.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Chúng ta quên phần lớn những gì đã học nếu không ôn lại.",
+   "en": "We forget much of what we learn unless we review it.",
+   "ipa": "/wi fərˈgɛt məʧ əv wət wi lərn ənˈlɛs wi ˌrivˈju ɪt/",
+   "am": "/audio/C1000/C1000_20-2-05.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Vẽ một sơ đồ đơn giản có thể giúp một ý phức tạp trở nên rõ ràng hơn.",
+   "en": "Drawing a simple diagram can make a complex idea clearer.",
+   "ipa": "/drɔɪŋ ə ˈsɪmpəl ˈdaɪəˌgræm kən meɪk ə ˈkɑmplɛks aɪˈdiə ˈklɪrər/",
+   "am": "/audio/C1000/C1000_20-2-06.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Tư duy phản biện là kiểm tra bằng chứng trước khi tin một nhận định.",
+   "en": "Critical thinking means checking evidence before believing a claim.",
+   "ipa": "/ˈkrɪtɪkəl ˈθɪŋkɪŋ minz ˈʧɛkɪŋ ˈɛvədəns ˌbiˈfɔr bɪˈlivɪŋ ə kleɪm/",
+   "am": "/audio/C1000/C1000_20-2-07.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Làm nhiều việc cùng lúc thường làm giảm chất lượng công việc.",
+   "en": "Multitasking usually lowers the quality of our work.",
+   "ipa": "/ˈməltiˌtæskɪŋ ˈjuʒəwəli loʊərz ðə ˈkwɑləti əv ɑr wərk/",
+   "am": "/audio/C1000/C1000_20-2-08.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Chia một vấn đề lớn thành các phần nhỏ giúp giải quyết dễ hơn.",
+   "en": "Breaking a big problem into smaller parts makes it easier to solve.",
+   "ipa": "/ˈbreɪkɪŋ ə bɪg ˈprɑbləm ˈɪntu ˈsmɔlər pɑrts meɪks ɪt ˈiziər tɪ sɑlv/",
+   "am": "/audio/C1000/C1000_20-2-09.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Đọc sách mỗi ngày giúp mở rộng vốn từ và kiến thức.",
+   "en": "Reading every day expands your vocabulary and knowledge.",
+   "ipa": "/ˈrɛdɪŋ ˈɛvəri deɪ ɪkˈspændz jʊr voʊˈkæbjəˌlɛri ənd ˈnɑlɪʤ/",
+   "am": "/audio/C1000/C1000_20-2-10.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Một mục tiêu rõ ràng thì cụ thể, đo lường được và có thời hạn.",
+   "en": "A clear goal is specific, measurable and has a deadline.",
+   "ipa": "/ə klɪr goʊl ɪz spɪˈsɪfɪk, ˈmɛʒərəbəl ənd həz ə ˈdɛˌdlaɪn/",
+   "am": "/audio/C1000/C1000_20-3-01.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Viết mục tiêu ra giấy có thể giúp bạn tập trung vào chúng.",
+   "en": "Writing your goals down can help you stay focused on them.",
+   "ipa": "/ˈraɪtɪŋ jʊr goʊlz daʊn kən hɛlp ju steɪ ˈfoʊkɪst ɔn ðɛm/",
+   "am": "/audio/C1000/C1000_20-3-02.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Làm việc quan trọng nhất trước có thể giúp ngày làm việc hiệu quả hơn.",
+   "en": "Doing the most important task first can make your day more productive.",
+   "ipa": "/duɪŋ ðə moʊst ˌɪmˈpɔrtənt tæsk fərst kən meɪk jʊr deɪ mɔr pərˈdəktɪv/",
+   "am": "/audio/C1000/C1000_20-3-03.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Ước tính thời gian cho từng việc giúp bạn lên kế hoạch cho ngày tốt hơn.",
+   "en": "Estimating how long tasks take helps you plan your day better.",
+   "ipa": "/ˈɛstəˌmeɪtɪŋ haʊ lɔŋ tæsks teɪk hɛlps ju plæn jʊr deɪ ˈbɛtər/",
+   "am": "/audio/C1000/C1000_20-3-04.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Gom những việc nhỏ giống nhau làm một lượt giúp tiết kiệm thời gian và sức lực.",
+   "en": "Doing similar small tasks together saves time and energy.",
+   "ipa": "/duɪŋ ˈsɪmələr smɔl tæsks təˈgɛðər seɪvz taɪm ənd ˈɛnərʤi/",
+   "am": "/audio/C1000/C1000_20-3-05.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Xem lại mục tiêu mỗi tuần giúp bạn đi đúng hướng.",
+   "en": "Reviewing your goals each week helps you stay on track.",
+   "ipa": "/rivˈjuɪŋ jʊr goʊlz iʧ wik hɛlps ju steɪ ɔn træk/",
+   "am": "/audio/C1000/C1000_20-3-06.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Trì hoãn công việc thường khiến chúng có vẻ khó hơn thực tế.",
+   "en": "Putting tasks off often makes them feel harder than they are.",
+   "ipa": "/ˈpʊtɪŋ tæsks ɔf ˈɔfən meɪks ðɛm fil ˈhɑrdər ðən ðeɪ ər/",
+   "am": "/audio/C1000/C1000_20-3-07.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Chừa thêm thời gian giữa các việc giúp bạn xử lý những chậm trễ bất ngờ.",
+   "en": "Leaving extra time between tasks helps you handle unexpected delays.",
+   "ipa": "/ˈlivɪŋ ˈɛkstrə taɪm bɪtˈwin tæsks hɛlps ju ˈhændəl ˌənɪkˈspɛktɪd dɪˈleɪz/",
+   "am": "/audio/C1000/C1000_20-3-08.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Lên kế hoạch cho ngày mai từ tối hôm trước giúp bạn bắt đầu ngày mới thong thả.",
+   "en": "Planning tomorrow the night before helps you start the day calmly.",
+   "ipa": "/ˈplænɪŋ təˈmɑˌroʊ ðə naɪt ˌbiˈfɔr hɛlps ju stɑrt ðə deɪ ˈkɑmli/",
+   "am": "/audio/C1000/C1000_20-3-09.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Tắt thông báo điện thoại giúp giảm xao nhãng khi làm việc.",
+   "en": "Turning off phone notifications reduces distractions while you work.",
+   "ipa": "/ˈtərnɪŋ ɔf foʊn ˌnoʊtəfəˈkeɪʃənz rɪˈdusɪz dɪˈstrækʃənz waɪl ju wərk/",
+   "am": "/audio/C1000/C1000_20-3-10.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Gọi tên cảm xúc có thể giúp bạn kiểm soát chúng tốt hơn.",
+   "en": "Naming your emotions can help you manage them better.",
+   "ipa": "/ˈneɪmɪŋ jʊr ˈɪˌmoʊʃənz kən hɛlp ju ˈmænɪʤ ðɛm ˈbɛtər/",
+   "am": "/audio/C1000/C1000_20-4-01.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Hít thở chậm và sâu có thể giúp bạn bình tĩnh lại khi căng thẳng.",
+   "en": "Taking slow, deep breaths can help you calm down when stressed.",
+   "ipa": "/ˈteɪkɪŋ sloʊ, dip brɛθs kən hɛlp ju kɑm daʊn wɪn strɛst/",
+   "am": "/audio/C1000/C1000_20-4-02.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Thật khôn ngoan khi đợi đến lúc bình tĩnh rồi mới đưa ra những quyết định lớn.",
+   "en": "It is wise to wait until you are calm before making big decisions.",
+   "ipa": "/ɪt ɪz waɪz tɪ weɪt ənˈtɪl ju ər kɑm ˌbiˈfɔr ˈmeɪkɪŋ bɪg dɪˈsɪʒənz/",
+   "am": "/audio/C1000/C1000_20-4-03.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Cảm xúc là điều bình thường, kể cả cảm xúc khó chịu cũng mang thông tin hữu ích.",
+   "en": "Emotions are normal, and even unpleasant ones carry useful information.",
+   "ipa": "/ˈɪˌmoʊʃənz ər ˈnɔrməl, ənd ˈivɪn ənˈplɛzənt wənz ˈkɛri ˈjusfəl ˌɪnˌfɔrˈmeɪʃən/",
+   "am": "/audio/C1000/C1000_20-4-04.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Người biết lắng nghe tập trung vào việc thấu hiểu thay vì trả lời.",
+   "en": "Good listeners focus on understanding rather than on replying.",
+   "ipa": "/gʊd ˈlɪsənərz ˈfoʊkɪs ɔn ˌəndərˈstændɪŋ ˈrəðər ðən ɔn rɪˈplaɪɪŋ/",
+   "am": "/audio/C1000/C1000_20-4-05.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Đồng cảm là cố gắng hiểu người khác đang cảm thấy thế nào.",
+   "en": "Empathy means trying to understand how another person feels.",
+   "ipa": "/ˈɛmpəθi minz traɪɪŋ tɪ ˌəndərˈstænd haʊ əˈnəðər ˈpərsən filz/",
+   "am": "/audio/C1000/C1000_20-4-06.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Phê bình hành động chứ không phê bình con người giúp cuộc trò chuyện giữ được sự tôn trọng.",
+   "en": "Criticizing the action, not the person, keeps conversations respectful.",
+   "ipa": "/ˈkrɪtɪˌsaɪzɪŋ ðə ˈækʃən, nɑt ðə ˈpərsən, kips ˌkɑnvərˈseɪʃənz rɪˈspɛktfəl/",
+   "am": "/audio/C1000/C1000_20-4-07.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Thường xuyên bày tỏ lòng biết ơn có liên quan đến cảm giác hạnh phúc hơn.",
+   "en": "Expressing gratitude regularly is linked to greater happiness.",
+   "ipa": "/ɪkˈsprɛsɪŋ ˈgrætəˌtud ˈrɛgjələrli ɪz lɪŋkt tɪ ˈgreɪtər ˈhæpinəs/",
+   "am": "/audio/C1000/C1000_20-4-08.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Mối quan hệ gắn bó với gia đình và bạn bè hỗ trợ sức khoẻ tinh thần.",
+   "en": "Strong relationships with family and friends support mental health.",
+   "ipa": "/strɔŋ riˈleɪʃənˌʃɪps wɪθ ˈfæməli ənd frɛndz səˈpɔrt ˈmɛntəl hɛlθ/",
+   "am": "/audio/C1000/C1000_20-4-09.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Tâm sự với người bạn tin tưởng có thể khiến vấn đề nhẹ nhàng hơn.",
+   "en": "Talking to someone you trust can make a problem feel lighter.",
+   "ipa": "/ˈtɔkɪŋ tɪ ˈsəmˌwən ju trəst kən meɪk ə ˈprɑbləm fil ˈlaɪtər/",
+   "am": "/audio/C1000/C1000_20-4-10.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Kiên cường là khả năng hồi phục sau những trải nghiệm khó khăn.",
+   "en": "Resilience is the ability to recover after difficult experiences.",
+   "ipa": "/rɪˈzɪljəns ɪz ðə əˈbɪləˌti tɪ rɪˈkəvər ˈæftər ˈdɪfəkəlt ɪkˈspɪriənsɪz/",
+   "am": "/audio/C1000/C1000_20-5-01.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Thất bại cho ta thông tin hữu ích về những gì cần làm khác đi.",
+   "en": "Failure gives us useful information about what to do differently.",
+   "ipa": "/ˈfeɪljər gɪvz ˈjuˈɛs ˈjusfəl ˌɪnˌfɔrˈmeɪʃən əˈbaʊt wət tɪ du ˈdɪfərˈɛntli/",
+   "am": "/audio/C1000/C1000_20-5-02.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Thomas Edison đã thử hàng nghìn vật liệu trước khi tìm ra dây tóc bóng đèn bền lâu.",
+   "en": "Thomas Edison tested thousands of materials before finding a lasting light bulb filament.",
+   "ipa": "/ˈtɑməs ˈɛdɪsən ˈtɛstɪd ˈθaʊzənz əv məˈtɪriəlz ˌbiˈfɔr ˈfaɪndɪŋ ə ˈlæstɪŋ laɪt bəlb ˈfɪləmənt/",
+   "am": "/audio/C1000/C1000_20-5-03.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Luyện tập có chủ đích tập trung cải thiện từng bước những kỹ năng yếu nhất của bạn.",
+   "en": "Deliberate practice focuses on improving your weakest skills step by step.",
+   "ipa": "/dɪˈlɪbərˌeɪt ˈpræktɪs ˈfoʊkɪsɪz ɔn ˌɪmˈpruvɪŋ jʊr ˈwikəst skɪlz stɛp baɪ stɛp/",
+   "am": "/audio/C1000/C1000_20-5-04.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Trở thành chuyên gia trong một kỹ năng thường cần nhiều năm luyện tập.",
+   "en": "Becoming an expert in a skill usually takes many years of practice.",
+   "ipa": "/bɪˈkəmɪŋ ən ˈɛkspərt ɪn ə skɪl ˈjuʒəwəli teɪks ˈmɛni jɪrz əv ˈpræktɪs/",
+   "am": "/audio/C1000/C1000_20-5-05.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Sự bền bỉ giúp con người tiếp tục cố gắng khi tiến bộ còn chậm.",
+   "en": "Persistence helps people keep going when progress feels slow.",
+   "ipa": "/pərˈsɪstəns hɛlps ˈpipəl kip goʊɪŋ wɪn ˈprɑˌgrɛs filz sloʊ/",
+   "am": "/audio/C1000/C1000_20-5-06.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Xin góp ý giúp bạn thấy những lỗi mà tự mình không nhận ra.",
+   "en": "Asking for feedback helps you see mistakes you cannot notice yourself.",
+   "ipa": "/ˈæskɪŋ fər ˈfidˌbæk hɛlps ju si mɪˈsteɪks ju ˈkænɑt ˈnoʊtɪs ˈjɔrsɛlf/",
+   "am": "/audio/C1000/C1000_20-5-07.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Bước ra khỏi vùng an toàn giúp bạn học được những kỹ năng mới.",
+   "en": "Stepping outside your comfort zone helps you learn new skills.",
+   "ipa": "/ˈstɛpɪŋ ˈaʊtˈsaɪd jʊr ˈkəmfərt zoʊn hɛlps ju lərn nu skɪlz/",
+   "am": "/audio/C1000/C1000_20-5-08.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "So sánh bản thân với người khác trên mạng xã hội có thể làm giảm sự tự tin vào giá trị bản thân.",
+   "en": "Comparing yourself to others on social media can lower self-esteem.",
+   "ipa": "/kəmˈpɛrɪŋ ˈjɔrsɛlf tɪ ˈəðərz ɔn ˈsoʊʃəl ˈmidiə kən loʊər sɛlfɛˈstim/",
+   "am": "/audio/C1000/C1000_20-5-09.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Nhìn lại một ngày của mình giúp bạn rút ra bài học từ trải nghiệm.",
+   "en": "Reflecting on your day helps you learn from your experiences.",
+   "ipa": "/rɪˈflɛktɪŋ ɔn jʊr deɪ hɛlps ju lərn frəm jʊr ɪkˈspɪriənsɪz/",
+   "am": "/audio/C1000/C1000_20-5-10.mp3",
+   "bang": 5
+  }
+ ]
+}

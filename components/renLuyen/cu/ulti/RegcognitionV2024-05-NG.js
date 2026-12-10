@@ -3,6 +3,7 @@
 import React from "react";
 import stringSimilarity from "string-similarity";
 import ReadMessage from "./ReadMessage_2024";
+import { ghiDaNoi } from "./daNoi"; // #1241 sổ "Đã nói" (INFO)
 /* ════════════════════════════════════════════════════════════════════
    Dictaphone — chỉ xử lý check logic
    KHÔNG có speech-to-text, KHÔNG có mic UI
@@ -126,6 +127,7 @@ const Dictaphone = ({
     document.getElementById("dtphTranscript")?.textContent?.trim() || "";
   /* ── Check ───────────────────────────────────────────────────── */
   function check(input) {
+    ghiDaNoi(input, CMDlist); // #1241 ghi mọi lần nói: câu cần nói · đã nói · khớp %
     const objTR = findBest(input, CMDlist, 0.5);
     if (!objTR || !objTR.qs) {
       ReadMessage(

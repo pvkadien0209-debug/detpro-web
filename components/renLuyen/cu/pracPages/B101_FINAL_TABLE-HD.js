@@ -489,6 +489,75 @@ function TableHD({ data, data_TB, HINT, fnOnclick, PushAW = [] }) {
                   />
                 </div>
               </div>
+              {/* #1241 Thứ tự câu: theo thứ tự / ngẫu nhiên — lưu máy (hkt.phong.tron), tải lại phòng để áp dụng */}
+              <div>
+                <label
+                  style={{
+                    display: "block",
+                    fontSize: "13px",
+                    fontWeight: 600,
+                    color: theme.textMuted,
+                    marginBottom: "8px",
+                  }}
+                >
+                  Thứ tự câu
+                </label>
+                <div style={{ display: "flex", gap: "8px" }}>
+                  {[
+                    { key: "0", label: "Theo thứ tự", icon: "bi-list-ol" },
+                    { key: "1", label: "Ngẫu nhiên", icon: "bi-shuffle" },
+                  ].map((opt) => {
+                    let dang = "0";
+                    try {
+                      dang = localStorage.getItem("hkt.phong.tron") === "1" ? "1" : "0";
+                    } catch {
+                      /* bỏ qua */
+                    }
+                    const chon = dang === opt.key;
+                    return (
+                      <button
+                        key={opt.key}
+                        onClick={() => {
+                          if (chon) return;
+                          try {
+                            localStorage.setItem("hkt.phong.tron", opt.key);
+                          } catch {
+                            /* bỏ qua */
+                          }
+                          try {
+                            const u = new URL(window.location.href);
+                            u.searchParams.delete("random");
+                            window.location.replace(u.toString());
+                          } catch {
+                            window.location.reload();
+                          }
+                        }}
+                        style={{
+                          flex: 1,
+                          display: "flex",
+                          alignItems: "center",
+                          justifyContent: "center",
+                          gap: "5px",
+                          padding: "8px 10px",
+                          borderRadius: "6px",
+                          border: `1.5px solid ${chon ? theme.accent : theme.border}`,
+                          backgroundColor: chon ? theme.answerBg : "transparent",
+                          color: chon ? theme.accent : theme.text,
+                          fontSize: "13px",
+                          fontWeight: chon ? 700 : 500,
+                          cursor: "pointer",
+                        }}
+                      >
+                        <i className={opt.icon} />
+                        {opt.label}
+                      </button>
+                    );
+                  })}
+                </div>
+                <div style={{ fontSize: "12px", color: theme.textMuted, marginTop: "4px" }}>
+                  Đổi là phòng tải lại để áp dụng.
+                </div>
+              </div>
               {/* Density */}
               <div>
                 <label

@@ -171,27 +171,28 @@
   },
   "founder-find-paying-customer-problem--w01": {
     "id": "RGMe_tzDleg",
-    "at": "2026-12-03T11:00:00Z"
+    "cheDo": "rieng-tu"
   },
   "first-stock-investing-overview--w01": {
     "id": "91BdPgc43NM",
+    "cheDo": "cong-khai",
     "at": "2026-11-19T11:00:00Z"
   },
   "free-placement-test--w01": {
     "id": "l5mUHSHpYKg",
-    "at": "2026-12-10T11:00:00Z"
+    "cheDo": "rieng-tu"
   },
   "five-whys-root-cause-analysis--w01": {
     "id": "5EGd0O-9vaI",
-    "at": "2026-11-26T11:00:00Z"
+    "cheDo": "rieng-tu"
   },
   "from-a1-to-b1-listening--w01": {
     "id": "Kn96mg01ZX4",
-    "at": "2026-12-17T11:00:00Z"
+    "cheDo": "rieng-tu"
   },
   "from-colleague-to-team-leader--w01": {
     "id": "zMJM38ew0oo",
-    "at": "2026-12-24T11:00:00Z"
+    "at": "2026-12-01T11:00:00Z"
   },
   "from-savings-deposit-to-funds--w01": {
     "id": "MzxRbEkMFK4",
@@ -205,7 +206,7 @@
   },
   "graded-readers-extensive-reading--w01": {
     "id": "Zcnn8UmmpU4",
-    "at": "2026-12-31T11:00:00Z"
+    "at": "2026-12-04T11:00:00Z"
   },
   "grammar-from-zero-roadmap--w01": {
     "id": "O3rwI6pFOyo",
@@ -214,6 +215,119 @@
   },
   "handover-documents-training--w01": {
     "id": "TZcwMppyc0k",
-    "at": "2027-01-07T11:00:00Z"
+    "cheDo": "rieng-tu"
+  },
+  "how-to-answer-tell-me-about-yourself--w01": {
+    "id": "Q38-768_cI0",
+    "cheDo": "cong-khai",
+    "at": "2026-11-27T11:00:00Z"
+  },
+  "modals-of-deduction-present--w01": {
+    "id": "llyDCrtLD6E",
+    "at": "2026-12-08T11:00:00Z"
+  },
+  "bar-admission-eligibility--w01": {
+    "id": "wVU1bDHwQfA",
+    "cheDo": "khong-cong-khai"
+  },
+  "bar-oral-case-choice--w01": {
+    "id": "aXEIma90MpI",
+    "cheDo": "khong-cong-khai"
+  },
+  "how-to-answer-why-do-you-want-this-job--w01": {
+    "id": "IVFRVNT5jxo",
+    "at": "2026-12-11T11:00:00Z"
+  },
+  "bar-admission-documents--w01": {
+    "id": "ThnoHlO5lfk",
+    "cheDo": "khong-cong-khai"
+  },
+  "bar-oral-presentation--w01": {
+    "id": "S8piwRAh98M",
+    "cheDo": "khong-cong-khai"
+  },
+  "bar-exam-eligibility--w01": {
+    "id": "NFUuTd28u7Q",
+    "cheDo": "khong-cong-khai"
+  },
+  "how-to-answer-what-is-your-weakness--w01": {
+    "id": "idUwCE47oXE",
+    "cheDo": "khong-cong-khai"
+  },
+  "bar-exam-calendar--w01": {
+    "id": "I7MlIMb6fJI",
+    "cheDo": "khong-cong-khai"
+  },
+  "bar-w1-civ-relationship--w01": {
+    "id": "mlsCS-Gphdk",
+    "cheDo": "khong-cong-khai"
+  },
+  "bar-w2-law-map--w01": {
+    "id": "hxBgf7CBC50",
+    "cheDo": "khong-cong-khai"
+  },
+  "bar-w1-civ-jurisdiction--w01": {
+    "id": "_GDyCX2KlIA",
+    "cheDo": "khong-cong-khai"
+  },
+  "bar-w2-code-groups--w01": {
+    "id": "zF3mwy1vNik",
+    "cheDo": "khong-cong-khai"
+  },
+  "bar-evening-weekend-class--w01": {
+    "id": "kqRkcWdw7vE",
+    "cheDo": "khong-cong-khai"
+  },
+  "bar-certificate-documents--w01": {
+    "id": "5MEII8mCmLY",
+    "cheDo": "khong-cong-khai"
+  },
+  "bar-trainee-while-employed--w01": {
+    "id": "2op-jjUKE_k",
+    "cheDo": "khong-cong-khai"
+  },
+  "bar-certificate-authority--w01": {
+    "id": "4LUMyYu-NMg",
+    "cheDo": "khong-cong-khai"
+  },
+  "bar-standards-conditions--w01": {
+    "id": "lIXUFH8hnc8",
+    "cheDo": "khong-cong-khai"
+  },
+  "bar-registration-overview--w01": {
+    "id": "uBV0KXjpqsw",
+    "cheDo": "khong-cong-khai"
+  },
+  "bar-who-cannot--w01": {
+    "id": "yyWWEAuTXnc",
+    "cheDo": "khong-cong-khai"
+  },
+  "bar-choose-firm--w01": {
+    "id": "016MR9tHFpQ",
+    "cheDo": "khong-cong-khai"
+  },
+  "what-students-should-prepare-before-graduating--w01": {
+    "id": "tJ7MfrtJDCc",
+    "cheDo": "khong-cong-khai"
+  },
+  "connected-speech-weak-forms--w01": {
+    "id": "KPGlBvJ1m4M",
+    "cheDo": "khong-cong-khai"
+  },
+  "bar-supervisor-conditions--w01": {
+    "id": "QkvLd9ojLsg",
+    "cheDo": "khong-cong-khai"
+  },
+  "how-to-choose-the-right-career-path--w01": {
+    "id": "EHrLL6pnOXc",
+    "cheDo": "khong-cong-khai"
+  },
+  "extensive-listening-for-fun--w01": {
+    "id": "9ErE3jHbSdc",
+    "cheDo": "khong-cong-khai"
+  },
+  "language-self-study-roadmap--w01": {
+    "id": "4Is2xWnHugA",
+    "cheDo": "khong-cong-khai"
   }
 }

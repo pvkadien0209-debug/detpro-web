@@ -1,0 +1,69 @@
+{
+ "id": "16-1",
+ "ten": "Bài 16 · Bảng 1 · Châu lục và đại dương",
+ "tenEn": "Continents and Oceans",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "dong": [
+  {
+   "vi": "Trên Trái Đất có bảy châu lục.",
+   "en": "There are seven continents on Earth.",
+   "ipa": "/ðɛr ər ˈsɛvən ˈkɑntənənts ɔn ərθ/",
+   "am": "/audio/C1000/C1000_16-1-01.mp3"
+  },
+  {
+   "vi": "Châu Á là châu lục lớn nhất cả về diện tích lẫn dân số.",
+   "en": "Asia is the largest continent by both area and population.",
+   "ipa": "/ˈeɪʒə ɪz ðə ˈlɑrʤəst ˈkɑntənənt baɪ boʊθ ˈɛriə ənd ˌpɑpjəˈleɪʃən/",
+   "am": "/audio/C1000/C1000_16-1-02.mp3"
+  },
+  {
+   "vi": "Châu Phi có nhiều quốc gia hơn bất kỳ châu lục nào khác.",
+   "en": "Africa has more countries than any other continent.",
+   "ipa": "/ˈæfrɪkɑ həz mɔr ˈkəntriz ðən ˈɛni ˈəðər ˈkɑntənənt/",
+   "am": "/audio/C1000/C1000_16-1-03.mp3"
+  },
+  {
+   "vi": "Úc vừa là một quốc gia vừa là một châu lục.",
+   "en": "Australia is both a country and a continent.",
+   "ipa": "/ɔˈstreɪljə ɪz boʊθ ə ˈkəntri ənd ə ˈkɑntənənt/",
+   "am": "/audio/C1000/C1000_16-1-04.mp3"
+  },
+  {
+   "vi": "Châu Nam Cực là châu lục lạnh nhất và không có cư dân thường trú.",
+   "en": "Antarctica is the coldest continent and has no permanent residents.",
+   "ipa": "/ˌæˈnɑrtɪkə ɪz ðə ˈkoʊldəst ˈkɑntənənt ənd həz noʊ ˈpərmɑˌnɛnt ˈrɛzɪdənts/",
+   "am": "/audio/C1000/C1000_16-1-05.mp3"
+  },
+  {
+   "vi": "Châu Âu và châu Á cùng nằm trên một khối lục địa lớn gọi là lục địa Á Âu.",
+   "en": "Europe and Asia share one large landmass called Eurasia.",
+   "ipa": "/ˈjʊrəp ənd ˈeɪʒə ʃɛr wən lɑrʤ ˈlændˌmæs kɔld jʊˈreɪʒə/",
+   "am": "/audio/C1000/C1000_16-1-06.mp3"
+  },
+  {
+   "vi": "Nam Đại Dương bao quanh châu Nam Cực.",
+   "en": "The Southern Ocean surrounds the continent of Antarctica.",
+   "ipa": "/ðə ˈsəðərn ˈoʊʃən səraʊndz ðə ˈkɑntənənt əv ˌæˈnɑrtɪkə/",
+   "am": "/audio/C1000/C1000_16-1-07.mp3"
+  },
+  {
+   "vi": "Đại Tây Dương ngăn cách châu Âu và châu Phi với châu Mỹ.",
+   "en": "The Atlantic Ocean separates Europe and Africa from the Americas.",
+   "ipa": "/ðə əˈtlæntɪk ˈoʊʃən ˈsɛpərˌeɪts ˈjʊrəp ənd ˈæfrɪkɑ frəm ðə əˈmɛrɪkəz/",
+   "am": "/audio/C1000/C1000_16-1-08.mp3"
+  },
+  {
+   "vi": "Ấn Độ Dương thường được xem là đại dương ấm nhất thế giới.",
+   "en": "The Indian Ocean is generally considered the warmest ocean in the world.",
+   "ipa": "/ðə ˈɪndiən ˈoʊʃən ɪz ˈʤɛnərəli kənˈsɪdərd ðə ˈwɔrməst ˈoʊʃən ɪn ðə wərld/",
+   "am": "/audio/C1000/C1000_16-1-09.mp3"
+  },
+  {
+   "vi": "Bắc Băng Dương là đại dương nhỏ nhất và thường bị băng bao phủ.",
+   "en": "The Arctic Ocean is the smallest ocean and is often covered with ice.",
+   "ipa": "/ðə ˈɑrtɪk ˈoʊʃən ɪz ðə ˈsmɔləst ˈoʊʃən ənd ɪz ˈɔfən ˈkəvərd wɪθ aɪs/",
+   "am": "/audio/C1000/C1000_16-1-10.mp3"
+  }
+ ]
+}

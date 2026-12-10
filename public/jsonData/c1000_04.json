@@ -1,0 +1,2477 @@
+[
+ {
+  "id": "c1000-04-1",
+  "ListenList": [],
+  "typeSets": [
+   "A1"
+  ],
+  "SEO": {
+   "seo": {
+    "metaTitle": "Bảng 1 · Tiền là gì",
+    "metaDescription": "1000 câu: nghe tiếng Việt, nói tiếng Anh",
+    "keywords": [
+     "1000 câu tiếng Anh"
+    ]
+   }
+  },
+  "HDTB": {
+   "IF": {
+    "IFname": "Bảng 1 · Tiền là gì",
+    "IFdes": "Bài 4 · Tiền bạc & tài chính cá nhân",
+    "IF-audiocode": "C1000_04-1"
+   },
+   "HD": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 1 · Tiền là gì",
+     "HD-03": "Bài 4 · Tiền bạc & tài chính cá nhân",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Tiền được dùng để trao đổi hàng hoá và dịch vụ.",
+     "HD-03": "Money is used to exchange goods and services.",
+     "HD-04": "/ˈməni ɪz juzd tɪ ɪksˈʧeɪnʤ gʊdz ənd ˈsərvɪsɪz/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Trao đổi hàng hoá trực tiếp mà không dùng tiền gọi là hàng đổi hàng.",
+     "HD-03": "Trading goods directly without using money is called barter.",
+     "HD-04": "/ˈtreɪdɪŋ gʊdz dɪˈrɛkli wɪˈθaʊt ˈjuzɪŋ ˈməni ɪz kɔld ˈbɑrtər/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Các xã hội xưa dùng vỏ sò, muối và kim loại làm tiền.",
+     "HD-03": "Early societies used shells, salt and metals as money.",
+     "HD-04": "/ˈərli səˈsaɪɪtiz juzd ʃɛlz, sɔlt ənd ˈmɛtəlz ɛz ˈməni/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Người Trung Quốc là những người đầu tiên dùng tiền giấy.",
+     "HD-03": "The Chinese were the first to use paper money.",
+     "HD-04": "/ðə ʧaɪˈniz wər ðə fərst tɪ juz ˈpeɪpər ˈməni/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Ngân hàng trung ương phát hành tiền của một quốc gia và quản lý lượng tiền.",
+     "HD-03": "A central bank issues a country's money and manages its supply.",
+     "HD-04": "/ə ˈsɛntrəl bæŋk ˈɪʃuz ə ˈkəntriz ˈməni ənd ˈmænɪʤɪz ɪts səˈplaɪ/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Lạm phát nghĩa là giá cả tăng và đồng tiền mua được ít hơn theo thời gian.",
+     "HD-03": "Inflation means that prices rise and money buys less over time.",
+     "HD-04": "/ˌɪnˈfleɪʃən minz ðət ˈpraɪsɪz raɪz ənd ˈməni baɪz lɛs ˈoʊvər taɪm/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Tỷ giá hối đoái cho biết một đồng tiền đáng giá bao nhiêu so với đồng tiền khác.",
+     "HD-03": "An exchange rate shows how much one currency is worth in another.",
+     "HD-04": "/ən ɪksˈʧeɪnʤ reɪt ʃoʊz haʊ məʧ wən ˈkərənsi ɪz wərθ ɪn əˈnəðər/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Ở nhiều nước, phần lớn tiền tồn tại dưới dạng số dư trong ngân hàng, không phải tiền mặt.",
+     "HD-03": "In many countries, most money exists as bank balances rather than cash.",
+     "HD-04": "/ɪn ˈmɛni ˈkəntriz, moʊst ˈməni ɪgˈzɪsts ɛz bæŋk ˈbælənsɪz ˈrəðər ðən kæʃ/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Ngân hàng giữ tiền an toàn cho mọi người và cho người khác vay một phần.",
+     "HD-03": "Banks keep people's money safe and lend some of it to others.",
+     "HD-04": "/bæŋks kip ˈpipəlz ˈməni seɪf ənd lɛnd səm əv ɪt tɪ ˈəðərz/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Tiền lãi là cái giá phải trả khi vay tiền.",
+     "HD-03": "Interest is the price paid for borrowing money.",
+     "HD-04": "/ˈɪntəˌrɛst ɪz ðə praɪs peɪd fər ˈbɑroʊɪŋ ˈməni/"
+    }
+   ],
+   "TB": [],
+   "TV": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 1 · Tiền là gì",
+     "HD-03": "Bài 4 · Tiền bạc & tài chính cá nhân",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Tiền được dùng để trao đổi hàng hoá và dịch vụ.",
+     "HD-03": "Money is used to exchange goods and services.",
+     "HD-04": "/ˈməni ɪz juzd tɪ ɪksˈʧeɪnʤ gʊdz ənd ˈsərvɪsɪz/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Trao đổi hàng hoá trực tiếp mà không dùng tiền gọi là hàng đổi hàng.",
+     "HD-03": "Trading goods directly without using money is called barter.",
+     "HD-04": "/ˈtreɪdɪŋ gʊdz dɪˈrɛkli wɪˈθaʊt ˈjuzɪŋ ˈməni ɪz kɔld ˈbɑrtər/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Các xã hội xưa dùng vỏ sò, muối và kim loại làm tiền.",
+     "HD-03": "Early societies used shells, salt and metals as money.",
+     "HD-04": "/ˈərli səˈsaɪɪtiz juzd ʃɛlz, sɔlt ənd ˈmɛtəlz ɛz ˈməni/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Người Trung Quốc là những người đầu tiên dùng tiền giấy.",
+     "HD-03": "The Chinese were the first to use paper money.",
+     "HD-04": "/ðə ʧaɪˈniz wər ðə fərst tɪ juz ˈpeɪpər ˈməni/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Ngân hàng trung ương phát hành tiền của một quốc gia và quản lý lượng tiền.",
+     "HD-03": "A central bank issues a country's money and manages its supply.",
+     "HD-04": "/ə ˈsɛntrəl bæŋk ˈɪʃuz ə ˈkəntriz ˈməni ənd ˈmænɪʤɪz ɪts səˈplaɪ/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Lạm phát nghĩa là giá cả tăng và đồng tiền mua được ít hơn theo thời gian.",
+     "HD-03": "Inflation means that prices rise and money buys less over time.",
+     "HD-04": "/ˌɪnˈfleɪʃən minz ðət ˈpraɪsɪz raɪz ənd ˈməni baɪz lɛs ˈoʊvər taɪm/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Tỷ giá hối đoái cho biết một đồng tiền đáng giá bao nhiêu so với đồng tiền khác.",
+     "HD-03": "An exchange rate shows how much one currency is worth in another.",
+     "HD-04": "/ən ɪksˈʧeɪnʤ reɪt ʃoʊz haʊ məʧ wən ˈkərənsi ɪz wərθ ɪn əˈnəðər/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Ở nhiều nước, phần lớn tiền tồn tại dưới dạng số dư trong ngân hàng, không phải tiền mặt.",
+     "HD-03": "In many countries, most money exists as bank balances rather than cash.",
+     "HD-04": "/ɪn ˈmɛni ˈkəntriz, moʊst ˈməni ɪgˈzɪsts ɛz bæŋk ˈbælənsɪz ˈrəðər ðən kæʃ/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Ngân hàng giữ tiền an toàn cho mọi người và cho người khác vay một phần.",
+     "HD-03": "Banks keep people's money safe and lend some of it to others.",
+     "HD-04": "/bæŋks kip ˈpipəlz ˈməni seɪf ənd lɛnd səm əv ɪt tɪ ˈəðərz/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Tiền lãi là cái giá phải trả khi vay tiền.",
+     "HD-03": "Interest is the price paid for borrowing money.",
+     "HD-04": "/ˈɪntəˌrɛst ɪz ðə praɪs peɪd fər ˈbɑroʊɪŋ ˈməni/"
+    }
+   ],
+   "IPA": []
+  },
+  "charactor": [
+   {
+    "type": "A1",
+    "fsp": "Tiền được dùng để trao đổi hàng hoá và dịch vụ.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Xuân Vĩnh",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Money is used to exchange goods and services."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Tiền được dùng để trao đổi hàng hoá và dịch vụ.",
+      "id": "C1000_04-1-01"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Trao đổi hàng hoá trực tiếp mà không dùng tiền gọi là hàng đổi hàng.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Thục Đoan",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Trading goods directly without using money is called barter."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Trao đổi hàng hoá trực tiếp mà không dùng tiền gọi là hàng đổi hàng.",
+      "id": "C1000_04-1-02"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Các xã hội xưa dùng vỏ sò, muối và kim loại làm tiền.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Ngọc Huyền",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Early societies used shells, salt and metals as money."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Các xã hội xưa dùng vỏ sò, muối và kim loại làm tiền.",
+      "id": "C1000_04-1-03"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Người Trung Quốc là những người đầu tiên dùng tiền giấy.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Đức Trí",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "The Chinese were the first to use paper money."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Người Trung Quốc là những người đầu tiên dùng tiền giấy.",
+      "id": "C1000_04-1-04"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Ngân hàng trung ương phát hành tiền của một quốc gia và quản lý lượng tiền.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Thanh Bình",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "A central bank issues a country's money and manages its supply."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Ngân hàng trung ương phát hành tiền của một quốc gia và quản lý lượng tiền.",
+      "id": "C1000_04-1-05"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Lạm phát nghĩa là giá cả tăng và đồng tiền mua được ít hơn theo thời gian.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Mỹ Duyên",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Inflation means that prices rise and money buys less over time."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Lạm phát nghĩa là giá cả tăng và đồng tiền mua được ít hơn theo thời gian.",
+      "id": "C1000_04-1-06"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Tỷ giá hối đoái cho biết một đồng tiền đáng giá bao nhiêu so với đồng tiền khác.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Ngọc Linh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "An exchange rate shows how much one currency is worth in another."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Tỷ giá hối đoái cho biết một đồng tiền đáng giá bao nhiêu so với đồng tiền khác.",
+      "id": "C1000_04-1-07"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Ở nhiều nước, phần lớn tiền tồn tại dưới dạng số dư trong ngân hàng, không phải tiền mặt.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Adam",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "In many countries, most money exists as bank balances rather than cash."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Ở nhiều nước, phần lớn tiền tồn tại dưới dạng số dư trong ngân hàng, không phải tiền mặt.",
+      "id": "C1000_04-1-08"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Ngân hàng giữ tiền an toàn cho mọi người và cho người khác vay một phần.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Quốc Tuấn",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Banks keep people's money safe and lend some of it to others."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Ngân hàng giữ tiền an toàn cho mọi người và cho người khác vay một phần.",
+      "id": "C1000_04-1-09"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Tiền lãi là cái giá phải trả khi vay tiền.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Kim Thanh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Interest is the price paid for borrowing money."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Tiền lãi là cái giá phải trả khi vay tiền.",
+      "id": "C1000_04-1-10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c1000-04-2",
+  "ListenList": [],
+  "typeSets": [
+   "A1"
+  ],
+  "SEO": {
+   "seo": {
+    "metaTitle": "Bảng 2 · Lập ngân sách và chi tiêu",
+    "metaDescription": "1000 câu: nghe tiếng Việt, nói tiếng Anh",
+    "keywords": [
+     "1000 câu tiếng Anh"
+    ]
+   }
+  },
+  "HDTB": {
+   "IF": {
+    "IFname": "Bảng 2 · Lập ngân sách và chi tiêu",
+    "IFdes": "Bài 4 · Tiền bạc & tài chính cá nhân",
+    "IF-audiocode": "C1000_04-2"
+   },
+   "HD": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 2 · Lập ngân sách và chi tiêu",
+     "HD-03": "Bài 4 · Tiền bạc & tài chính cá nhân",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Ngân sách là kế hoạch chi tiêu thu nhập của bạn.",
+     "HD-03": "A budget is a plan for how to spend your income.",
+     "HD-04": "/ə ˈbəʤɪt ɪz ə plæn fər haʊ tɪ spɛnd jʊr ˈɪnˌkəm/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Ghi lại mọi khoản chi cho thấy tiền của bạn thực sự đi đâu.",
+     "HD-03": "Tracking every expense shows where your money really goes.",
+     "HD-04": "/ˈtrækɪŋ ˈɛvəri ɪkˈspɛns ʃoʊz wɛr jʊr ˈməni ˈrɪli goʊz/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Chi tiêu ít hơn số tiền kiếm được là nền tảng của tài chính lành mạnh.",
+     "HD-03": "Spending less than you earn is the basis of good finances.",
+     "HD-04": "/ˈspɛndɪŋ lɛs ðən ju ərn ɪz ðə ˈbeɪsɪs əv gʊd ˈfaɪˌnænsɪz/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Nhu cầu là những thứ ta bắt buộc phải có, còn mong muốn là những thứ thêm vào.",
+     "HD-03": "Needs are things we must have, while wants are extras.",
+     "HD-04": "/nidz ər θɪŋz wi məst hæv, waɪl wɔnts ər ˈɛkstrəz/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Những khoản mua nhỏ hằng ngày có thể cộng lại thành số tiền lớn mỗi năm.",
+     "HD-03": "Small daily purchases can add up to a large amount each year.",
+     "HD-04": "/smɔl ˈdeɪli ˈpərʧəsɪz kən æd əp tɪ ə lɑrʤ əˈmaʊnt iʧ jɪr/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "So sánh giá trước khi mua có thể tiết kiệm được nhiều tiền.",
+     "HD-03": "Comparing prices before buying can save a lot of money.",
+     "HD-04": "/kəmˈpɛrɪŋ ˈpraɪsɪz ˌbiˈfɔr baɪɪŋ kən seɪv ə lɔt əv ˈməni/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Chờ một ngày trước khi mua món đồ lớn giúp tránh mua sắm bốc đồng.",
+     "HD-03": "Waiting a day before a big purchase helps avoid impulse buying.",
+     "HD-04": "/ˈweɪtɪŋ ə deɪ ˌbiˈfɔr ə bɪg ˈpərʧəs hɛlps əˈvɔɪd ˌɪmˈpəls baɪɪŋ/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Đi mua sắm có danh sách giúp tránh mua những thứ không cần.",
+     "HD-03": "Shopping with a list helps people avoid buying things they do not need.",
+     "HD-04": "/ˈʃɑpɪŋ wɪθ ə lɪst hɛlps ˈpipəl əˈvɔɪd baɪɪŋ θɪŋz ðeɪ du nɑt nid/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Nấu ăn ở nhà thường tốn ít tiền hơn ăn ngoài.",
+     "HD-03": "Cooking at home usually costs less than eating out.",
+     "HD-04": "/ˈkʊkɪŋ æt hoʊm ˈjuʒəwəli kɔsts lɛs ðən ˈitɪŋ aʊt/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Quảng cáo được tạo ra để khiến người ta muốn mua nhiều hơn.",
+     "HD-03": "Advertising is designed to make people want to buy more.",
+     "HD-04": "/ˈædvərˌtaɪzɪŋ ɪz dɪˈzaɪnd tɪ meɪk ˈpipəl wɔnt tɪ baɪ mɔr/"
+    }
+   ],
+   "TB": [],
+   "TV": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 2 · Lập ngân sách và chi tiêu",
+     "HD-03": "Bài 4 · Tiền bạc & tài chính cá nhân",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Ngân sách là kế hoạch chi tiêu thu nhập của bạn.",
+     "HD-03": "A budget is a plan for how to spend your income.",
+     "HD-04": "/ə ˈbəʤɪt ɪz ə plæn fər haʊ tɪ spɛnd jʊr ˈɪnˌkəm/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Ghi lại mọi khoản chi cho thấy tiền của bạn thực sự đi đâu.",
+     "HD-03": "Tracking every expense shows where your money really goes.",
+     "HD-04": "/ˈtrækɪŋ ˈɛvəri ɪkˈspɛns ʃoʊz wɛr jʊr ˈməni ˈrɪli goʊz/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Chi tiêu ít hơn số tiền kiếm được là nền tảng của tài chính lành mạnh.",
+     "HD-03": "Spending less than you earn is the basis of good finances.",
+     "HD-04": "/ˈspɛndɪŋ lɛs ðən ju ərn ɪz ðə ˈbeɪsɪs əv gʊd ˈfaɪˌnænsɪz/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Nhu cầu là những thứ ta bắt buộc phải có, còn mong muốn là những thứ thêm vào.",
+     "HD-03": "Needs are things we must have, while wants are extras.",
+     "HD-04": "/nidz ər θɪŋz wi məst hæv, waɪl wɔnts ər ˈɛkstrəz/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Những khoản mua nhỏ hằng ngày có thể cộng lại thành số tiền lớn mỗi năm.",
+     "HD-03": "Small daily purchases can add up to a large amount each year.",
+     "HD-04": "/smɔl ˈdeɪli ˈpərʧəsɪz kən æd əp tɪ ə lɑrʤ əˈmaʊnt iʧ jɪr/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "So sánh giá trước khi mua có thể tiết kiệm được nhiều tiền.",
+     "HD-03": "Comparing prices before buying can save a lot of money.",
+     "HD-04": "/kəmˈpɛrɪŋ ˈpraɪsɪz ˌbiˈfɔr baɪɪŋ kən seɪv ə lɔt əv ˈməni/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Chờ một ngày trước khi mua món đồ lớn giúp tránh mua sắm bốc đồng.",
+     "HD-03": "Waiting a day before a big purchase helps avoid impulse buying.",
+     "HD-04": "/ˈweɪtɪŋ ə deɪ ˌbiˈfɔr ə bɪg ˈpərʧəs hɛlps əˈvɔɪd ˌɪmˈpəls baɪɪŋ/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Đi mua sắm có danh sách giúp tránh mua những thứ không cần.",
+     "HD-03": "Shopping with a list helps people avoid buying things they do not need.",
+     "HD-04": "/ˈʃɑpɪŋ wɪθ ə lɪst hɛlps ˈpipəl əˈvɔɪd baɪɪŋ θɪŋz ðeɪ du nɑt nid/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Nấu ăn ở nhà thường tốn ít tiền hơn ăn ngoài.",
+     "HD-03": "Cooking at home usually costs less than eating out.",
+     "HD-04": "/ˈkʊkɪŋ æt hoʊm ˈjuʒəwəli kɔsts lɛs ðən ˈitɪŋ aʊt/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Quảng cáo được tạo ra để khiến người ta muốn mua nhiều hơn.",
+     "HD-03": "Advertising is designed to make people want to buy more.",
+     "HD-04": "/ˈædvərˌtaɪzɪŋ ɪz dɪˈzaɪnd tɪ meɪk ˈpipəl wɔnt tɪ baɪ mɔr/"
+    }
+   ],
+   "IPA": []
+  },
+  "charactor": [
+   {
+    "type": "A1",
+    "fsp": "Ngân sách là kế hoạch chi tiêu thu nhập của bạn.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Đoan Trang",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "A budget is a plan for how to spend your income."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Ngân sách là kế hoạch chi tiêu thu nhập của bạn.",
+      "id": "C1000_04-2-01"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Ghi lại mọi khoản chi cho thấy tiền của bạn thực sự đi đâu.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Minh Triết",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Tracking every expense shows where your money really goes."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Ghi lại mọi khoản chi cho thấy tiền của bạn thực sự đi đâu.",
+      "id": "C1000_04-2-02"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Chi tiêu ít hơn số tiền kiếm được là nền tảng của tài chính lành mạnh.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Thiện Minh",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Spending less than you earn is the basis of good finances."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Chi tiêu ít hơn số tiền kiếm được là nền tảng của tài chính lành mạnh.",
+      "id": "C1000_04-2-03"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Nhu cầu là những thứ ta bắt buộc phải có, còn mong muốn là những thứ thêm vào.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Thùy Dung",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Needs are things we must have, while wants are extras."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Nhu cầu là những thứ ta bắt buộc phải có, còn mong muốn là những thứ thêm vào.",
+      "id": "C1000_04-2-04"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Những khoản mua nhỏ hằng ngày có thể cộng lại thành số tiền lớn mỗi năm.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Quỳnh Anh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Small daily purchases can add up to a large amount each year."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Những khoản mua nhỏ hằng ngày có thể cộng lại thành số tiền lớn mỗi năm.",
+      "id": "C1000_04-2-05"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "So sánh giá trước khi mua có thể tiết kiệm được nhiều tiền.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Thái Sơn",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Comparing prices before buying can save a lot of money."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "So sánh giá trước khi mua có thể tiết kiệm được nhiều tiền.",
+      "id": "C1000_04-2-06"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Chờ một ngày trước khi mua món đồ lớn giúp tránh mua sắm bốc đồng.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Hải Đăng",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Waiting a day before a big purchase helps avoid impulse buying."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Chờ một ngày trước khi mua món đồ lớn giúp tránh mua sắm bốc đồng.",
+      "id": "C1000_04-2-07"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Đi mua sắm có danh sách giúp tránh mua những thứ không cần.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Thục Đoan",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Shopping with a list helps people avoid buying things they do not need."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Đi mua sắm có danh sách giúp tránh mua những thứ không cần.",
+      "id": "C1000_04-2-08"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Nấu ăn ở nhà thường tốn ít tiền hơn ăn ngoài.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Trúc Ly",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Cooking at home usually costs less than eating out."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Nấu ăn ở nhà thường tốn ít tiền hơn ăn ngoài.",
+      "id": "C1000_04-2-09"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Quảng cáo được tạo ra để khiến người ta muốn mua nhiều hơn.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Đức Trí",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Advertising is designed to make people want to buy more."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Quảng cáo được tạo ra để khiến người ta muốn mua nhiều hơn.",
+      "id": "C1000_04-2-10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c1000-04-3",
+  "ListenList": [],
+  "typeSets": [
+   "A1"
+  ],
+  "SEO": {
+   "seo": {
+    "metaTitle": "Bảng 3 · Tiết kiệm",
+    "metaDescription": "1000 câu: nghe tiếng Việt, nói tiếng Anh",
+    "keywords": [
+     "1000 câu tiếng Anh"
+    ]
+   }
+  },
+  "HDTB": {
+   "IF": {
+    "IFname": "Bảng 3 · Tiết kiệm",
+    "IFdes": "Bài 4 · Tiền bạc & tài chính cá nhân",
+    "IF-audiocode": "C1000_04-3"
+   },
+   "HD": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 3 · Tiết kiệm",
+     "HD-03": "Bài 4 · Tiền bạc & tài chính cá nhân",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Để dành một phần mỗi kỳ lương giúp tích luỹ tài sản theo thời gian.",
+     "HD-03": "Saving a part of every paycheck builds wealth over time.",
+     "HD-04": "/ˈseɪvɪŋ ə pɑrt əv ˈɛvəri ˈpeɪˌʧɛk bɪldz wɛlθ ˈoʊvər taɪm/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Nhiều chuyên gia khuyên nên tiết kiệm ít nhất mười phần trăm thu nhập.",
+     "HD-03": "Many experts suggest saving at least ten percent of your income.",
+     "HD-04": "/ˈmɛni ˈɛkspərts səˈʤɛst ˈseɪvɪŋ æt list tɛn pərˈsɛnt əv jʊr ˈɪnˌkəm/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Quỹ khẩn cấp nên đủ chi tiêu từ ba đến sáu tháng.",
+     "HD-03": "An emergency fund should cover three to six months of expenses.",
+     "HD-04": "/ən ˈimərʤənsi fənd ʃʊd ˈkəvər θri tɪ sɪks mənθs əv ɪkˈspɛnsɪz/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Trả cho mình trước nghĩa là để dành tiền trước khi chi tiêu bất cứ thứ gì.",
+     "HD-03": "Paying yourself first means saving before you spend anything else.",
+     "HD-04": "/peɪɪŋ ˈjɔrsɛlf fərst minz ˈseɪvɪŋ ˌbiˈfɔr ju spɛnd ˈɛniˌθɪŋ ɛls/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Chuyển tiền tự động vào tài khoản tiết kiệm giúp việc để dành dễ hơn nhiều.",
+     "HD-03": "Automatic transfers to a savings account make saving much easier.",
+     "HD-04": "/ˌɔtəˈmætɪk ˈtrænsfərz tɪ ə ˈseɪvɪŋz əˈkaʊnt meɪk ˈseɪvɪŋ məʧ ˈiziər/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Lãi kép nghĩa là bạn còn được nhận lãi trên cả tiền lãi.",
+     "HD-03": "Compound interest means you earn interest on your interest too.",
+     "HD-04": "/ˈkɑmpaʊnd ˈɪntəˌrɛst minz ju ərn ˈɪntəˌrɛst ɔn jʊr ˈɪntəˌrɛst tu/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Bắt đầu tiết kiệm sớm cho đồng tiền nhiều thời gian hơn để sinh sôi.",
+     "HD-03": "Starting to save early gives your money more time to grow.",
+     "HD-04": "/ˈstɑrtɪŋ tɪ seɪv ˈərli gɪvz jʊr ˈməni mɔr taɪm tɪ groʊ/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Mục tiêu tiết kiệm rõ ràng giúp dễ duy trì động lực hơn.",
+     "HD-03": "Clear saving goals make it easier to stay motivated.",
+     "HD-04": "/klɪr ˈseɪvɪŋ goʊlz meɪk ɪt ˈiziər tɪ steɪ ˈmoʊtəˌveɪtəd/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Giữ nhiều tiền mặt ở nhà là rủi ro.",
+     "HD-03": "Keeping large amounts of cash at home is risky.",
+     "HD-04": "/ˈkipɪŋ lɑrʤ əˈmaʊnts əv kæʃ æt hoʊm ɪz ˈrɪski/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Việc tiết kiệm cho tuổi nghỉ hưu nên bắt đầu từ rất lâu trước khi ngừng làm việc.",
+     "HD-03": "Saving for retirement should begin long before you stop working.",
+     "HD-04": "/ˈseɪvɪŋ fər rɪˈtaɪərmənt ʃʊd bɪˈgɪn lɔŋ ˌbiˈfɔr ju stɑp ˈwərkɪŋ/"
+    }
+   ],
+   "TB": [],
+   "TV": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 3 · Tiết kiệm",
+     "HD-03": "Bài 4 · Tiền bạc & tài chính cá nhân",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Để dành một phần mỗi kỳ lương giúp tích luỹ tài sản theo thời gian.",
+     "HD-03": "Saving a part of every paycheck builds wealth over time.",
+     "HD-04": "/ˈseɪvɪŋ ə pɑrt əv ˈɛvəri ˈpeɪˌʧɛk bɪldz wɛlθ ˈoʊvər taɪm/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Nhiều chuyên gia khuyên nên tiết kiệm ít nhất mười phần trăm thu nhập.",
+     "HD-03": "Many experts suggest saving at least ten percent of your income.",
+     "HD-04": "/ˈmɛni ˈɛkspərts səˈʤɛst ˈseɪvɪŋ æt list tɛn pərˈsɛnt əv jʊr ˈɪnˌkəm/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Quỹ khẩn cấp nên đủ chi tiêu từ ba đến sáu tháng.",
+     "HD-03": "An emergency fund should cover three to six months of expenses.",
+     "HD-04": "/ən ˈimərʤənsi fənd ʃʊd ˈkəvər θri tɪ sɪks mənθs əv ɪkˈspɛnsɪz/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Trả cho mình trước nghĩa là để dành tiền trước khi chi tiêu bất cứ thứ gì.",
+     "HD-03": "Paying yourself first means saving before you spend anything else.",
+     "HD-04": "/peɪɪŋ ˈjɔrsɛlf fərst minz ˈseɪvɪŋ ˌbiˈfɔr ju spɛnd ˈɛniˌθɪŋ ɛls/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Chuyển tiền tự động vào tài khoản tiết kiệm giúp việc để dành dễ hơn nhiều.",
+     "HD-03": "Automatic transfers to a savings account make saving much easier.",
+     "HD-04": "/ˌɔtəˈmætɪk ˈtrænsfərz tɪ ə ˈseɪvɪŋz əˈkaʊnt meɪk ˈseɪvɪŋ məʧ ˈiziər/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Lãi kép nghĩa là bạn còn được nhận lãi trên cả tiền lãi.",
+     "HD-03": "Compound interest means you earn interest on your interest too.",
+     "HD-04": "/ˈkɑmpaʊnd ˈɪntəˌrɛst minz ju ərn ˈɪntəˌrɛst ɔn jʊr ˈɪntəˌrɛst tu/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Bắt đầu tiết kiệm sớm cho đồng tiền nhiều thời gian hơn để sinh sôi.",
+     "HD-03": "Starting to save early gives your money more time to grow.",
+     "HD-04": "/ˈstɑrtɪŋ tɪ seɪv ˈərli gɪvz jʊr ˈməni mɔr taɪm tɪ groʊ/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Mục tiêu tiết kiệm rõ ràng giúp dễ duy trì động lực hơn.",
+     "HD-03": "Clear saving goals make it easier to stay motivated.",
+     "HD-04": "/klɪr ˈseɪvɪŋ goʊlz meɪk ɪt ˈiziər tɪ steɪ ˈmoʊtəˌveɪtəd/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Giữ nhiều tiền mặt ở nhà là rủi ro.",
+     "HD-03": "Keeping large amounts of cash at home is risky.",
+     "HD-04": "/ˈkipɪŋ lɑrʤ əˈmaʊnts əv kæʃ æt hoʊm ɪz ˈrɪski/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Việc tiết kiệm cho tuổi nghỉ hưu nên bắt đầu từ rất lâu trước khi ngừng làm việc.",
+     "HD-03": "Saving for retirement should begin long before you stop working.",
+     "HD-04": "/ˈseɪvɪŋ fər rɪˈtaɪərmənt ʃʊd bɪˈgɪn lɔŋ ˌbiˈfɔr ju stɑp ˈwərkɪŋ/"
+    }
+   ],
+   "IPA": []
+  },
+  "charactor": [
+   {
+    "type": "A1",
+    "fsp": "Để dành một phần mỗi kỳ lương giúp tích luỹ tài sản theo thời gian.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Thiền Tâm Đức",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Saving a part of every paycheck builds wealth over time."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Để dành một phần mỗi kỳ lương giúp tích luỹ tài sản theo thời gian.",
+      "id": "C1000_04-3-01"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Nhiều chuyên gia khuyên nên tiết kiệm ít nhất mười phần trăm thu nhập.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Mỹ Duyên",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Many experts suggest saving at least ten percent of your income."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Nhiều chuyên gia khuyên nên tiết kiệm ít nhất mười phần trăm thu nhập.",
+      "id": "C1000_04-3-02"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Quỹ khẩn cấp nên đủ chi tiêu từ ba đến sáu tháng.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Mai Anh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "An emergency fund should cover three to six months of expenses."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Quỹ khẩn cấp nên đủ chi tiêu từ ba đến sáu tháng.",
+      "id": "C1000_04-3-03"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Trả cho mình trước nghĩa là để dành tiền trước khi chi tiêu bất cứ thứ gì.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Adam",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Paying yourself first means saving before you spend anything else."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Trả cho mình trước nghĩa là để dành tiền trước khi chi tiêu bất cứ thứ gì.",
+      "id": "C1000_04-3-04"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Chuyển tiền tự động vào tài khoản tiết kiệm giúp việc để dành dễ hơn nhiều.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Minh Đức",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Automatic transfers to a savings account make saving much easier."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Chuyển tiền tự động vào tài khoản tiết kiệm giúp việc để dành dễ hơn nhiều.",
+      "id": "C1000_04-3-05"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Lãi kép nghĩa là bạn còn được nhận lãi trên cả tiền lãi.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Kim Thanh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Compound interest means you earn interest on your interest too."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Lãi kép nghĩa là bạn còn được nhận lãi trên cả tiền lãi.",
+      "id": "C1000_04-3-06"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Bắt đầu tiết kiệm sớm cho đồng tiền nhiều thời gian hơn để sinh sôi.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Ngọc Huyền",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Starting to save early gives your money more time to grow."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Bắt đầu tiết kiệm sớm cho đồng tiền nhiều thời gian hơn để sinh sôi.",
+      "id": "C1000_04-3-07"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Mục tiêu tiết kiệm rõ ràng giúp dễ duy trì động lực hơn.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Minh Triết",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Clear saving goals make it easier to stay motivated."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Mục tiêu tiết kiệm rõ ràng giúp dễ duy trì động lực hơn.",
+      "id": "C1000_04-3-08"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Giữ nhiều tiền mặt ở nhà là rủi ro.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Phạm Tuyên",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Keeping large amounts of cash at home is risky."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Giữ nhiều tiền mặt ở nhà là rủi ro.",
+      "id": "C1000_04-3-09"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Việc tiết kiệm cho tuổi nghỉ hưu nên bắt đầu từ rất lâu trước khi ngừng làm việc.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Thùy Dung",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Saving for retirement should begin long before you stop working."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Việc tiết kiệm cho tuổi nghỉ hưu nên bắt đầu từ rất lâu trước khi ngừng làm việc.",
+      "id": "C1000_04-3-10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c1000-04-4",
+  "ListenList": [],
+  "typeSets": [
+   "A1"
+  ],
+  "SEO": {
+   "seo": {
+    "metaTitle": "Bảng 4 · Vay nợ và tín dụng",
+    "metaDescription": "1000 câu: nghe tiếng Việt, nói tiếng Anh",
+    "keywords": [
+     "1000 câu tiếng Anh"
+    ]
+   }
+  },
+  "HDTB": {
+   "IF": {
+    "IFname": "Bảng 4 · Vay nợ và tín dụng",
+    "IFdes": "Bài 4 · Tiền bạc & tài chính cá nhân",
+    "IF-audiocode": "C1000_04-4"
+   },
+   "HD": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 4 · Vay nợ và tín dụng",
+     "HD-03": "Bài 4 · Tiền bạc & tài chính cá nhân",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Khoản vay phải được trả lại kèm theo lãi.",
+     "HD-03": "A loan must be paid back with interest.",
+     "HD-04": "/ə loʊn məst bi peɪd bæk wɪθ ˈɪntəˌrɛst/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Thẻ tín dụng thường tính lãi rất cao trên số dư chưa trả.",
+     "HD-03": "Credit cards often charge very high interest on unpaid balances.",
+     "HD-04": "/ˈkrɛdɪt kɑrdz ˈɔfən ʧɑrʤ ˈvɛri haɪ ˈɪntəˌrɛst ɔn ənˈpeɪd ˈbælənsɪz/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Trả đủ hoá đơn thẻ tín dụng mỗi tháng giúp tránh bị tính lãi.",
+     "HD-03": "Paying the full credit card bill each month avoids interest.",
+     "HD-04": "/peɪɪŋ ðə fʊl ˈkrɛdɪt kɑrd bɪl iʧ mənθ əˈvɔɪdz ˈɪntəˌrɛst/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Chỉ trả mức tối thiểu khiến bạn mắc nợ lâu hơn nhiều.",
+     "HD-03": "Paying only the minimum keeps you in debt much longer.",
+     "HD-04": "/peɪɪŋ ˈoʊnli ðə ˈmɪnəməm kips ju ɪn dɛt məʧ ˈlɔŋgər/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Thanh toán hoá đơn đúng hạn giúp xây dựng lịch sử tín dụng tốt.",
+     "HD-03": "Paying bills on time helps build a good credit history.",
+     "HD-04": "/peɪɪŋ bɪlz ɔn taɪm hɛlps bɪld ə gʊd ˈkrɛdɪt ˈhɪstəri/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Lịch sử tín dụng tốt giúp vay dễ hơn với lãi suất thấp hơn.",
+     "HD-03": "A good credit history makes it easier to borrow at lower rates.",
+     "HD-04": "/ə gʊd ˈkrɛdɪt ˈhɪstəri meɪks ɪt ˈiziər tɪ ˈbɑˌroʊ æt loʊər reɪts/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Vay tiền để mua những thứ không cần thiết thường là thiếu khôn ngoan.",
+     "HD-03": "Borrowing to buy things you do not need is usually unwise.",
+     "HD-04": "/ˈbɑroʊɪŋ tɪ baɪ θɪŋz ju du nɑt nid ɪz ˈjuʒəwəli ənˈwaɪz/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Trả trước khoản nợ có lãi suất cao nhất giúp tiết kiệm tiền.",
+     "HD-03": "Paying off the debt with the highest interest first saves money.",
+     "HD-04": "/peɪɪŋ ɔf ðə dɛt wɪθ ðə haɪəst ˈɪntəˌrɛst fərst seɪvz ˈməni/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Những khoản vay trông quá dễ dàng thường có chi phí ẩn.",
+     "HD-03": "Loans that seem too easy to get often have hidden costs.",
+     "HD-04": "/loʊnz ðət sim tu ˈizi tɪ gɪt ˈɔfən hæv ˈhɪdən kɔsts/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Đọc kỹ mọi hợp đồng vay trước khi ký là việc khôn ngoan.",
+     "HD-03": "It is wise to read every loan contract carefully before signing.",
+     "HD-04": "/ɪt ɪz waɪz tɪ rɛd ˈɛvəri loʊn ˈkɑnˌtrækt ˈkɛrfəli ˌbiˈfɔr ˈsaɪnɪŋ/"
+    }
+   ],
+   "TB": [],
+   "TV": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 4 · Vay nợ và tín dụng",
+     "HD-03": "Bài 4 · Tiền bạc & tài chính cá nhân",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Khoản vay phải được trả lại kèm theo lãi.",
+     "HD-03": "A loan must be paid back with interest.",
+     "HD-04": "/ə loʊn məst bi peɪd bæk wɪθ ˈɪntəˌrɛst/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Thẻ tín dụng thường tính lãi rất cao trên số dư chưa trả.",
+     "HD-03": "Credit cards often charge very high interest on unpaid balances.",
+     "HD-04": "/ˈkrɛdɪt kɑrdz ˈɔfən ʧɑrʤ ˈvɛri haɪ ˈɪntəˌrɛst ɔn ənˈpeɪd ˈbælənsɪz/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Trả đủ hoá đơn thẻ tín dụng mỗi tháng giúp tránh bị tính lãi.",
+     "HD-03": "Paying the full credit card bill each month avoids interest.",
+     "HD-04": "/peɪɪŋ ðə fʊl ˈkrɛdɪt kɑrd bɪl iʧ mənθ əˈvɔɪdz ˈɪntəˌrɛst/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Chỉ trả mức tối thiểu khiến bạn mắc nợ lâu hơn nhiều.",
+     "HD-03": "Paying only the minimum keeps you in debt much longer.",
+     "HD-04": "/peɪɪŋ ˈoʊnli ðə ˈmɪnəməm kips ju ɪn dɛt məʧ ˈlɔŋgər/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Thanh toán hoá đơn đúng hạn giúp xây dựng lịch sử tín dụng tốt.",
+     "HD-03": "Paying bills on time helps build a good credit history.",
+     "HD-04": "/peɪɪŋ bɪlz ɔn taɪm hɛlps bɪld ə gʊd ˈkrɛdɪt ˈhɪstəri/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Lịch sử tín dụng tốt giúp vay dễ hơn với lãi suất thấp hơn.",
+     "HD-03": "A good credit history makes it easier to borrow at lower rates.",
+     "HD-04": "/ə gʊd ˈkrɛdɪt ˈhɪstəri meɪks ɪt ˈiziər tɪ ˈbɑˌroʊ æt loʊər reɪts/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Vay tiền để mua những thứ không cần thiết thường là thiếu khôn ngoan.",
+     "HD-03": "Borrowing to buy things you do not need is usually unwise.",
+     "HD-04": "/ˈbɑroʊɪŋ tɪ baɪ θɪŋz ju du nɑt nid ɪz ˈjuʒəwəli ənˈwaɪz/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Trả trước khoản nợ có lãi suất cao nhất giúp tiết kiệm tiền.",
+     "HD-03": "Paying off the debt with the highest interest first saves money.",
+     "HD-04": "/peɪɪŋ ɔf ðə dɛt wɪθ ðə haɪəst ˈɪntəˌrɛst fərst seɪvz ˈməni/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Những khoản vay trông quá dễ dàng thường có chi phí ẩn.",
+     "HD-03": "Loans that seem too easy to get often have hidden costs.",
+     "HD-04": "/loʊnz ðət sim tu ˈizi tɪ gɪt ˈɔfən hæv ˈhɪdən kɔsts/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Đọc kỹ mọi hợp đồng vay trước khi ký là việc khôn ngoan.",
+     "HD-03": "It is wise to read every loan contract carefully before signing.",
+     "HD-04": "/ɪt ɪz waɪz tɪ rɛd ˈɛvəri loʊn ˈkɑnˌtrækt ˈkɛrfəli ˌbiˈfɔr ˈsaɪnɪŋ/"
+    }
+   ],
+   "IPA": []
+  },
+  "charactor": [
+   {
+    "type": "A1",
+    "fsp": "Khoản vay phải được trả lại kèm theo lãi.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Ngọc Linh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "A loan must be paid back with interest."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Khoản vay phải được trả lại kèm theo lãi.",
+      "id": "C1000_04-4-01"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Thẻ tín dụng thường tính lãi rất cao trên số dư chưa trả.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Thái Sơn",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Credit cards often charge very high interest on unpaid balances."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Thẻ tín dụng thường tính lãi rất cao trên số dư chưa trả.",
+      "id": "C1000_04-4-02"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Trả đủ hoá đơn thẻ tín dụng mỗi tháng giúp tránh bị tính lãi.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Xuân Vĩnh",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Paying the full credit card bill each month avoids interest."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Trả đủ hoá đơn thẻ tín dụng mỗi tháng giúp tránh bị tính lãi.",
+      "id": "C1000_04-4-03"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Chỉ trả mức tối thiểu khiến bạn mắc nợ lâu hơn nhiều.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Thục Đoan",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Paying only the minimum keeps you in debt much longer."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Chỉ trả mức tối thiểu khiến bạn mắc nợ lâu hơn nhiều.",
+      "id": "C1000_04-4-04"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Thanh toán hoá đơn đúng hạn giúp xây dựng lịch sử tín dụng tốt.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Đoan Trang",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Paying bills on time helps build a good credit history."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Thanh toán hoá đơn đúng hạn giúp xây dựng lịch sử tín dụng tốt.",
+      "id": "C1000_04-4-05"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Lịch sử tín dụng tốt giúp vay dễ hơn với lãi suất thấp hơn.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Đức Trí",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "A good credit history makes it easier to borrow at lower rates."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Lịch sử tín dụng tốt giúp vay dễ hơn với lãi suất thấp hơn.",
+      "id": "C1000_04-4-06"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Vay tiền để mua những thứ không cần thiết thường là thiếu khôn ngoan.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Thanh Bình",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Borrowing to buy things you do not need is usually unwise."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Vay tiền để mua những thứ không cần thiết thường là thiếu khôn ngoan.",
+      "id": "C1000_04-4-07"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Trả trước khoản nợ có lãi suất cao nhất giúp tiết kiệm tiền.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Mỹ Duyên",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Paying off the debt with the highest interest first saves money."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Trả trước khoản nợ có lãi suất cao nhất giúp tiết kiệm tiền.",
+      "id": "C1000_04-4-08"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Những khoản vay trông quá dễ dàng thường có chi phí ẩn.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Quỳnh Anh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Loans that seem too easy to get often have hidden costs."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Những khoản vay trông quá dễ dàng thường có chi phí ẩn.",
+      "id": "C1000_04-4-09"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Đọc kỹ mọi hợp đồng vay trước khi ký là việc khôn ngoan.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Adam",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "It is wise to read every loan contract carefully before signing."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Đọc kỹ mọi hợp đồng vay trước khi ký là việc khôn ngoan.",
+      "id": "C1000_04-4-10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c1000-04-5",
+  "ListenList": [],
+  "typeSets": [
+   "A1"
+  ],
+  "SEO": {
+   "seo": {
+    "metaTitle": "Bảng 5 · Đầu tư và bảo vệ tài sản",
+    "metaDescription": "1000 câu: nghe tiếng Việt, nói tiếng Anh",
+    "keywords": [
+     "1000 câu tiếng Anh"
+    ]
+   }
+  },
+  "HDTB": {
+   "IF": {
+    "IFname": "Bảng 5 · Đầu tư và bảo vệ tài sản",
+    "IFdes": "Bài 4 · Tiền bạc & tài chính cá nhân",
+    "IF-audiocode": "C1000_04-5"
+   },
+   "HD": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 5 · Đầu tư và bảo vệ tài sản",
+     "HD-03": "Bài 4 · Tiền bạc & tài chính cá nhân",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Đầu tư nghĩa là dùng tiền để cố gắng kiếm thêm tiền.",
+     "HD-03": "Investing means using money to try to earn more money.",
+     "HD-04": "/ˌɪnˈvɛstɪŋ minz ˈjuzɪŋ ˈməni tɪ traɪ tɪ ərn mɔr ˈməni/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Lợi nhuận tiềm năng càng cao thường đi kèm rủi ro càng cao.",
+     "HD-03": "Higher possible returns usually come with higher risk.",
+     "HD-04": "/haɪər ˈpɑsəbəl rɪˈtərnz ˈjuʒəwəli kəm wɪθ haɪər rɪsk/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Cổ phiếu là một phần sở hữu nhỏ trong một công ty.",
+     "HD-03": "A share is a small part of ownership in a company.",
+     "HD-04": "/ə ʃɛr ɪz ə smɔl pɑrt əv ˈoʊnərˌʃɪp ɪn ə ˈkəmpəˌni/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Trái phiếu là khoản vay mà nhà đầu tư cho chính phủ hoặc công ty vay.",
+     "HD-03": "A bond is a loan that an investor gives to a government or company.",
+     "HD-04": "/ə bɑnd ɪz ə loʊn ðət ən ˌɪnˈvɛstər gɪvz tɪ ə ˈgəvərnmənt ər ˈkəmpəˌni/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Đa dạng hoá nghĩa là phân bổ tiền vào nhiều khoản đầu tư khác nhau để giảm rủi ro.",
+     "HD-03": "Diversification means spreading money across different investments to lower risk.",
+     "HD-04": "/dɪˌvərsəfəˈkeɪʃən minz ˈsprɛdɪŋ ˈməni əˈkrɔs ˈdɪfərənt ˌɪnˈvɛstmənts tɪ loʊər rɪsk/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Đầu tư dài hạn thường hiệu quả hơn cố đoán thời điểm thị trường.",
+     "HD-03": "Investing for the long term usually beats trying to time the market.",
+     "HD-04": "/ˌɪnˈvɛstɪŋ fər ðə lɔŋ tərm ˈjuʒəwəli bits traɪɪŋ tɪ taɪm ðə ˈmɑrkɪt/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Lời hứa lợi nhuận cao mà không có rủi ro là dấu hiệu lừa đảo.",
+     "HD-03": "Promises of high returns with no risk are a sign of fraud.",
+     "HD-04": "/ˈprɑməsəz əv haɪ rɪˈtərnz wɪθ noʊ rɪsk ər ə saɪn əv frɔd/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Bảo hiểm bảo vệ con người khỏi những tổn thất tài chính lớn, bất ngờ.",
+     "HD-03": "Insurance protects people from large, unexpected financial losses.",
+     "HD-04": "/ˌɪnˈʃʊrəns prəˈtɛkts ˈpipəl frəm lɑrʤ, ˌənɪkˈspɛktɪd ˌfaɪˈnænʃəl ˈlɔsɪz/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Ngân hàng không bao giờ yêu cầu khách hàng cung cấp mật khẩu qua điện thoại hay tin nhắn.",
+     "HD-03": "Banks never ask customers to share their passwords by phone or message.",
+     "HD-04": "/bæŋks ˈnɛvər æsk ˈkəstəmərz tɪ ʃɛr ðɛr ˈpæsˌwərdz baɪ foʊn ər ˈmɛsɪʤ/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Hiểu biết về tiền bạc từ sớm giúp con người lựa chọn khôn ngoan hơn suốt đời.",
+     "HD-03": "Learning about money early helps people make wiser choices throughout life.",
+     "HD-04": "/ˈlərnɪŋ əˈbaʊt ˈməni ˈərli hɛlps ˈpipəl meɪk ˈwaɪzər ˈʧɔɪsɪz θruaʊt laɪf/"
+    }
+   ],
+   "TB": [],
+   "TV": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 5 · Đầu tư và bảo vệ tài sản",
+     "HD-03": "Bài 4 · Tiền bạc & tài chính cá nhân",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Đầu tư nghĩa là dùng tiền để cố gắng kiếm thêm tiền.",
+     "HD-03": "Investing means using money to try to earn more money.",
+     "HD-04": "/ˌɪnˈvɛstɪŋ minz ˈjuzɪŋ ˈməni tɪ traɪ tɪ ərn mɔr ˈməni/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Lợi nhuận tiềm năng càng cao thường đi kèm rủi ro càng cao.",
+     "HD-03": "Higher possible returns usually come with higher risk.",
+     "HD-04": "/haɪər ˈpɑsəbəl rɪˈtərnz ˈjuʒəwəli kəm wɪθ haɪər rɪsk/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Cổ phiếu là một phần sở hữu nhỏ trong một công ty.",
+     "HD-03": "A share is a small part of ownership in a company.",
+     "HD-04": "/ə ʃɛr ɪz ə smɔl pɑrt əv ˈoʊnərˌʃɪp ɪn ə ˈkəmpəˌni/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Trái phiếu là khoản vay mà nhà đầu tư cho chính phủ hoặc công ty vay.",
+     "HD-03": "A bond is a loan that an investor gives to a government or company.",
+     "HD-04": "/ə bɑnd ɪz ə loʊn ðət ən ˌɪnˈvɛstər gɪvz tɪ ə ˈgəvərnmənt ər ˈkəmpəˌni/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Đa dạng hoá nghĩa là phân bổ tiền vào nhiều khoản đầu tư khác nhau để giảm rủi ro.",
+     "HD-03": "Diversification means spreading money across different investments to lower risk.",
+     "HD-04": "/dɪˌvərsəfəˈkeɪʃən minz ˈsprɛdɪŋ ˈməni əˈkrɔs ˈdɪfərənt ˌɪnˈvɛstmənts tɪ loʊər rɪsk/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Đầu tư dài hạn thường hiệu quả hơn cố đoán thời điểm thị trường.",
+     "HD-03": "Investing for the long term usually beats trying to time the market.",
+     "HD-04": "/ˌɪnˈvɛstɪŋ fər ðə lɔŋ tərm ˈjuʒəwəli bits traɪɪŋ tɪ taɪm ðə ˈmɑrkɪt/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Lời hứa lợi nhuận cao mà không có rủi ro là dấu hiệu lừa đảo.",
+     "HD-03": "Promises of high returns with no risk are a sign of fraud.",
+     "HD-04": "/ˈprɑməsəz əv haɪ rɪˈtərnz wɪθ noʊ rɪsk ər ə saɪn əv frɔd/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Bảo hiểm bảo vệ con người khỏi những tổn thất tài chính lớn, bất ngờ.",
+     "HD-03": "Insurance protects people from large, unexpected financial losses.",
+     "HD-04": "/ˌɪnˈʃʊrəns prəˈtɛkts ˈpipəl frəm lɑrʤ, ˌənɪkˈspɛktɪd ˌfaɪˈnænʃəl ˈlɔsɪz/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Ngân hàng không bao giờ yêu cầu khách hàng cung cấp mật khẩu qua điện thoại hay tin nhắn.",
+     "HD-03": "Banks never ask customers to share their passwords by phone or message.",
+     "HD-04": "/bæŋks ˈnɛvər æsk ˈkəstəmərz tɪ ʃɛr ðɛr ˈpæsˌwərdz baɪ foʊn ər ˈmɛsɪʤ/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Hiểu biết về tiền bạc từ sớm giúp con người lựa chọn khôn ngoan hơn suốt đời.",
+     "HD-03": "Learning about money early helps people make wiser choices throughout life.",
+     "HD-04": "/ˈlərnɪŋ əˈbaʊt ˈməni ˈərli hɛlps ˈpipəl meɪk ˈwaɪzər ˈʧɔɪsɪz θruaʊt laɪf/"
+    }
+   ],
+   "IPA": []
+  },
+  "charactor": [
+   {
+    "type": "A1",
+    "fsp": "Đầu tư nghĩa là dùng tiền để cố gắng kiếm thêm tiền.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Quốc Tuấn",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Investing means using money to try to earn more money."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Đầu tư nghĩa là dùng tiền để cố gắng kiếm thêm tiền.",
+      "id": "C1000_04-5-01"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Lợi nhuận tiềm năng càng cao thường đi kèm rủi ro càng cao.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Kim Thanh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Higher possible returns usually come with higher risk."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Lợi nhuận tiềm năng càng cao thường đi kèm rủi ro càng cao.",
+      "id": "C1000_04-5-02"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Cổ phiếu là một phần sở hữu nhỏ trong một công ty.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Trúc Ly",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "A share is a small part of ownership in a company."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Cổ phiếu là một phần sở hữu nhỏ trong một công ty.",
+      "id": "C1000_04-5-03"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Trái phiếu là khoản vay mà nhà đầu tư cho chính phủ hoặc công ty vay.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Minh Triết",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "A bond is a loan that an investor gives to a government or company."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Trái phiếu là khoản vay mà nhà đầu tư cho chính phủ hoặc công ty vay.",
+      "id": "C1000_04-5-04"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Đa dạng hoá nghĩa là phân bổ tiền vào nhiều khoản đầu tư khác nhau để giảm rủi ro.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Thiện Minh",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Diversification means spreading money across different investments to lower risk."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Đa dạng hoá nghĩa là phân bổ tiền vào nhiều khoản đầu tư khác nhau để giảm rủi ro.",
+      "id": "C1000_04-5-05"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Đầu tư dài hạn thường hiệu quả hơn cố đoán thời điểm thị trường.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Thùy Dung",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Investing for the long term usually beats trying to time the market."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Đầu tư dài hạn thường hiệu quả hơn cố đoán thời điểm thị trường.",
+      "id": "C1000_04-5-06"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Lời hứa lợi nhuận cao mà không có rủi ro là dấu hiệu lừa đảo.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Mai Anh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Promises of high returns with no risk are a sign of fraud."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Lời hứa lợi nhuận cao mà không có rủi ro là dấu hiệu lừa đảo.",
+      "id": "C1000_04-5-07"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Bảo hiểm bảo vệ con người khỏi những tổn thất tài chính lớn, bất ngờ.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Thái Sơn",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Insurance protects people from large, unexpected financial losses."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Bảo hiểm bảo vệ con người khỏi những tổn thất tài chính lớn, bất ngờ.",
+      "id": "C1000_04-5-08"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Ngân hàng không bao giờ yêu cầu khách hàng cung cấp mật khẩu qua điện thoại hay tin nhắn.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Hải Đăng",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Banks never ask customers to share their passwords by phone or message."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Ngân hàng không bao giờ yêu cầu khách hàng cung cấp mật khẩu qua điện thoại hay tin nhắn.",
+      "id": "C1000_04-5-09"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Hiểu biết về tiền bạc từ sớm giúp con người lựa chọn khôn ngoan hơn suốt đời.",
+    "img": "/ren-luyen/svg/c1000-04.svg",
+    "name": "Thục Đoan",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Learning about money early helps people make wiser choices throughout life."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Hiểu biết về tiền bạc từ sớm giúp con người lựa chọn khôn ngoan hơn suốt đời.",
+      "id": "C1000_04-5-10"
+     }
+    ]
+   }
+  ]
+ }
+]

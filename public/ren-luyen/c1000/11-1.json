@@ -1,0 +1,69 @@
+{
+ "id": "11-1",
+ "ten": "Bài 11 · Bảng 1 · Hệ Mặt Trời",
+ "tenEn": "The Solar System",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "dong": [
+  {
+   "vi": "Hệ Mặt Trời có tám hành tinh quay quanh Mặt Trời.",
+   "en": "The Solar System has eight planets that orbit the Sun.",
+   "ipa": "/ðə ˈsoʊlər ˈsɪstəm həz eɪt ˈplænəts ðət ˈɔrbət ðə sən/",
+   "am": "/audio/C1000/C1000_11-1-01.mp3"
+  },
+  {
+   "vi": "Sao Thủy là hành tinh gần Mặt Trời nhất.",
+   "en": "Mercury is the closest planet to the Sun.",
+   "ipa": "/ˈmərkjəri ɪz ðə ˈkloʊsəst ˈplænət tɪ ðə sən/",
+   "am": "/audio/C1000/C1000_11-1-02.mp3"
+  },
+  {
+   "vi": "Sao Kim là hành tinh nóng nhất vì bầu khí quyển dày giữ nhiệt.",
+   "en": "Venus is the hottest planet because its thick atmosphere traps heat.",
+   "ipa": "/ˈvinəs ɪz ðə ˈhɑtəst ˈplænət bɪˈkəz ɪts θɪk ˈætməsˌfɪr træps hit/",
+   "am": "/audio/C1000/C1000_11-1-03.mp3"
+  },
+  {
+   "vi": "Sao Hỏa trông màu đỏ vì bề mặt của nó phủ đầy bụi gỉ sắt.",
+   "en": "Mars looks red because its surface is covered with rusty dust.",
+   "ipa": "/mɑrz lʊks rɛd bɪˈkəz ɪts ˈsərfəs ɪz ˈkəvərd wɪθ ˈrəsti dəst/",
+   "am": "/audio/C1000/C1000_11-1-04.mp3"
+  },
+  {
+   "vi": "Sao Mộc là hành tinh lớn nhất trong Hệ Mặt Trời.",
+   "en": "Jupiter is the largest planet in the Solar System.",
+   "ipa": "/ˈʤupɪtər ɪz ðə ˈlɑrʤəst ˈplænət ɪn ðə ˈsoʊlər ˈsɪstəm/",
+   "am": "/audio/C1000/C1000_11-1-05.mp3"
+  },
+  {
+   "vi": "Vành đai đẹp của Sao Thổ chủ yếu được tạo từ những mảnh băng.",
+   "en": "Saturn's beautiful rings are made mostly of pieces of ice.",
+   "ipa": "/ˈsætərnz ˈbjutəfəl rɪŋz ər meɪd ˈmoʊstli əv ˈpisɪz əv aɪs/",
+   "am": "/audio/C1000/C1000_11-1-06.mp3"
+  },
+  {
+   "vi": "Sao Thiên Vương quay nằm nghiêng, không giống các hành tinh khác.",
+   "en": "Uranus spins on its side, unlike the other planets.",
+   "ipa": "/ˈjərənəs spɪnz ɔn ɪts saɪd, ənˈlaɪk ðə ˈəðər ˈplænəts/",
+   "am": "/audio/C1000/C1000_11-1-07.mp3"
+  },
+  {
+   "vi": "Sao Hải Vương là hành tinh xa Mặt Trời nhất.",
+   "en": "Neptune is the farthest planet from the Sun.",
+   "ipa": "/ˈnɛptun ɪz ðə ˈfɑrðəst ˈplænət frəm ðə sən/",
+   "am": "/audio/C1000/C1000_11-1-08.mp3"
+  },
+  {
+   "vi": "Sao Diêm Vương nay được gọi là hành tinh lùn, không phải hành tinh thực thụ.",
+   "en": "Pluto is now called a dwarf planet, not a full planet.",
+   "ipa": "/ˈplutoʊ ɪz naʊ kɔld ə dwɔrf ˈplænət, nɑt ə fʊl ˈplænət/",
+   "am": "/audio/C1000/C1000_11-1-09.mp3"
+  },
+  {
+   "vi": "Vành đai tiểu hành tinh nằm giữa quỹ đạo của Sao Hỏa và Sao Mộc.",
+   "en": "The asteroid belt lies between the orbits of Mars and Jupiter.",
+   "ipa": "/ðə ˈæstərˌɔɪd bɛlt laɪz bɪtˈwin ðə ˈɔrbəts əv mɑrz ənd ˈʤupɪtər/",
+   "am": "/audio/C1000/C1000_11-1-10.mp3"
+  }
+ ]
+}

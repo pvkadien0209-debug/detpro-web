@@ -1,0 +1,386 @@
+{
+ "id": "18",
+ "ten": "Bài 18 · Kinh doanh & kinh tế",
+ "tenEn": "Business and Economics",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "bang": [
+  {
+   "id": "18-1",
+   "so": 1,
+   "ten": "Khái niệm kinh tế cơ bản"
+  },
+  {
+   "id": "18-2",
+   "so": 2,
+   "ten": "Tiền & ngân hàng"
+  },
+  {
+   "id": "18-3",
+   "so": 3,
+   "ten": "Khởi nghiệp & điều hành doanh nghiệp"
+  },
+  {
+   "id": "18-4",
+   "so": 4,
+   "ten": "Tiếp thị & khách hàng"
+  },
+  {
+   "id": "18-5",
+   "so": 5,
+   "ten": "Tài chính cá nhân"
+  }
+ ],
+ "dong": [
+  {
+   "vi": "Kinh tế học nghiên cứu cách con người sử dụng nguồn lực khan hiếm.",
+   "en": "Economics studies how people use limited resources.",
+   "ipa": "/ˌɛkəˈnɑmɪks ˈstədiz haʊ ˈpipəl juz ˈlɪmɪtɪd ˈrisɔrsɪz/",
+   "am": "/audio/C1000/C1000_18-1-01.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Khi cầu tăng mà cung không đổi, giá thường tăng lên.",
+   "en": "When demand rises and supply stays the same, prices usually go up.",
+   "ipa": "/wɪn dɪˈmænd ˈraɪzɪz ənd səˈplaɪ steɪz ðə seɪm, ˈpraɪsɪz ˈjuʒəwəli goʊ əp/",
+   "am": "/audio/C1000/C1000_18-1-02.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Khi cung lớn hơn cầu, giá thường giảm xuống.",
+   "en": "When supply is greater than demand, prices usually fall.",
+   "ipa": "/wɪn səˈplaɪ ɪz ˈgreɪtər ðən dɪˈmænd, ˈpraɪsɪz ˈjuʒəwəli fɔl/",
+   "am": "/audio/C1000/C1000_18-1-03.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Lạm phát là khi mức giá chung tăng lên theo thời gian.",
+   "en": "Inflation is when the general level of prices rises over time.",
+   "ipa": "/ˌɪnˈfleɪʃən ɪz wɪn ðə ˈʤɛnərəl ˈlɛvəl əv ˈpraɪsɪz ˈraɪzɪz ˈoʊvər taɪm/",
+   "am": "/audio/C1000/C1000_18-1-04.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Lạm phát cao làm giảm sức mua của đồng tiền.",
+   "en": "High inflation reduces the buying power of money.",
+   "ipa": "/haɪ ˌɪnˈfleɪʃən rɪˈdusɪz ðə baɪɪŋ paʊər əv ˈməni/",
+   "am": "/audio/C1000/C1000_18-1-05.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Tổng sản phẩm quốc nội đo giá trị hàng hoá và dịch vụ của một nước.",
+   "en": "Gross domestic product measures the value of a country's goods and services.",
+   "ipa": "/groʊs dəˈmɛstɪk ˈprɑdəkt ˈmɛʒərz ðə ˈvælju əv ə ˈkəntriz gʊdz ənd ˈsərvɪsɪz/",
+   "am": "/audio/C1000/C1000_18-1-06.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Chi phí cơ hội là giá trị của lựa chọn tốt nhất mà bạn bỏ qua.",
+   "en": "Opportunity cost is the value of the best choice you give up.",
+   "ipa": "/ˌɑpərˈtunəti kɔst ɪz ðə ˈvælju əv ðə bɛst ʧɔɪs ju gɪv əp/",
+   "am": "/audio/C1000/C1000_18-1-07.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Cạnh tranh thường giúp người tiêu dùng có giá thấp hơn và chất lượng tốt hơn.",
+   "en": "Competition often gives consumers lower prices and better quality.",
+   "ipa": "/ˌkɑmpəˈtɪʃən ˈɔfən gɪvz kənˈsumərz loʊər ˈpraɪsɪz ənd ˈbɛtər ˈkwɑləti/",
+   "am": "/audio/C1000/C1000_18-1-08.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Thương mại quốc tế cho phép mỗi nước tập trung vào thế mạnh của mình.",
+   "en": "International trade lets each country focus on what it does best.",
+   "ipa": "/ˌɪnərˈnæʃənɑl treɪd lɛts iʧ ˈkəntri ˈfoʊkɪs ɔn wət ɪt dɪz bɛst/",
+   "am": "/audio/C1000/C1000_18-1-09.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Thất nghiệp xảy ra khi người muốn làm việc không tìm được việc.",
+   "en": "Unemployment happens when people who want to work cannot find jobs.",
+   "ipa": "/ˌənɪmˈplɔɪmənt ˈhæpənz wɪn ˈpipəl hu wɔnt tɪ wərk ˈkænɑt faɪnd ʤɑbz/",
+   "am": "/audio/C1000/C1000_18-1-10.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Thẻ ghi nợ chi tiêu trực tiếp từ tiền trong tài khoản ngân hàng của bạn.",
+   "en": "A debit card spends money directly from your own bank account.",
+   "ipa": "/ə ˈdɛbɪt kɑrd spɛnz ˈməni dɪˈrɛkli frəm jʊr oʊn bæŋk əˈkaʊnt/",
+   "am": "/audio/C1000/C1000_18-2-01.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Trước khi có tiền, người ta trao đổi hàng lấy hàng.",
+   "en": "Before money existed, people traded goods for other goods.",
+   "ipa": "/ˌbiˈfɔr ˈməni ɪgˈzɪstəd, ˈpipəl ˈtreɪdɪd gʊdz fər ˈəðər gʊdz/",
+   "am": "/audio/C1000/C1000_18-2-02.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Ngân hàng nhận tiền gửi và cho vay để kiếm lợi nhuận.",
+   "en": "Banks take deposits and lend money to earn a profit.",
+   "ipa": "/bæŋks teɪk dɪˈpɑzəts ənd lɛnd ˈməni tɪ ərn ə ˈprɑfɪt/",
+   "am": "/audio/C1000/C1000_18-2-03.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Ở nhiều nước, tiền gửi ngân hàng được nhà nước bảo hiểm.",
+   "en": "In many countries, bank deposits are protected by government deposit insurance.",
+   "ipa": "/ɪn ˈmɛni ˈkəntriz, bæŋk dɪˈpɑzəts ər prəˈtɛktɪd baɪ ˈgəvərnmənt dɪˈpɑzət ˌɪnˈʃʊrəns/",
+   "am": "/audio/C1000/C1000_18-2-04.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Hầu hết các quốc gia có đồng tiền riêng, như đồng ở Việt Nam.",
+   "en": "Most countries have their own currency, like the dong in Vietnam.",
+   "ipa": "/moʊst ˈkəntriz hæv ðɛr oʊn ˈkərənsi, laɪk ðə dɔŋg ɪn viˌɛtˈnɑm/",
+   "am": "/audio/C1000/C1000_18-2-05.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Lãi kép giúp tiền tiết kiệm tăng nhanh hơn theo thời gian.",
+   "en": "Compound interest helps savings grow faster over time.",
+   "ipa": "/ˈkɑmpaʊnd ˈɪntəˌrɛst hɛlps ˈseɪvɪŋz groʊ ˈfæstər ˈoʊvər taɪm/",
+   "am": "/audio/C1000/C1000_18-2-06.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Thẻ tín dụng cho phép bạn mua trước và trả tiền sau.",
+   "en": "A credit card lets you buy now and pay later.",
+   "ipa": "/ə ˈkrɛdɪt kɑrd lɛts ju baɪ naʊ ənd peɪ ˈleɪtər/",
+   "am": "/audio/C1000/C1000_18-2-07.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Không trả nợ thẻ tín dụng đúng hạn có thể rất tốn kém.",
+   "en": "Not paying a credit card on time can be very expensive.",
+   "ipa": "/nɑt peɪɪŋ ə ˈkrɛdɪt kɑrd ɔn taɪm kən bi ˈvɛri ɪkˈspɛnsɪv/",
+   "am": "/audio/C1000/C1000_18-2-08.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Thanh toán điện tử ngày càng thay thế tiền mặt ở nhiều nơi.",
+   "en": "Digital payments are replacing cash in many places.",
+   "ipa": "/ˈdɪʤɪtəl ˈpeɪmənts ər rɪˈpleɪsɪŋ kæʃ ɪn ˈmɛni ˈpleɪsɪz/",
+   "am": "/audio/C1000/C1000_18-2-09.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Không bao giờ nên chia sẻ mật khẩu ngân hàng với bất kỳ ai.",
+   "en": "You should never share your bank password with anyone.",
+   "ipa": "/ju ʃʊd ˈnɛvər ʃɛr jʊr bæŋk ˈpæsˌwərd wɪθ ˈɛniˌwən/",
+   "am": "/audio/C1000/C1000_18-2-10.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Lợi nhuận là phần doanh thu còn lại sau khi trừ chi phí.",
+   "en": "Profit is the money left after costs are taken from revenue.",
+   "ipa": "/ˈprɑfɪt ɪz ðə ˈməni lɛft ˈæftər kɔsts ər ˈteɪkən frəm ˈrɛvəˌnu/",
+   "am": "/audio/C1000/C1000_18-3-01.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Một kế hoạch kinh doanh tốt mô tả mục tiêu và cách đạt được chúng.",
+   "en": "A good business plan describes goals and how to reach them.",
+   "ipa": "/ə gʊd ˈbɪznɪs plæn dɪˈskraɪbz goʊlz ənd haʊ tɪ riʧ ðɛm/",
+   "am": "/audio/C1000/C1000_18-3-02.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Nhiều doanh nghiệp mới thất bại vì hết tiền mặt.",
+   "en": "Many new businesses fail because they run out of cash.",
+   "ipa": "/ˈmɛni nu ˈbɪznɪsɪz feɪl bɪˈkəz ðeɪ rən aʊt əv kæʃ/",
+   "am": "/audio/C1000/C1000_18-3-03.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Dòng tiền cho biết tiền đi vào và đi ra khỏi doanh nghiệp.",
+   "en": "Cash flow shows money coming into and going out of a business.",
+   "ipa": "/kæʃ floʊ ʃoʊz ˈməni ˈkəmɪŋ ˈɪntu ənd goʊɪŋ aʊt əv ə ˈbɪznɪs/",
+   "am": "/audio/C1000/C1000_18-3-04.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Doanh nghiệp nên giữ sổ sách kế toán rõ ràng và chính xác.",
+   "en": "A business should keep clear and accurate financial records.",
+   "ipa": "/ə ˈbɪznɪs ʃʊd kip klɪr ənd ˈækjərət ˌfaɪˈnænʃəl ˈrɛkərdz/",
+   "am": "/audio/C1000/C1000_18-3-05.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Nhân viên giỏi là một trong những tài sản quý nhất của công ty.",
+   "en": "Good employees are one of a company's most valuable assets.",
+   "ipa": "/gʊd ɪmˈplɔɪiz ər wən əv ə ˈkəmpəniz moʊst ˈvæljəbəl ˈæˌsɛts/",
+   "am": "/audio/C1000/C1000_18-3-06.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Một nhà quản lý tốt biết lắng nghe và giao việc hợp lý.",
+   "en": "A good manager listens well and gives out tasks wisely.",
+   "ipa": "/ə gʊd ˈmænɪʤər ˈlɪsənz wɛl ənd gɪvz aʊt tæsks ˈwaɪzli/",
+   "am": "/audio/C1000/C1000_18-3-07.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Cổ đông là người sở hữu một phần của công ty.",
+   "en": "Shareholders are people who own part of a company.",
+   "ipa": "/ˈʃɛˌrhoʊldərz ər ˈpipəl hu oʊn pɑrt əv ə ˈkəmpəˌni/",
+   "am": "/audio/C1000/C1000_18-3-08.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Đổi mới giúp doanh nghiệp tồn tại khi thị trường thay đổi.",
+   "en": "Innovation helps a business survive when the market changes.",
+   "ipa": "/ˌɪnəˈveɪʃən hɛlps ə ˈbɪznɪs sərˈvaɪv wɪn ðə ˈmɑrkɪt ˈʧeɪnʤɪz/",
+   "am": "/audio/C1000/C1000_18-3-09.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Kinh doanh trung thực xây dựng niềm tin lâu dài với khách hàng.",
+   "en": "Honest business builds long-term trust with customers.",
+   "ipa": "/ˈɑnəst ˈbɪznɪs bɪldz lɔŋtərm trəst wɪθ ˈkəstəmərz/",
+   "am": "/audio/C1000/C1000_18-3-10.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Tiếp thị là việc tìm hiểu và đáp ứng nhu cầu của khách hàng.",
+   "en": "Marketing is about understanding and meeting customer needs.",
+   "ipa": "/ˈmɑrkətɪŋ ɪz əˈbaʊt ˌəndərˈstændɪŋ ənd ˈmitɪŋ ˈkəstəmər nidz/",
+   "am": "/audio/C1000/C1000_18-4-01.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Một thương hiệu mạnh giúp khách hàng nhớ đến sản phẩm của bạn.",
+   "en": "A strong brand helps customers remember your product.",
+   "ipa": "/ə strɔŋ brænd hɛlps ˈkəstəmərz rɪˈmɛmbər jʊr ˈprɑdəkt/",
+   "am": "/audio/C1000/C1000_18-4-02.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Giữ chân khách hàng cũ thường rẻ hơn tìm khách hàng mới.",
+   "en": "Keeping old customers is usually cheaper than finding new ones.",
+   "ipa": "/ˈkipɪŋ oʊld ˈkəstəmərz ɪz ˈjuʒəwəli ˈʧipər ðən ˈfaɪndɪŋ nu wənz/",
+   "am": "/audio/C1000/C1000_18-4-03.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Khách hàng hài lòng thường giới thiệu sản phẩm cho bạn bè.",
+   "en": "Happy customers often recommend products to their friends.",
+   "ipa": "/ˈhæpi ˈkəstəmərz ˈɔfən ˌrɛkəˈmɛnd ˈprɑdəkts tɪ ðɛr frɛndz/",
+   "am": "/audio/C1000/C1000_18-4-04.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Một lời phàn nàn được xử lý tốt có thể tạo ra khách hàng trung thành.",
+   "en": "A complaint handled well can create a loyal customer.",
+   "ipa": "/ə kəmˈpleɪnt ˈhændəld wɛl kən kriˈeɪt ə lɔɪəl ˈkəstəmər/",
+   "am": "/audio/C1000/C1000_18-4-05.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Doanh nghiệp nên hiểu rõ khách hàng mục tiêu của mình là ai.",
+   "en": "A business should know clearly who its target customers are.",
+   "ipa": "/ə ˈbɪznɪs ʃʊd noʊ ˈklɪrli hu ɪts ˈtərgət ˈkəstəmərz ər/",
+   "am": "/audio/C1000/C1000_18-4-06.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Mạng xã hội giúp doanh nghiệp nhỏ tiếp cận nhiều khách hàng hơn.",
+   "en": "Social media helps small businesses reach more customers.",
+   "ipa": "/ˈsoʊʃəl ˈmidiə hɛlps smɔl ˈbɪznɪsɪz riʧ mɔr ˈkəstəmərz/",
+   "am": "/audio/C1000/C1000_18-4-07.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Quảng cáo sai sự thật làm mất lòng tin của khách hàng.",
+   "en": "False advertising destroys the trust of customers.",
+   "ipa": "/fɔls ˈædvərˌtaɪzɪŋ dɪˈstrɔɪz ðə trəst əv ˈkəstəmərz/",
+   "am": "/audio/C1000/C1000_18-4-08.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Giá cả nên phản ánh giá trị mà khách hàng nhận được.",
+   "en": "A price should reflect the value that customers receive.",
+   "ipa": "/ə praɪs ʃʊd rɪˈflɛkt ðə ˈvælju ðət ˈkəstəmərz rɪˈsiv/",
+   "am": "/audio/C1000/C1000_18-4-09.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Dịch vụ khách hàng tốt có thể quan trọng như chính sản phẩm.",
+   "en": "Good customer service can be as important as the product itself.",
+   "ipa": "/gʊd ˈkəstəmər ˈsərvɪs kən bi ɛz ˌɪmˈpɔrtənt ɛz ðə ˈprɑdəkt ˌɪtˈsɛlf/",
+   "am": "/audio/C1000/C1000_18-4-10.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Lập ngân sách giúp bạn biết tiền của mình đi đâu.",
+   "en": "Making a budget helps you know where your money goes.",
+   "ipa": "/ˈmeɪkɪŋ ə ˈbəʤɪt hɛlps ju noʊ wɛr jʊr ˈməni goʊz/",
+   "am": "/audio/C1000/C1000_18-5-01.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Bạn nên chi tiêu ít hơn số tiền mình kiếm được.",
+   "en": "You should spend less money than you earn.",
+   "ipa": "/ju ʃʊd spɛnd lɛs ˈməni ðən ju ərn/",
+   "am": "/audio/C1000/C1000_18-5-02.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Quỹ khẩn cấp giúp bạn vượt qua những chi phí bất ngờ.",
+   "en": "An emergency fund helps you handle unexpected costs.",
+   "ipa": "/ən ˈimərʤənsi fənd hɛlps ju ˈhændəl ˌənɪkˈspɛktɪd kɔsts/",
+   "am": "/audio/C1000/C1000_18-5-03.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Bắt đầu tiết kiệm sớm mang lại lợi ích lớn về lâu dài.",
+   "en": "Starting to save early brings big benefits in the long run.",
+   "ipa": "/ˈstɑrtɪŋ tɪ seɪv ˈərli brɪŋz bɪg ˈbɛnəfɪts ɪn ðə lɔŋ rən/",
+   "am": "/audio/C1000/C1000_18-5-04.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Thường xuyên kiểm tra sao kê ngân hàng giúp bạn phát hiện sai sót và gian lận.",
+   "en": "Checking your bank statements regularly helps you spot mistakes and fraud.",
+   "ipa": "/ˈʧɛkɪŋ jʊr bæŋk ˈsteɪtmənts ˈrɛgjələrli hɛlps ju spɑt mɪˈsteɪks ənd frɔd/",
+   "am": "/audio/C1000/C1000_18-5-05.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Mua đồ rẻ kém chất lượng có thể tốn kém hơn về lâu dài.",
+   "en": "Buying cheap, low quality items can cost more in the long run.",
+   "ipa": "/baɪɪŋ ʧip, loʊ ˈkwɑləti ˈaɪtəmz kən kɔst mɔr ɪn ðə lɔŋ rən/",
+   "am": "/audio/C1000/C1000_18-5-06.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Lời hứa làm giàu nhanh và dễ dàng là dấu hiệu cảnh báo lừa đảo thường gặp.",
+   "en": "Promises of quick and easy wealth are a common warning sign of fraud.",
+   "ipa": "/ˈprɑməsəz əv kwɪk ənd ˈizi wɛlθ ər ə ˈkɑmən ˈwɔrnɪŋ saɪn əv frɔd/",
+   "am": "/audio/C1000/C1000_18-5-07.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Cởi mở nói chuyện về tiền bạc giúp gia đình cùng đưa ra quyết định tốt hơn.",
+   "en": "Talking openly about money helps families make better decisions together.",
+   "ipa": "/ˈtɔkɪŋ ˈoʊpənli əˈbaʊt ˈməni hɛlps ˈfæməliz meɪk ˈbɛtər dɪˈsɪʒənz təˈgɛðər/",
+   "am": "/audio/C1000/C1000_18-5-08.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Biết phân biệt thứ mình cần và thứ mình muốn là điều khôn ngoan.",
+   "en": "It is wise to know the difference between needs and wants.",
+   "ipa": "/ɪt ɪz waɪz tɪ noʊ ðə ˈdɪfərəns bɪtˈwin nidz ənd wɔnts/",
+   "am": "/audio/C1000/C1000_18-5-09.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Học thêm kỹ năng mới là một khoản đầu tư cho tương lai.",
+   "en": "Learning new skills is an investment in your future.",
+   "ipa": "/ˈlərnɪŋ nu skɪlz ɪz ən ˌɪnˈvɛstmənt ɪn jʊr ˈfjuʧər/",
+   "am": "/audio/C1000/C1000_18-5-10.mp3",
+   "bang": 5
+  }
+ ]
+}

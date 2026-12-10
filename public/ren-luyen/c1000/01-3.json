@@ -1,0 +1,69 @@
+{
+ "id": "01-3",
+ "ten": "Bài 1 · Bảng 3 · Não và giác quan",
+ "tenEn": "The Brain and the Senses",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "dong": [
+  {
+   "vi": "Não điều khiển suy nghĩ, cảm xúc và cử động của chúng ta.",
+   "en": "The brain controls our thoughts, feelings and movements.",
+   "ipa": "/ðə breɪn kənˈtroʊlz ɑr θɔts, ˈfilɪŋz ənd ˈmuvmənts/",
+   "am": "/audio/C1000/C1000_01-3-01.mp3"
+  },
+  {
+   "vi": "Não gửi tín hiệu đến cơ thể qua các dây thần kinh.",
+   "en": "The brain sends signals to the body through nerves.",
+   "ipa": "/ðə breɪn sɛndz ˈsɪgnəlz tɪ ðə ˈbɑdi θru nərvz/",
+   "am": "/audio/C1000/C1000_01-3-02.mp3"
+  },
+  {
+   "vi": "Tủy sống nối não với phần còn lại của cơ thể.",
+   "en": "The spinal cord connects the brain to the rest of the body.",
+   "ipa": "/ðə ˈspaɪnəl kɔrd kəˈnɛkts ðə breɪn tɪ ðə rɛst əv ðə ˈbɑdi/",
+   "am": "/audio/C1000/C1000_01-3-03.mp3"
+  },
+  {
+   "vi": "Con người có năm giác quan chính, trong đó có thị giác, thính giác và xúc giác.",
+   "en": "Humans have five main senses, including sight, hearing and touch.",
+   "ipa": "/ˈjumənz hæv faɪv meɪn ˈsɛnsɪz, ˌɪnˈkludɪŋ saɪt, ˈhirɪŋ ənd təʧ/",
+   "am": "/audio/C1000/C1000_01-3-04.mp3"
+  },
+  {
+   "vi": "Mắt gửi hình ảnh đến não qua dây thần kinh thị giác.",
+   "en": "The eyes send images to the brain through the optic nerve.",
+   "ipa": "/ðə aɪz sɛnd ˈɪmɪʤɪz tɪ ðə breɪn θru ðə ˈɑptɪk nərv/",
+   "am": "/audio/C1000/C1000_01-3-05.mp3"
+  },
+  {
+   "vi": "Tai giúp chúng ta nghe và cũng giúp giữ thăng bằng.",
+   "en": "Our ears help us hear and also keep our balance.",
+   "ipa": "/ɑr ɪrz hɛlp ˈjuˈɛs hir ənd ˈɔlsoʊ kip ɑr ˈbæləns/",
+   "am": "/audio/C1000/C1000_01-3-06.mp3"
+  },
+  {
+   "vi": "Phần lớn hương vị của thức ăn thực ra đến từ khứu giác.",
+   "en": "Much of the flavor of food actually comes from our sense of smell.",
+   "ipa": "/məʧ əv ðə ˈfleɪvər əv fud ˈæˌkʧuəli kəmz frəm ɑr sɛns əv smɛl/",
+   "am": "/audio/C1000/C1000_01-3-07.mp3"
+  },
+  {
+   "vi": "Da chứa các đầu dây thần kinh cảm nhận nóng, lạnh và đau.",
+   "en": "Skin contains nerve endings that sense heat, cold and pain.",
+   "ipa": "/skɪn kənˈteɪnz nərv ˈɛndɪŋz ðət sɛns hit, koʊld ənd peɪn/",
+   "am": "/audio/C1000/C1000_01-3-08.mp3"
+  },
+  {
+   "vi": "Mắt cần vài phút để thích nghi với bóng tối.",
+   "en": "Our eyes need several minutes to adjust to the dark.",
+   "ipa": "/ɑr aɪz nid ˈsɛvərəl ˈmɪnəts tɪ əˈʤəst tɪ ðə dɑrk/",
+   "am": "/audio/C1000/C1000_01-3-09.mp3"
+  },
+  {
+   "vi": "Tiếng ồn lớn trong thời gian dài có thể làm hỏng thính lực vĩnh viễn.",
+   "en": "Loud noise over a long time can permanently damage hearing.",
+   "ipa": "/laʊd nɔɪz ˈoʊvər ə lɔŋ taɪm kən ˈpərmɑˌnɛnˌtli ˈdæmɪʤ ˈhirɪŋ/",
+   "am": "/audio/C1000/C1000_01-3-10.mp3"
+  }
+ ]
+}

@@ -182,7 +182,13 @@ function FINAL_PROJECT({
       setClue(null);
       setLang("en-GB");
       stt_justone_plus = false;
+      try {
+        window.__hktCau = null; // #1241 câu đang hỏi cho sổ "Đã nói"
+      } catch {}
     } else {
+      try {
+        window.__hktCau = { vi: playData.fsp }; // #1241
+      } catch {}
       setHINT(playData.hint);
       setSubmit(playData.submit);
       setClue(playData.clue);

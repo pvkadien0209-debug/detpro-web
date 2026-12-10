@@ -1,0 +1,2477 @@
+[
+ {
+  "id": "c1000-17-1",
+  "ListenList": [],
+  "typeSets": [
+   "A1"
+  ],
+  "SEO": {
+   "seo": {
+    "metaTitle": "Bảng 1 · Gia đình & cộng đồng",
+    "metaDescription": "1000 câu: nghe tiếng Việt, nói tiếng Anh",
+    "keywords": [
+     "1000 câu tiếng Anh"
+    ]
+   }
+  },
+  "HDTB": {
+   "IF": {
+    "IFname": "Bảng 1 · Gia đình & cộng đồng",
+    "IFdes": "Bài 17 · Xã hội & pháp luật cơ bản",
+    "IF-audiocode": "C1000_17-1"
+   },
+   "HD": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 1 · Gia đình & cộng đồng",
+     "HD-03": "Bài 17 · Xã hội & pháp luật cơ bản",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Gia đình là đơn vị cơ bản nhất của xã hội.",
+     "HD-03": "The family is the most basic unit of society.",
+     "HD-04": "/ðə ˈfæməli ɪz ðə moʊst ˈbeɪsɪk ˈjunɪt əv soʊˈsaɪɪti/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Cha mẹ có trách nhiệm nuôi dưỡng và giáo dục con cái.",
+     "HD-03": "Parents are responsible for raising and educating their children.",
+     "HD-04": "/ˈpɛrənts ər riˈspɑnsəbəl fər ˈreɪzɪŋ ənd ˈɛʤəˌkeɪtɪŋ ðɛr ˈʧɪldrən/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Con cái trưởng thành có bổn phận chăm sóc cha mẹ già.",
+     "HD-03": "Adult children have a duty to care for their elderly parents.",
+     "HD-04": "/ˈædəlt ˈʧɪldrən hæv ə ˈduti tɪ kɛr fər ðɛr ˈɛldərli ˈpɛrənts/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Hàng xóm tốt thường giúp đỡ nhau trong lúc khó khăn.",
+     "HD-03": "Good neighbors often help each other in difficult times.",
+     "HD-04": "/gʊd ˈneɪbərz ˈɔfən hɛlp iʧ ˈəðər ɪn ˈdɪfəkəlt taɪmz/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Công việc tình nguyện giúp xây dựng một cộng đồng gắn bó và vững mạnh hơn.",
+     "HD-03": "Volunteer work helps build a closer and stronger community.",
+     "HD-04": "/ˌvɑlənˈtɪr wərk hɛlps bɪld ə ˈkloʊzər ənd ˈstrɔŋgər kəmˈjunɪti/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Tôn trọng người già là một giá trị truyền thống ở nhiều nền văn hoá.",
+     "HD-03": "Respect for older people is a traditional value in many cultures.",
+     "HD-04": "/rɪˈspɛkt fər ˈoʊldər ˈpipəl ɪz ə trəˈdɪʃənəl ˈvælju ɪn ˈmɛni ˈkəlʧərz/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Trẻ em thường học cách cư xử bằng cách quan sát người lớn.",
+     "HD-03": "Children often learn how to behave by watching adults.",
+     "HD-04": "/ˈʧɪldrən ˈɔfən lərn haʊ tɪ bɪˈheɪv baɪ ˈwɑʧɪŋ ˈædəlts/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Bạo lực gia đình là sai trái và bị pháp luật nhiều nước nghiêm cấm.",
+     "HD-03": "Domestic violence is wrong and is against the law in many countries.",
+     "HD-04": "/dəˈmɛstɪk ˈvaɪələns ɪz rɔŋ ənd ɪz əˈgɛnst ðə lɔ ɪn ˈmɛni ˈkəntriz/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Một cộng đồng an toàn cần mọi người cùng tuân theo những quy tắc chung.",
+     "HD-03": "A safe community needs everyone to follow shared rules.",
+     "HD-04": "/ə seɪf kəmˈjunɪti nidz ˈɛvriˌwən tɪ ˈfɑloʊ ʃɛrd rulz/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Sự đa dạng về văn hoá làm cho xã hội phong phú hơn về nhiều mặt.",
+     "HD-03": "Cultural diversity makes a society richer in many ways.",
+     "HD-04": "/ˈkəlʧərəl dɪˈvərsɪti meɪks ə soʊˈsaɪɪti ˈrɪʧər ɪn ˈmɛni weɪz/"
+    }
+   ],
+   "TB": [],
+   "TV": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 1 · Gia đình & cộng đồng",
+     "HD-03": "Bài 17 · Xã hội & pháp luật cơ bản",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Gia đình là đơn vị cơ bản nhất của xã hội.",
+     "HD-03": "The family is the most basic unit of society.",
+     "HD-04": "/ðə ˈfæməli ɪz ðə moʊst ˈbeɪsɪk ˈjunɪt əv soʊˈsaɪɪti/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Cha mẹ có trách nhiệm nuôi dưỡng và giáo dục con cái.",
+     "HD-03": "Parents are responsible for raising and educating their children.",
+     "HD-04": "/ˈpɛrənts ər riˈspɑnsəbəl fər ˈreɪzɪŋ ənd ˈɛʤəˌkeɪtɪŋ ðɛr ˈʧɪldrən/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Con cái trưởng thành có bổn phận chăm sóc cha mẹ già.",
+     "HD-03": "Adult children have a duty to care for their elderly parents.",
+     "HD-04": "/ˈædəlt ˈʧɪldrən hæv ə ˈduti tɪ kɛr fər ðɛr ˈɛldərli ˈpɛrənts/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Hàng xóm tốt thường giúp đỡ nhau trong lúc khó khăn.",
+     "HD-03": "Good neighbors often help each other in difficult times.",
+     "HD-04": "/gʊd ˈneɪbərz ˈɔfən hɛlp iʧ ˈəðər ɪn ˈdɪfəkəlt taɪmz/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Công việc tình nguyện giúp xây dựng một cộng đồng gắn bó và vững mạnh hơn.",
+     "HD-03": "Volunteer work helps build a closer and stronger community.",
+     "HD-04": "/ˌvɑlənˈtɪr wərk hɛlps bɪld ə ˈkloʊzər ənd ˈstrɔŋgər kəmˈjunɪti/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Tôn trọng người già là một giá trị truyền thống ở nhiều nền văn hoá.",
+     "HD-03": "Respect for older people is a traditional value in many cultures.",
+     "HD-04": "/rɪˈspɛkt fər ˈoʊldər ˈpipəl ɪz ə trəˈdɪʃənəl ˈvælju ɪn ˈmɛni ˈkəlʧərz/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Trẻ em thường học cách cư xử bằng cách quan sát người lớn.",
+     "HD-03": "Children often learn how to behave by watching adults.",
+     "HD-04": "/ˈʧɪldrən ˈɔfən lərn haʊ tɪ bɪˈheɪv baɪ ˈwɑʧɪŋ ˈædəlts/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Bạo lực gia đình là sai trái và bị pháp luật nhiều nước nghiêm cấm.",
+     "HD-03": "Domestic violence is wrong and is against the law in many countries.",
+     "HD-04": "/dəˈmɛstɪk ˈvaɪələns ɪz rɔŋ ənd ɪz əˈgɛnst ðə lɔ ɪn ˈmɛni ˈkəntriz/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Một cộng đồng an toàn cần mọi người cùng tuân theo những quy tắc chung.",
+     "HD-03": "A safe community needs everyone to follow shared rules.",
+     "HD-04": "/ə seɪf kəmˈjunɪti nidz ˈɛvriˌwən tɪ ˈfɑloʊ ʃɛrd rulz/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Sự đa dạng về văn hoá làm cho xã hội phong phú hơn về nhiều mặt.",
+     "HD-03": "Cultural diversity makes a society richer in many ways.",
+     "HD-04": "/ˈkəlʧərəl dɪˈvərsɪti meɪks ə soʊˈsaɪɪti ˈrɪʧər ɪn ˈmɛni weɪz/"
+    }
+   ],
+   "IPA": []
+  },
+  "charactor": [
+   {
+    "type": "A1",
+    "fsp": "Gia đình là đơn vị cơ bản nhất của xã hội.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Ngọc Huyền",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "The family is the most basic unit of society."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Gia đình là đơn vị cơ bản nhất của xã hội.",
+      "id": "C1000_17-1-01"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Cha mẹ có trách nhiệm nuôi dưỡng và giáo dục con cái.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Minh Triết",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Parents are responsible for raising and educating their children."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Cha mẹ có trách nhiệm nuôi dưỡng và giáo dục con cái.",
+      "id": "C1000_17-1-02"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Con cái trưởng thành có bổn phận chăm sóc cha mẹ già.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Thiện Minh",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Adult children have a duty to care for their elderly parents."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Con cái trưởng thành có bổn phận chăm sóc cha mẹ già.",
+      "id": "C1000_17-1-03"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Hàng xóm tốt thường giúp đỡ nhau trong lúc khó khăn.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Thùy Dung",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Good neighbors often help each other in difficult times."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Hàng xóm tốt thường giúp đỡ nhau trong lúc khó khăn.",
+      "id": "C1000_17-1-04"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Công việc tình nguyện giúp xây dựng một cộng đồng gắn bó và vững mạnh hơn.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Ngọc Linh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Volunteer work helps build a closer and stronger community."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Công việc tình nguyện giúp xây dựng một cộng đồng gắn bó và vững mạnh hơn.",
+      "id": "C1000_17-1-05"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Tôn trọng người già là một giá trị truyền thống ở nhiều nền văn hoá.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Thái Sơn",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Respect for older people is a traditional value in many cultures."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Tôn trọng người già là một giá trị truyền thống ở nhiều nền văn hoá.",
+      "id": "C1000_17-1-06"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Trẻ em thường học cách cư xử bằng cách quan sát người lớn.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Hải Đăng",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Children often learn how to behave by watching adults."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Trẻ em thường học cách cư xử bằng cách quan sát người lớn.",
+      "id": "C1000_17-1-07"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Bạo lực gia đình là sai trái và bị pháp luật nhiều nước nghiêm cấm.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Thục Đoan",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Domestic violence is wrong and is against the law in many countries."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Bạo lực gia đình là sai trái và bị pháp luật nhiều nước nghiêm cấm.",
+      "id": "C1000_17-1-08"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Một cộng đồng an toàn cần mọi người cùng tuân theo những quy tắc chung.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Đoan Trang",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "A safe community needs everyone to follow shared rules."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Một cộng đồng an toàn cần mọi người cùng tuân theo những quy tắc chung.",
+      "id": "C1000_17-1-09"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Sự đa dạng về văn hoá làm cho xã hội phong phú hơn về nhiều mặt.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Đức Trí",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Cultural diversity makes a society richer in many ways."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Sự đa dạng về văn hoá làm cho xã hội phong phú hơn về nhiều mặt.",
+      "id": "C1000_17-1-10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c1000-17-2",
+  "ListenList": [],
+  "typeSets": [
+   "A1"
+  ],
+  "SEO": {
+   "seo": {
+    "metaTitle": "Bảng 2 · Quyền & nghĩa vụ công dân",
+    "metaDescription": "1000 câu: nghe tiếng Việt, nói tiếng Anh",
+    "keywords": [
+     "1000 câu tiếng Anh"
+    ]
+   }
+  },
+  "HDTB": {
+   "IF": {
+    "IFname": "Bảng 2 · Quyền & nghĩa vụ công dân",
+    "IFdes": "Bài 17 · Xã hội & pháp luật cơ bản",
+    "IF-audiocode": "C1000_17-2"
+   },
+   "HD": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 2 · Quyền & nghĩa vụ công dân",
+     "HD-03": "Bài 17 · Xã hội & pháp luật cơ bản",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Mọi người đều bình đẳng trước pháp luật.",
+     "HD-03": "Everyone is equal before the law.",
+     "HD-04": "/ˈɛvriˌwən ɪz ˈikwəl ˌbiˈfɔr ðə lɔ/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Mỗi người có quyền được bảo vệ tính mạng và sức khoẻ.",
+     "HD-03": "Every person has the right to protection of life and health.",
+     "HD-04": "/ˈɛvəri ˈpərsən həz ðə raɪt tɪ prəˈtɛkʃən əv laɪf ənd hɛlθ/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Trẻ em có quyền được đi học và được bảo vệ.",
+     "HD-03": "Children have the right to education and protection.",
+     "HD-04": "/ˈʧɪldrən hæv ðə raɪt tɪ ˌɛʤəˈkeɪʃən ənd prəˈtɛkʃən/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Công dân có nghĩa vụ tuân thủ pháp luật của đất nước mình.",
+     "HD-03": "Citizens have a duty to obey the laws of their country.",
+     "HD-04": "/ˈsɪtɪzənz hæv ə ˈduti tɪ oʊˈbeɪ ðə lɔz əv ðɛr ˈkəntri/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Nộp thuế là một nghĩa vụ quan trọng của công dân.",
+     "HD-03": "Paying taxes is an important duty of every citizen.",
+     "HD-04": "/peɪɪŋ ˈtæksɪz ɪz ən ˌɪmˈpɔrtənt ˈduti əv ˈɛvəri ˈsɪtɪzən/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Bầu cử cho phép công dân chọn người đại diện cho mình.",
+     "HD-03": "Voting allows citizens to choose people who represent them.",
+     "HD-04": "/ˈvoʊtɪŋ əˈlaʊz ˈsɪtɪzənz tɪ ʧuz ˈpipəl hu ˌrɛprɪˈzɛnt ðɛm/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Quyền riêng tư bảo vệ thông tin cá nhân của mỗi người.",
+     "HD-03": "The right to privacy protects each person's personal information.",
+     "HD-04": "/ðə raɪt tɪ ˈpraɪvəsi prəˈtɛkts iʧ ˈpərsənz ˈpərsɪnəl ˌɪnˌfɔrˈmeɪʃən/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Tự do của bạn kết thúc ở nơi quyền của người khác bắt đầu.",
+     "HD-03": "Your freedom ends where the rights of other people begin.",
+     "HD-04": "/jʊr ˈfridəm ɛndz wɛr ðə raɪts əv ˈəðər ˈpipəl bɪˈgɪn/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Phân biệt đối xử vì giới tính hay chủng tộc là không công bằng.",
+     "HD-03": "Discrimination because of gender or race is unfair.",
+     "HD-04": "/dɪˌskrɪməˈneɪʃən bɪˈkəz əv ˈʤɛndər ər reɪs ɪz ˌɔnˈfɛr/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Mọi người lao động đều có quyền được làm việc trong điều kiện an toàn.",
+     "HD-03": "All workers have the right to work in safe conditions.",
+     "HD-04": "/ɔl ˈwərkərz hæv ðə raɪt tɪ wərk ɪn seɪf kənˈdɪʃənz/"
+    }
+   ],
+   "TB": [],
+   "TV": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 2 · Quyền & nghĩa vụ công dân",
+     "HD-03": "Bài 17 · Xã hội & pháp luật cơ bản",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Mọi người đều bình đẳng trước pháp luật.",
+     "HD-03": "Everyone is equal before the law.",
+     "HD-04": "/ˈɛvriˌwən ɪz ˈikwəl ˌbiˈfɔr ðə lɔ/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Mỗi người có quyền được bảo vệ tính mạng và sức khoẻ.",
+     "HD-03": "Every person has the right to protection of life and health.",
+     "HD-04": "/ˈɛvəri ˈpərsən həz ðə raɪt tɪ prəˈtɛkʃən əv laɪf ənd hɛlθ/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Trẻ em có quyền được đi học và được bảo vệ.",
+     "HD-03": "Children have the right to education and protection.",
+     "HD-04": "/ˈʧɪldrən hæv ðə raɪt tɪ ˌɛʤəˈkeɪʃən ənd prəˈtɛkʃən/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Công dân có nghĩa vụ tuân thủ pháp luật của đất nước mình.",
+     "HD-03": "Citizens have a duty to obey the laws of their country.",
+     "HD-04": "/ˈsɪtɪzənz hæv ə ˈduti tɪ oʊˈbeɪ ðə lɔz əv ðɛr ˈkəntri/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Nộp thuế là một nghĩa vụ quan trọng của công dân.",
+     "HD-03": "Paying taxes is an important duty of every citizen.",
+     "HD-04": "/peɪɪŋ ˈtæksɪz ɪz ən ˌɪmˈpɔrtənt ˈduti əv ˈɛvəri ˈsɪtɪzən/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Bầu cử cho phép công dân chọn người đại diện cho mình.",
+     "HD-03": "Voting allows citizens to choose people who represent them.",
+     "HD-04": "/ˈvoʊtɪŋ əˈlaʊz ˈsɪtɪzənz tɪ ʧuz ˈpipəl hu ˌrɛprɪˈzɛnt ðɛm/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Quyền riêng tư bảo vệ thông tin cá nhân của mỗi người.",
+     "HD-03": "The right to privacy protects each person's personal information.",
+     "HD-04": "/ðə raɪt tɪ ˈpraɪvəsi prəˈtɛkts iʧ ˈpərsənz ˈpərsɪnəl ˌɪnˌfɔrˈmeɪʃən/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Tự do của bạn kết thúc ở nơi quyền của người khác bắt đầu.",
+     "HD-03": "Your freedom ends where the rights of other people begin.",
+     "HD-04": "/jʊr ˈfridəm ɛndz wɛr ðə raɪts əv ˈəðər ˈpipəl bɪˈgɪn/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Phân biệt đối xử vì giới tính hay chủng tộc là không công bằng.",
+     "HD-03": "Discrimination because of gender or race is unfair.",
+     "HD-04": "/dɪˌskrɪməˈneɪʃən bɪˈkəz əv ˈʤɛndər ər reɪs ɪz ˌɔnˈfɛr/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Mọi người lao động đều có quyền được làm việc trong điều kiện an toàn.",
+     "HD-03": "All workers have the right to work in safe conditions.",
+     "HD-04": "/ɔl ˈwərkərz hæv ðə raɪt tɪ wərk ɪn seɪf kənˈdɪʃənz/"
+    }
+   ],
+   "IPA": []
+  },
+  "charactor": [
+   {
+    "type": "A1",
+    "fsp": "Mọi người đều bình đẳng trước pháp luật.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Thiền Tâm Đức",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Everyone is equal before the law."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Mọi người đều bình đẳng trước pháp luật.",
+      "id": "C1000_17-2-01"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Mỗi người có quyền được bảo vệ tính mạng và sức khoẻ.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Mỹ Duyên",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Every person has the right to protection of life and health."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Mỗi người có quyền được bảo vệ tính mạng và sức khoẻ.",
+      "id": "C1000_17-2-02"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Trẻ em có quyền được đi học và được bảo vệ.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Quỳnh Anh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Children have the right to education and protection."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Trẻ em có quyền được đi học và được bảo vệ.",
+      "id": "C1000_17-2-03"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Công dân có nghĩa vụ tuân thủ pháp luật của đất nước mình.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Adam",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Citizens have a duty to obey the laws of their country."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Công dân có nghĩa vụ tuân thủ pháp luật của đất nước mình.",
+      "id": "C1000_17-2-04"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Nộp thuế là một nghĩa vụ quan trọng của công dân.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Minh Đức",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Paying taxes is an important duty of every citizen."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Nộp thuế là một nghĩa vụ quan trọng của công dân.",
+      "id": "C1000_17-2-05"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Bầu cử cho phép công dân chọn người đại diện cho mình.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Kim Thanh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Voting allows citizens to choose people who represent them."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Bầu cử cho phép công dân chọn người đại diện cho mình.",
+      "id": "C1000_17-2-06"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Quyền riêng tư bảo vệ thông tin cá nhân của mỗi người.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Trúc Ly",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "The right to privacy protects each person's personal information."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Quyền riêng tư bảo vệ thông tin cá nhân của mỗi người.",
+      "id": "C1000_17-2-07"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Tự do của bạn kết thúc ở nơi quyền của người khác bắt đầu.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Minh Triết",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Your freedom ends where the rights of other people begin."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Tự do của bạn kết thúc ở nơi quyền của người khác bắt đầu.",
+      "id": "C1000_17-2-08"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Phân biệt đối xử vì giới tính hay chủng tộc là không công bằng.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Phạm Tuyên",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Discrimination because of gender or race is unfair."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Phân biệt đối xử vì giới tính hay chủng tộc là không công bằng.",
+      "id": "C1000_17-2-09"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Mọi người lao động đều có quyền được làm việc trong điều kiện an toàn.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Thùy Dung",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "All workers have the right to work in safe conditions."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Mọi người lao động đều có quyền được làm việc trong điều kiện an toàn.",
+      "id": "C1000_17-2-10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c1000-17-3",
+  "ListenList": [],
+  "typeSets": [
+   "A1"
+  ],
+  "SEO": {
+   "seo": {
+    "metaTitle": "Bảng 3 · Nguyên tắc pháp luật cơ bản",
+    "metaDescription": "1000 câu: nghe tiếng Việt, nói tiếng Anh",
+    "keywords": [
+     "1000 câu tiếng Anh"
+    ]
+   }
+  },
+  "HDTB": {
+   "IF": {
+    "IFname": "Bảng 3 · Nguyên tắc pháp luật cơ bản",
+    "IFdes": "Bài 17 · Xã hội & pháp luật cơ bản",
+    "IF-audiocode": "C1000_17-3"
+   },
+   "HD": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 3 · Nguyên tắc pháp luật cơ bản",
+     "HD-03": "Bài 17 · Xã hội & pháp luật cơ bản",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Pháp luật là hệ thống quy tắc chung do nhà nước ban hành.",
+     "HD-03": "Law is a system of common rules made by the state.",
+     "HD-04": "/lɔ ɪz ə ˈsɪstəm əv ˈkɑmən rulz meɪd baɪ ðə steɪt/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Không biết luật không phải là lý do để được miễn trách nhiệm.",
+     "HD-03": "Not knowing the law is not an excuse for breaking it.",
+     "HD-04": "/nɑt noʊɪŋ ðə lɔ ɪz nɑt ən ɪkˈskjuz fər ˈbreɪkɪŋ ɪt/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Một người được coi là vô tội cho đến khi bị chứng minh là có tội.",
+     "HD-03": "A person is considered innocent until proven guilty.",
+     "HD-04": "/ə ˈpərsən ɪz kənˈsɪdərd ˈɪnəsənt ənˈtɪl ˈpruvən ˈgɪlti/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Mọi người bị buộc tội đều có quyền được bào chữa.",
+     "HD-03": "Every accused person has the right to a defense.",
+     "HD-04": "/ˈɛvəri əˈkjuzd ˈpərsən həz ðə raɪt tɪ ə dɪˈfɛns/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Toà án giải quyết tranh chấp và xét xử các vụ án theo pháp luật.",
+     "HD-03": "Courts settle disputes and judge cases according to the law.",
+     "HD-04": "/kɔrts ˈsɛtəl dɪˈspjuts ənd ʤəʤ ˈkeɪsɪz əˈkɔrdɪŋ tɪ ðə lɔ/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Hình phạt nên tương xứng với mức độ nghiêm trọng của hành vi sai trái.",
+     "HD-03": "A punishment should match how serious the wrong act was.",
+     "HD-04": "/ə ˈpənɪʃmənt ʃʊd mæʧ haʊ ˈsɪriəs ðə rɔŋ ækt wɑz/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Luật hình sự xử lý các tội phạm gây hại cho xã hội.",
+     "HD-03": "Criminal law deals with crimes that harm society.",
+     "HD-04": "/ˈkrɪmənəl lɔ dilz wɪθ kraɪmz ðət hɑrm soʊˈsaɪɪti/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Luật dân sự giải quyết tranh chấp giữa các cá nhân và tổ chức.",
+     "HD-03": "Civil law settles disputes between people and organizations.",
+     "HD-04": "/ˈsɪvəl lɔ ˈsɛtəlz dɪˈspjuts bɪtˈwin ˈpipəl ənd ˌɔrgənəˈzeɪʃənz/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Hiến pháp là văn bản luật cao nhất của một quốc gia.",
+     "HD-03": "The constitution is the highest law of a country.",
+     "HD-04": "/ðə ˌkɑnstəˈtuʃən ɪz ðə haɪəst lɔ əv ə ˈkəntri/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Bằng chứng rõ ràng là nền tảng của một phán quyết công bằng.",
+     "HD-03": "Clear evidence is the foundation of a fair judgment.",
+     "HD-04": "/klɪr ˈɛvədəns ɪz ðə faʊnˈdeɪʃən əv ə fɛr ˈʤəʤmənt/"
+    }
+   ],
+   "TB": [],
+   "TV": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 3 · Nguyên tắc pháp luật cơ bản",
+     "HD-03": "Bài 17 · Xã hội & pháp luật cơ bản",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Pháp luật là hệ thống quy tắc chung do nhà nước ban hành.",
+     "HD-03": "Law is a system of common rules made by the state.",
+     "HD-04": "/lɔ ɪz ə ˈsɪstəm əv ˈkɑmən rulz meɪd baɪ ðə steɪt/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Không biết luật không phải là lý do để được miễn trách nhiệm.",
+     "HD-03": "Not knowing the law is not an excuse for breaking it.",
+     "HD-04": "/nɑt noʊɪŋ ðə lɔ ɪz nɑt ən ɪkˈskjuz fər ˈbreɪkɪŋ ɪt/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Một người được coi là vô tội cho đến khi bị chứng minh là có tội.",
+     "HD-03": "A person is considered innocent until proven guilty.",
+     "HD-04": "/ə ˈpərsən ɪz kənˈsɪdərd ˈɪnəsənt ənˈtɪl ˈpruvən ˈgɪlti/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Mọi người bị buộc tội đều có quyền được bào chữa.",
+     "HD-03": "Every accused person has the right to a defense.",
+     "HD-04": "/ˈɛvəri əˈkjuzd ˈpərsən həz ðə raɪt tɪ ə dɪˈfɛns/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Toà án giải quyết tranh chấp và xét xử các vụ án theo pháp luật.",
+     "HD-03": "Courts settle disputes and judge cases according to the law.",
+     "HD-04": "/kɔrts ˈsɛtəl dɪˈspjuts ənd ʤəʤ ˈkeɪsɪz əˈkɔrdɪŋ tɪ ðə lɔ/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Hình phạt nên tương xứng với mức độ nghiêm trọng của hành vi sai trái.",
+     "HD-03": "A punishment should match how serious the wrong act was.",
+     "HD-04": "/ə ˈpənɪʃmənt ʃʊd mæʧ haʊ ˈsɪriəs ðə rɔŋ ækt wɑz/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Luật hình sự xử lý các tội phạm gây hại cho xã hội.",
+     "HD-03": "Criminal law deals with crimes that harm society.",
+     "HD-04": "/ˈkrɪmənəl lɔ dilz wɪθ kraɪmz ðət hɑrm soʊˈsaɪɪti/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Luật dân sự giải quyết tranh chấp giữa các cá nhân và tổ chức.",
+     "HD-03": "Civil law settles disputes between people and organizations.",
+     "HD-04": "/ˈsɪvəl lɔ ˈsɛtəlz dɪˈspjuts bɪtˈwin ˈpipəl ənd ˌɔrgənəˈzeɪʃənz/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Hiến pháp là văn bản luật cao nhất của một quốc gia.",
+     "HD-03": "The constitution is the highest law of a country.",
+     "HD-04": "/ðə ˌkɑnstəˈtuʃən ɪz ðə haɪəst lɔ əv ə ˈkəntri/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Bằng chứng rõ ràng là nền tảng của một phán quyết công bằng.",
+     "HD-03": "Clear evidence is the foundation of a fair judgment.",
+     "HD-04": "/klɪr ˈɛvədəns ɪz ðə faʊnˈdeɪʃən əv ə fɛr ˈʤəʤmənt/"
+    }
+   ],
+   "IPA": []
+  },
+  "charactor": [
+   {
+    "type": "A1",
+    "fsp": "Pháp luật là hệ thống quy tắc chung do nhà nước ban hành.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Mai Anh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Law is a system of common rules made by the state."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Pháp luật là hệ thống quy tắc chung do nhà nước ban hành.",
+      "id": "C1000_17-3-01"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Không biết luật không phải là lý do để được miễn trách nhiệm.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Thái Sơn",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Not knowing the law is not an excuse for breaking it."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Không biết luật không phải là lý do để được miễn trách nhiệm.",
+      "id": "C1000_17-3-02"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Một người được coi là vô tội cho đến khi bị chứng minh là có tội.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Xuân Vĩnh",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "A person is considered innocent until proven guilty."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Một người được coi là vô tội cho đến khi bị chứng minh là có tội.",
+      "id": "C1000_17-3-03"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Mọi người bị buộc tội đều có quyền được bào chữa.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Thục Đoan",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Every accused person has the right to a defense."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Mọi người bị buộc tội đều có quyền được bào chữa.",
+      "id": "C1000_17-3-04"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Toà án giải quyết tranh chấp và xét xử các vụ án theo pháp luật.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Ngọc Huyền",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Courts settle disputes and judge cases according to the law."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Toà án giải quyết tranh chấp và xét xử các vụ án theo pháp luật.",
+      "id": "C1000_17-3-05"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Hình phạt nên tương xứng với mức độ nghiêm trọng của hành vi sai trái.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Đức Trí",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "A punishment should match how serious the wrong act was."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Hình phạt nên tương xứng với mức độ nghiêm trọng của hành vi sai trái.",
+      "id": "C1000_17-3-06"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Luật hình sự xử lý các tội phạm gây hại cho xã hội.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Thanh Bình",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Criminal law deals with crimes that harm society."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Luật hình sự xử lý các tội phạm gây hại cho xã hội.",
+      "id": "C1000_17-3-07"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Luật dân sự giải quyết tranh chấp giữa các cá nhân và tổ chức.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Mỹ Duyên",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Civil law settles disputes between people and organizations."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Luật dân sự giải quyết tranh chấp giữa các cá nhân và tổ chức.",
+      "id": "C1000_17-3-08"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Hiến pháp là văn bản luật cao nhất của một quốc gia.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Ngọc Linh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "The constitution is the highest law of a country."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Hiến pháp là văn bản luật cao nhất của một quốc gia.",
+      "id": "C1000_17-3-09"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Bằng chứng rõ ràng là nền tảng của một phán quyết công bằng.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Adam",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Clear evidence is the foundation of a fair judgment."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Bằng chứng rõ ràng là nền tảng của một phán quyết công bằng.",
+      "id": "C1000_17-3-10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c1000-17-4",
+  "ListenList": [],
+  "typeSets": [
+   "A1"
+  ],
+  "SEO": {
+   "seo": {
+    "metaTitle": "Bảng 4 · Hợp đồng & đời sống hằng ngày",
+    "metaDescription": "1000 câu: nghe tiếng Việt, nói tiếng Anh",
+    "keywords": [
+     "1000 câu tiếng Anh"
+    ]
+   }
+  },
+  "HDTB": {
+   "IF": {
+    "IFname": "Bảng 4 · Hợp đồng & đời sống hằng ngày",
+    "IFdes": "Bài 17 · Xã hội & pháp luật cơ bản",
+    "IF-audiocode": "C1000_17-4"
+   },
+   "HD": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 4 · Hợp đồng & đời sống hằng ngày",
+     "HD-03": "Bài 17 · Xã hội & pháp luật cơ bản",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Hợp đồng là một thoả thuận mà các bên phải tôn trọng.",
+     "HD-03": "A contract is an agreement that all parties must respect.",
+     "HD-04": "/ə ˈkɑnˌtrækt ɪz ən əˈgrimənt ðət ɔl ˈpɑrtiz məst rɪˈspɛkt/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Người bán phải thực hiện đúng chế độ bảo hành đã cam kết cho sản phẩm.",
+     "HD-03": "Sellers must honor the warranty they promise for their products.",
+     "HD-04": "/ˈsɛlərz məst ˈɑnər ðə ˈwɔrənti ðeɪ ˈprɑməs fər ðɛr ˈprɑdəkts/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Một thoả thuận bằng văn bản dễ chứng minh hơn một lời hứa miệng.",
+     "HD-03": "A written agreement is easier to prove than a spoken promise.",
+     "HD-04": "/ə ˈrɪtən əˈgrimənt ɪz ˈiziər tɪ pruv ðən ə ˈspoʊkən ˈprɑməs/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Hợp đồng chỉ có giá trị khi các bên tự nguyện đồng ý.",
+     "HD-03": "A contract is valid only when the parties agree freely.",
+     "HD-04": "/ə ˈkɑnˌtrækt ɪz ˈvælɪd ˈoʊnli wɪn ðə ˈpɑrtiz əˈgri ˈfrili/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Người tiêu dùng có quyền được biết thông tin đúng về sản phẩm.",
+     "HD-03": "Consumers have the right to true information about products.",
+     "HD-04": "/kənˈsumərz hæv ðə raɪt tɪ tru ˌɪnˌfɔrˈmeɪʃən əˈbaʊt ˈprɑdəkts/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Giữ hoá đơn giúp bạn có thể đổi hoặc trả hàng khi cần.",
+     "HD-03": "Keeping your receipt lets you exchange or return items when needed.",
+     "HD-04": "/ˈkipɪŋ jʊr rɪˈsit lɛts ju ɪksˈʧeɪnʤ ər rɪˈtərn ˈaɪtəmz wɪn ˈnidɪd/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Người gây thiệt hại cho người khác thường phải bồi thường.",
+     "HD-03": "A person who causes damage to others usually must pay compensation.",
+     "HD-04": "/ə ˈpərsən hu ˈkɔzɪz ˈdæmɪʤ tɪ ˈəðərz ˈjuʒəwəli məst peɪ ˌkɑmpənˈseɪʃən/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Bản quyền bảo vệ tác phẩm của nhà văn, nhạc sĩ và nghệ sĩ.",
+     "HD-03": "Copyright protects the work of writers, musicians and artists.",
+     "HD-04": "/ˈkɑpiˌraɪt prəˈtɛkts ðə wərk əv ˈraɪtərz, mjuˈzɪʃənz ənd ˈɑrtɪsts/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Khi có vấn đề pháp lý phức tạp, bạn nên hỏi ý kiến luật sư.",
+     "HD-03": "For a complex legal problem, you should ask a lawyer for advice.",
+     "HD-04": "/fər ə ˈkɑmplɛks ˈligəl ˈprɑbləm, ju ʃʊd æsk ə ˈlɔjər fər ədˈvaɪs/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Người thuê nhà và chủ nhà đều có quyền và nghĩa vụ riêng.",
+     "HD-03": "Tenants and landlords both have their own rights and duties.",
+     "HD-04": "/ˈtɛnənts ənd ˈlænˌdlɔrdz boʊθ hæv ðɛr oʊn raɪts ənd ˈdutiz/"
+    }
+   ],
+   "TB": [],
+   "TV": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 4 · Hợp đồng & đời sống hằng ngày",
+     "HD-03": "Bài 17 · Xã hội & pháp luật cơ bản",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Hợp đồng là một thoả thuận mà các bên phải tôn trọng.",
+     "HD-03": "A contract is an agreement that all parties must respect.",
+     "HD-04": "/ə ˈkɑnˌtrækt ɪz ən əˈgrimənt ðət ɔl ˈpɑrtiz məst rɪˈspɛkt/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Người bán phải thực hiện đúng chế độ bảo hành đã cam kết cho sản phẩm.",
+     "HD-03": "Sellers must honor the warranty they promise for their products.",
+     "HD-04": "/ˈsɛlərz məst ˈɑnər ðə ˈwɔrənti ðeɪ ˈprɑməs fər ðɛr ˈprɑdəkts/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Một thoả thuận bằng văn bản dễ chứng minh hơn một lời hứa miệng.",
+     "HD-03": "A written agreement is easier to prove than a spoken promise.",
+     "HD-04": "/ə ˈrɪtən əˈgrimənt ɪz ˈiziər tɪ pruv ðən ə ˈspoʊkən ˈprɑməs/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Hợp đồng chỉ có giá trị khi các bên tự nguyện đồng ý.",
+     "HD-03": "A contract is valid only when the parties agree freely.",
+     "HD-04": "/ə ˈkɑnˌtrækt ɪz ˈvælɪd ˈoʊnli wɪn ðə ˈpɑrtiz əˈgri ˈfrili/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Người tiêu dùng có quyền được biết thông tin đúng về sản phẩm.",
+     "HD-03": "Consumers have the right to true information about products.",
+     "HD-04": "/kənˈsumərz hæv ðə raɪt tɪ tru ˌɪnˌfɔrˈmeɪʃən əˈbaʊt ˈprɑdəkts/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Giữ hoá đơn giúp bạn có thể đổi hoặc trả hàng khi cần.",
+     "HD-03": "Keeping your receipt lets you exchange or return items when needed.",
+     "HD-04": "/ˈkipɪŋ jʊr rɪˈsit lɛts ju ɪksˈʧeɪnʤ ər rɪˈtərn ˈaɪtəmz wɪn ˈnidɪd/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Người gây thiệt hại cho người khác thường phải bồi thường.",
+     "HD-03": "A person who causes damage to others usually must pay compensation.",
+     "HD-04": "/ə ˈpərsən hu ˈkɔzɪz ˈdæmɪʤ tɪ ˈəðərz ˈjuʒəwəli məst peɪ ˌkɑmpənˈseɪʃən/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Bản quyền bảo vệ tác phẩm của nhà văn, nhạc sĩ và nghệ sĩ.",
+     "HD-03": "Copyright protects the work of writers, musicians and artists.",
+     "HD-04": "/ˈkɑpiˌraɪt prəˈtɛkts ðə wərk əv ˈraɪtərz, mjuˈzɪʃənz ənd ˈɑrtɪsts/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Khi có vấn đề pháp lý phức tạp, bạn nên hỏi ý kiến luật sư.",
+     "HD-03": "For a complex legal problem, you should ask a lawyer for advice.",
+     "HD-04": "/fər ə ˈkɑmplɛks ˈligəl ˈprɑbləm, ju ʃʊd æsk ə ˈlɔjər fər ədˈvaɪs/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Người thuê nhà và chủ nhà đều có quyền và nghĩa vụ riêng.",
+     "HD-03": "Tenants and landlords both have their own rights and duties.",
+     "HD-04": "/ˈtɛnənts ənd ˈlænˌdlɔrdz boʊθ hæv ðɛr oʊn raɪts ənd ˈdutiz/"
+    }
+   ],
+   "IPA": []
+  },
+  "charactor": [
+   {
+    "type": "A1",
+    "fsp": "Hợp đồng là một thoả thuận mà các bên phải tôn trọng.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Quốc Tuấn",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "A contract is an agreement that all parties must respect."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Hợp đồng là một thoả thuận mà các bên phải tôn trọng.",
+      "id": "C1000_17-4-01"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Người bán phải thực hiện đúng chế độ bảo hành đã cam kết cho sản phẩm.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Kim Thanh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Sellers must honor the warranty they promise for their products."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Người bán phải thực hiện đúng chế độ bảo hành đã cam kết cho sản phẩm.",
+      "id": "C1000_17-4-02"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Một thoả thuận bằng văn bản dễ chứng minh hơn một lời hứa miệng.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Đoan Trang",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "A written agreement is easier to prove than a spoken promise."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Một thoả thuận bằng văn bản dễ chứng minh hơn một lời hứa miệng.",
+      "id": "C1000_17-4-03"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Hợp đồng chỉ có giá trị khi các bên tự nguyện đồng ý.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Minh Triết",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "A contract is valid only when the parties agree freely."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Hợp đồng chỉ có giá trị khi các bên tự nguyện đồng ý.",
+      "id": "C1000_17-4-04"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Người tiêu dùng có quyền được biết thông tin đúng về sản phẩm.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Thiện Minh",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Consumers have the right to true information about products."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Người tiêu dùng có quyền được biết thông tin đúng về sản phẩm.",
+      "id": "C1000_17-4-05"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Giữ hoá đơn giúp bạn có thể đổi hoặc trả hàng khi cần.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Thùy Dung",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Keeping your receipt lets you exchange or return items when needed."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Giữ hoá đơn giúp bạn có thể đổi hoặc trả hàng khi cần.",
+      "id": "C1000_17-4-06"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Người gây thiệt hại cho người khác thường phải bồi thường.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Quỳnh Anh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "A person who causes damage to others usually must pay compensation."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Người gây thiệt hại cho người khác thường phải bồi thường.",
+      "id": "C1000_17-4-07"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Bản quyền bảo vệ tác phẩm của nhà văn, nhạc sĩ và nghệ sĩ.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Thái Sơn",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Copyright protects the work of writers, musicians and artists."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Bản quyền bảo vệ tác phẩm của nhà văn, nhạc sĩ và nghệ sĩ.",
+      "id": "C1000_17-4-08"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Khi có vấn đề pháp lý phức tạp, bạn nên hỏi ý kiến luật sư.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Hải Đăng",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "For a complex legal problem, you should ask a lawyer for advice."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Khi có vấn đề pháp lý phức tạp, bạn nên hỏi ý kiến luật sư.",
+      "id": "C1000_17-4-09"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Người thuê nhà và chủ nhà đều có quyền và nghĩa vụ riêng.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Thục Đoan",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Tenants and landlords both have their own rights and duties."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Người thuê nhà và chủ nhà đều có quyền và nghĩa vụ riêng.",
+      "id": "C1000_17-4-10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c1000-17-5",
+  "ListenList": [],
+  "typeSets": [
+   "A1"
+  ],
+  "SEO": {
+   "seo": {
+    "metaTitle": "Bảng 5 · An toàn & ứng xử nơi công cộng",
+    "metaDescription": "1000 câu: nghe tiếng Việt, nói tiếng Anh",
+    "keywords": [
+     "1000 câu tiếng Anh"
+    ]
+   }
+  },
+  "HDTB": {
+   "IF": {
+    "IFname": "Bảng 5 · An toàn & ứng xử nơi công cộng",
+    "IFdes": "Bài 17 · Xã hội & pháp luật cơ bản",
+    "IF-audiocode": "C1000_17-5"
+   },
+   "HD": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 5 · An toàn & ứng xử nơi công cộng",
+     "HD-03": "Bài 17 · Xã hội & pháp luật cơ bản",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Luật giao thông tồn tại để bảo vệ tính mạng của mọi người.",
+     "HD-03": "Traffic laws exist to protect the lives of everyone.",
+     "HD-04": "/ˈtræfɪk lɔz ɪgˈzɪst tɪ prəˈtɛkt ðə lɪvz əv ˈɛvriˌwən/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Đội mũ bảo hiểm giúp giảm mạnh nguy cơ chấn thương đầu.",
+     "HD-03": "Wearing a helmet greatly reduces the risk of head injuries.",
+     "HD-04": "/ˈwɛrɪŋ ə ˈhɛlmət ˈgreɪtli rɪˈdusɪz ðə rɪsk əv hɛd ˈɪnʤəriz/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Lái xe khi say rượu là rất nguy hiểm và trái luật.",
+     "HD-03": "Drunk driving is very dangerous and against the law.",
+     "HD-04": "/drəŋk ˈdraɪvɪŋ ɪz ˈvɛri ˈdeɪnʤərəs ənd əˈgɛnst ðə lɔ/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Xả rác nơi công cộng làm hại môi trường và sức khoẻ cộng đồng.",
+     "HD-03": "Littering in public places harms the environment and public health.",
+     "HD-04": "/ˈlɪtərɪŋ ɪn ˈpəblɪk ˈpleɪsɪz hɑrmz ðə ɪnˈvaɪrənmənt ənd ˈpəblɪk hɛlθ/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Đăng thông tin sai sự thật trên mạng có thể gây hại cho người khác.",
+     "HD-03": "Posting false information online can cause harm to other people.",
+     "HD-04": "/ˈpoʊstɪŋ fɔls ˌɪnˌfɔrˈmeɪʃən ˈɔnˌlaɪn kən kɔz hɑrm tɪ ˈəðər ˈpipəl/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Bắt nạt trên mạng có thể gây tổn thương sâu sắc cho nạn nhân.",
+     "HD-03": "Online bullying can deeply hurt its victims.",
+     "HD-04": "/ˈɔnˌlaɪn ˈbʊliɪŋ kən ˈdipli hərt ɪts ˈvɪktɪmz/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Bạn không nên chia sẻ ảnh của người khác khi chưa được phép.",
+     "HD-03": "You should not share other people's photos without permission.",
+     "HD-04": "/ju ʃʊd nɑt ʃɛr ˈəðər ˈpipəlz ˈfoʊˌtoʊz wɪˈθaʊt pərˈmɪʃən/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Khi chứng kiến tội phạm, bạn nên báo cho cảnh sát.",
+     "HD-03": "When you witness a crime, you should report it to the police.",
+     "HD-04": "/wɪn ju ˈwɪtnəs ə kraɪm, ju ʃʊd rɪˈpɔrt ɪt tɪ ðə pəˈlis/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Cảnh sát có nhiệm vụ giữ gìn trật tự và an toàn xã hội.",
+     "HD-03": "The police have the duty to keep public order and safety.",
+     "HD-04": "/ðə pəˈlis hæv ðə ˈduti tɪ kip ˈpəblɪk ˈɔrdər ənd ˈseɪfti/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Kiên nhẫn xếp hàng là biểu hiện của cách cư xử văn minh nơi công cộng.",
+     "HD-03": "Waiting patiently in line is a sign of good public manners.",
+     "HD-04": "/ˈweɪtɪŋ ˈpeɪʃəntli ɪn laɪn ɪz ə saɪn əv gʊd ˈpəblɪk ˈmænərz/"
+    }
+   ],
+   "TB": [],
+   "TV": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 5 · An toàn & ứng xử nơi công cộng",
+     "HD-03": "Bài 17 · Xã hội & pháp luật cơ bản",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Luật giao thông tồn tại để bảo vệ tính mạng của mọi người.",
+     "HD-03": "Traffic laws exist to protect the lives of everyone.",
+     "HD-04": "/ˈtræfɪk lɔz ɪgˈzɪst tɪ prəˈtɛkt ðə lɪvz əv ˈɛvriˌwən/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Đội mũ bảo hiểm giúp giảm mạnh nguy cơ chấn thương đầu.",
+     "HD-03": "Wearing a helmet greatly reduces the risk of head injuries.",
+     "HD-04": "/ˈwɛrɪŋ ə ˈhɛlmət ˈgreɪtli rɪˈdusɪz ðə rɪsk əv hɛd ˈɪnʤəriz/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Lái xe khi say rượu là rất nguy hiểm và trái luật.",
+     "HD-03": "Drunk driving is very dangerous and against the law.",
+     "HD-04": "/drəŋk ˈdraɪvɪŋ ɪz ˈvɛri ˈdeɪnʤərəs ənd əˈgɛnst ðə lɔ/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Xả rác nơi công cộng làm hại môi trường và sức khoẻ cộng đồng.",
+     "HD-03": "Littering in public places harms the environment and public health.",
+     "HD-04": "/ˈlɪtərɪŋ ɪn ˈpəblɪk ˈpleɪsɪz hɑrmz ðə ɪnˈvaɪrənmənt ənd ˈpəblɪk hɛlθ/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Đăng thông tin sai sự thật trên mạng có thể gây hại cho người khác.",
+     "HD-03": "Posting false information online can cause harm to other people.",
+     "HD-04": "/ˈpoʊstɪŋ fɔls ˌɪnˌfɔrˈmeɪʃən ˈɔnˌlaɪn kən kɔz hɑrm tɪ ˈəðər ˈpipəl/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Bắt nạt trên mạng có thể gây tổn thương sâu sắc cho nạn nhân.",
+     "HD-03": "Online bullying can deeply hurt its victims.",
+     "HD-04": "/ˈɔnˌlaɪn ˈbʊliɪŋ kən ˈdipli hərt ɪts ˈvɪktɪmz/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Bạn không nên chia sẻ ảnh của người khác khi chưa được phép.",
+     "HD-03": "You should not share other people's photos without permission.",
+     "HD-04": "/ju ʃʊd nɑt ʃɛr ˈəðər ˈpipəlz ˈfoʊˌtoʊz wɪˈθaʊt pərˈmɪʃən/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Khi chứng kiến tội phạm, bạn nên báo cho cảnh sát.",
+     "HD-03": "When you witness a crime, you should report it to the police.",
+     "HD-04": "/wɪn ju ˈwɪtnəs ə kraɪm, ju ʃʊd rɪˈpɔrt ɪt tɪ ðə pəˈlis/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Cảnh sát có nhiệm vụ giữ gìn trật tự và an toàn xã hội.",
+     "HD-03": "The police have the duty to keep public order and safety.",
+     "HD-04": "/ðə pəˈlis hæv ðə ˈduti tɪ kip ˈpəblɪk ˈɔrdər ənd ˈseɪfti/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Kiên nhẫn xếp hàng là biểu hiện của cách cư xử văn minh nơi công cộng.",
+     "HD-03": "Waiting patiently in line is a sign of good public manners.",
+     "HD-04": "/ˈweɪtɪŋ ˈpeɪʃəntli ɪn laɪn ɪz ə saɪn əv gʊd ˈpəblɪk ˈmænərz/"
+    }
+   ],
+   "IPA": []
+  },
+  "charactor": [
+   {
+    "type": "A1",
+    "fsp": "Luật giao thông tồn tại để bảo vệ tính mạng của mọi người.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Trúc Ly",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Traffic laws exist to protect the lives of everyone."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Luật giao thông tồn tại để bảo vệ tính mạng của mọi người.",
+      "id": "C1000_17-5-01"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Đội mũ bảo hiểm giúp giảm mạnh nguy cơ chấn thương đầu.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Đức Trí",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Wearing a helmet greatly reduces the risk of head injuries."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Đội mũ bảo hiểm giúp giảm mạnh nguy cơ chấn thương đầu.",
+      "id": "C1000_17-5-02"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Lái xe khi say rượu là rất nguy hiểm và trái luật.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Thiền Tâm Đức",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Drunk driving is very dangerous and against the law."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Lái xe khi say rượu là rất nguy hiểm và trái luật.",
+      "id": "C1000_17-5-03"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Xả rác nơi công cộng làm hại môi trường và sức khoẻ cộng đồng.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Mỹ Duyên",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Littering in public places harms the environment and public health."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Xả rác nơi công cộng làm hại môi trường và sức khoẻ cộng đồng.",
+      "id": "C1000_17-5-04"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Đăng thông tin sai sự thật trên mạng có thể gây hại cho người khác.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Mai Anh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Posting false information online can cause harm to other people."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Đăng thông tin sai sự thật trên mạng có thể gây hại cho người khác.",
+      "id": "C1000_17-5-05"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Bắt nạt trên mạng có thể gây tổn thương sâu sắc cho nạn nhân.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Adam",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Online bullying can deeply hurt its victims."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Bắt nạt trên mạng có thể gây tổn thương sâu sắc cho nạn nhân.",
+      "id": "C1000_17-5-06"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Bạn không nên chia sẻ ảnh của người khác khi chưa được phép.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Minh Đức",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "You should not share other people's photos without permission."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Bạn không nên chia sẻ ảnh của người khác khi chưa được phép.",
+      "id": "C1000_17-5-07"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Khi chứng kiến tội phạm, bạn nên báo cho cảnh sát.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Kim Thanh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "When you witness a crime, you should report it to the police."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Khi chứng kiến tội phạm, bạn nên báo cho cảnh sát.",
+      "id": "C1000_17-5-08"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Cảnh sát có nhiệm vụ giữ gìn trật tự và an toàn xã hội.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Ngọc Huyền",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "The police have the duty to keep public order and safety."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Cảnh sát có nhiệm vụ giữ gìn trật tự và an toàn xã hội.",
+      "id": "C1000_17-5-09"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Kiên nhẫn xếp hàng là biểu hiện của cách cư xử văn minh nơi công cộng.",
+    "img": "/ren-luyen/svg/c1000-17.svg",
+    "name": "Minh Triết",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Waiting patiently in line is a sign of good public manners."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Kiên nhẫn xếp hàng là biểu hiện của cách cư xử văn minh nơi công cộng.",
+      "id": "C1000_17-5-10"
+     }
+    ]
+   }
+  ]
+ }
+]

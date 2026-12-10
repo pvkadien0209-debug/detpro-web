@@ -1,0 +1,69 @@
+{
+ "id": "14-1",
+ "ten": "Bài 14 · Bảng 1 · Máy tính hoạt động thế nào",
+ "tenEn": "How Computers Work",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "dong": [
+  {
+   "vi": "Máy tính lưu mọi thông tin dưới dạng các số một và số không.",
+   "en": "A computer stores all information as ones and zeros.",
+   "ipa": "/ə kəmˈpjutər stɔrz ɔl ˌɪnˌfɔrˈmeɪʃən ɛz wənz ənd ˈzɪroʊz/",
+   "am": "/audio/C1000/C1000_14-1-01.mp3"
+  },
+  {
+   "vi": "Bộ xử lý là bộ phận của máy tính thực hiện các lệnh.",
+   "en": "The processor is the part of a computer that follows instructions.",
+   "ipa": "/ðə ˈprɑˌsɛsər ɪz ðə pɑrt əv ə kəmˈpjutər ðət ˈfɑloʊz ˌɪnˈstrəkʃənz/",
+   "am": "/audio/C1000/C1000_14-1-02.mp3"
+  },
+  {
+   "vi": "Bộ nhớ giữ dữ liệu tạm thời, còn bộ lưu trữ giữ tệp cả khi đã tắt nguồn.",
+   "en": "Memory holds data temporarily, while storage keeps files after the power is off.",
+   "ipa": "/ˈmɛməri hoʊldz ˈdætə ˌtɛmpərˈɛrəli, waɪl ˈstɔrɪʤ kips faɪlz ˈæftər ðə paʊər ɪz ɔf/",
+   "am": "/audio/C1000/C1000_14-1-03.mp3"
+  },
+  {
+   "vi": "Phần mềm là tập hợp các lệnh cho phần cứng biết phải làm gì.",
+   "en": "Software is a set of instructions that tells hardware what to do.",
+   "ipa": "/ˈsɔfˌwɛr ɪz ə sɛt əv ˌɪnˈstrəkʃənz ðət tɛlz ˈhɑrdˌwɛr wət tɪ du/",
+   "am": "/audio/C1000/C1000_14-1-04.mp3"
+  },
+  {
+   "vi": "Hệ điều hành quản lý phần cứng và chạy các chương trình khác.",
+   "en": "An operating system manages the hardware and runs other programs.",
+   "ipa": "/ən ˈɔpərˌeɪtɪŋ ˈsɪstəm ˈmænɪʤɪz ðə ˈhɑrdˌwɛr ənd rənz ˈəðər ˈproʊˌgræmz/",
+   "am": "/audio/C1000/C1000_14-1-05.mp3"
+  },
+  {
+   "vi": "Bàn phím và chuột là thiết bị nhập liệu cho máy tính.",
+   "en": "A keyboard and a mouse are input devices for a computer.",
+   "ipa": "/ə ˈkiˌbɔrd ənd ə maʊs ər ˈɪnˌpʊt dɪˈvaɪsɪz fər ə kəmˈpjutər/",
+   "am": "/audio/C1000/C1000_14-1-06.mp3"
+  },
+  {
+   "vi": "Điện thoại thông minh là một chiếc máy tính nhỏ có điện thoại, máy ảnh và cảm biến.",
+   "en": "A smartphone is a small computer with a phone, camera and sensors.",
+   "ipa": "/ə ˈsmɑrtˌfoʊn ɪz ə smɔl kəmˈpjutər wɪθ ə foʊn, ˈkæmərə ənd ˈsɛnsərz/",
+   "am": "/audio/C1000/C1000_14-1-07.mp3"
+  },
+  {
+   "vi": "Cập nhật phần mềm thường xuyên giúp sửa lỗi và vá các lỗ hổng bảo mật.",
+   "en": "Updating software regularly fixes errors and closes security holes.",
+   "ipa": "/ˈəpˌdeɪtɪŋ ˈsɔfˌwɛr ˈrɛgjələrli ˈfɪksɪz ˈɛrərz ənd ˈkloʊzɪz sɪˈkjʊrəti hoʊlz/",
+   "am": "/audio/C1000/C1000_14-1-08.mp3"
+  },
+  {
+   "vi": "Trí tuệ nhân tạo cho phép máy tính học các quy luật từ lượng dữ liệu lớn.",
+   "en": "Artificial intelligence lets computers learn patterns from large amounts of data.",
+   "ipa": "/ˌɑrtəˈfɪʃəl ˌɪnˈtɛləʤəns lɛts kəmˈpjutərz lərn ˈpætərnz frəm lɑrʤ əˈmaʊnts əv ˈdætə/",
+   "am": "/audio/C1000/C1000_14-1-09.mp3"
+  },
+  {
+   "vi": "Những máy tính điện tử đầu tiên to bằng cả một căn phòng.",
+   "en": "The first electronic computers were as big as a whole room.",
+   "ipa": "/ðə fərst ˌɪˌlɛkˈtrɑnɪk kəmˈpjutərz wər ɛz bɪg ɛz ə hoʊl rum/",
+   "am": "/audio/C1000/C1000_14-1-10.mp3"
+  }
+ ]
+}

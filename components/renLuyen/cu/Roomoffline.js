@@ -174,7 +174,15 @@ const Room = ({ setSttRoom }) => {
           console.warn('Failed to parse "a" parameter:', error.message);
         }
       }
-      const random = params.get("random") === "true";
+      // #1241 anh 10/12: "Thứ tự câu" trong Cài đặt (localStorage hkt.phong.tron = "1" ngẫu nhiên); ?random=true/false vẫn thắng
+      let random = params.get("random") === "true";
+      if (params.get("random") !== "false" && !random) {
+        try {
+          random = localStorage.getItem("hkt.phong.tron") === "1";
+        } catch {
+          /* bỏ qua */
+        }
+      }
 
       const get_data = interleaveCharacters(
         data,
@@ -185,7 +193,7 @@ const Room = ({ setSttRoom }) => {
         params.get("fsp"),
       );
       setDataPracticingCharactor(get_data.interleaveCharacters_DATA);
-      setIndexSets(get_data.IndexSets);
+      setIndexSets(get_data.indexSet_DATA || get_data.IndexSets); // #1241 sửa: trước đọc nhầm tên → không bao giờ trộn
       setAllHDTBIPA(get_data.all_HDTB_IPA);
       setAllHDTBHD(get_data.all_HDTB_HD);
     } catch (error) {
@@ -727,7 +735,8 @@ function interleaveCharacters(
     Array.isArray(e?.HDTB?.HD) ? e.HDTB.HD : [],
   );
   let getdata_indexSet = [];
-  if (random === "true") {
+  if (random === true || random === "true") {
+    // #1241 sửa: random truyền vào là true/false (trước so với chuỗi "true" → không bao giờ trộn)
     getdata_indexSet = generateRandomArray(arrRes.length, true);
   } else {
     getdata_indexSet = generateRandomArray(arrRes.length, false);

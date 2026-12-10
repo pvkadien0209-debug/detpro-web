@@ -1,0 +1,69 @@
+{
+ "id": "13-1",
+ "ten": "Bài 13 · Bảng 1 · Nhiệt và nhiệt độ",
+ "tenEn": "Heat and Temperature",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "dong": [
+  {
+   "vi": "Ở mực nước biển, nước sôi ở một trăm độ C.",
+   "en": "Water boils at one hundred degrees Celsius at sea level.",
+   "ipa": "/ˈwɔtər bɔɪlz æt wən ˈhənərd dɪˈgriz ˈsɛlsiəs æt si ˈlɛvəl/",
+   "am": "/audio/C1000/C1000_13-1-01.mp3"
+  },
+  {
+   "vi": "Nước đóng băng thành đá ở không độ C.",
+   "en": "Water freezes into ice at zero degrees Celsius.",
+   "ipa": "/ˈwɔtər ˈfrizɪz ˈɪntu aɪs æt ˈziroʊ dɪˈgriz ˈsɛlsiəs/",
+   "am": "/audio/C1000/C1000_13-1-02.mp3"
+  },
+  {
+   "vi": "Trên núi cao, nước sôi ở nhiệt độ thấp hơn.",
+   "en": "On high mountains, water boils at a lower temperature.",
+   "ipa": "/ɔn haɪ ˈmaʊntənz, ˈwɔtər bɔɪlz æt ə loʊər ˈtɛmpərəʧər/",
+   "am": "/audio/C1000/C1000_13-1-03.mp3"
+  },
+  {
+   "vi": "Kim loại có cảm giác lạnh hơn gỗ vì nó dẫn nhiệt đi nhanh hơn.",
+   "en": "Metal feels colder than wood because it carries heat away faster.",
+   "ipa": "/ˈmɛtəl filz ˈkoʊldər ðən wʊd bɪˈkəz ɪt ˈkɛriz hit əˈweɪ ˈfæstər/",
+   "am": "/audio/C1000/C1000_13-1-04.mp3"
+  },
+  {
+   "vi": "Hầu hết vật liệu nở ra khi nóng lên và co lại khi nguội đi.",
+   "en": "Most materials expand when they get hot and shrink when they cool.",
+   "ipa": "/moʊst məˈtɪriəlz ɪkˈspænd wɪn ðeɪ gɪt hɑt ənd ʃrɪŋk wɪn ðeɪ kul/",
+   "am": "/audio/C1000/C1000_13-1-05.mp3"
+  },
+  {
+   "vi": "Quần áo màu tối hấp thụ nhiều ánh nắng hơn quần áo màu sáng.",
+   "en": "Dark clothes absorb more sunlight than light colored clothes.",
+   "ipa": "/dɑrk kloʊðz əbˈzɔrb mɔr ˈsənˌlaɪt ðən laɪt ˈkələrd kloʊðz/",
+   "am": "/audio/C1000/C1000_13-1-06.mp3"
+  },
+  {
+   "vi": "Đổ mồ hôi làm mát cơ thể vì nước bay hơi mang nhiệt đi.",
+   "en": "Sweating cools the body because evaporating water takes heat away.",
+   "ipa": "/ˈswɛtɪŋ kulz ðə ˈbɑdi bɪˈkəz ɪˈvæpərˌeɪtɪŋ ˈwɔtər teɪks hit əˈweɪ/",
+   "am": "/audio/C1000/C1000_13-1-07.mp3"
+  },
+  {
+   "vi": "Không khí nóng bốc lên vì nó có khối lượng riêng nhỏ hơn không khí lạnh.",
+   "en": "Hot air rises because it is less dense than cold air.",
+   "ipa": "/hɑt ɛr ˈraɪzɪz bɪˈkəz ɪt ɪz lɛs dɛns ðən koʊld ɛr/",
+   "am": "/audio/C1000/C1000_13-1-08.mp3"
+  },
+  {
+   "vi": "Bình giữ nhiệt giữ đồ uống nóng bằng cách làm chậm sự thoát nhiệt.",
+   "en": "A vacuum flask keeps drinks hot by slowing down heat loss.",
+   "ipa": "/ə ˈvækjum flæsk kips drɪŋks hɑt baɪ sloʊɪŋ daʊn hit lɔs/",
+   "am": "/audio/C1000/C1000_13-1-09.mp3"
+  },
+  {
+   "vi": "Nước đá nổi trên nước vì nó có khối lượng riêng nhỏ hơn nước lỏng.",
+   "en": "Ice floats on water because it is less dense than liquid water.",
+   "ipa": "/aɪs floʊts ɔn ˈwɔtər bɪˈkəz ɪt ɪz lɛs dɛns ðən ˈlɪkwɪd ˈwɔtər/",
+   "am": "/audio/C1000/C1000_13-1-10.mp3"
+  }
+ ]
+}

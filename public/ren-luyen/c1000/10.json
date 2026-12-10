@@ -1,0 +1,386 @@
+{
+ "id": "10",
+ "ten": "Bài 10 · Trái Đất, thời tiết & khí hậu",
+ "tenEn": "Earth, Weather and Climate",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "bang": [
+  {
+   "id": "10-1",
+   "so": 1,
+   "ten": "Cấu tạo và chuyển động của Trái Đất"
+  },
+  {
+   "id": "10-2",
+   "so": 2,
+   "ten": "Động đất, núi lửa và núi"
+  },
+  {
+   "id": "10-3",
+   "so": 3,
+   "ten": "Thời tiết và vòng tuần hoàn nước"
+  },
+  {
+   "id": "10-4",
+   "so": 4,
+   "ten": "Bão và thời tiết cực đoan"
+  },
+  {
+   "id": "10-5",
+   "so": 5,
+   "ten": "Khí hậu và biến đổi khí hậu"
+  }
+ ],
+ "dong": [
+  {
+   "vi": "Trái Đất khoảng bốn tỷ rưỡi năm tuổi.",
+   "en": "The Earth is about four and a half billion years old.",
+   "ipa": "/ðə ərθ ɪz əˈbaʊt fɔr ənd ə hæf ˈbɪljən jɪrz oʊld/",
+   "am": "/audio/C1000/C1000_10-1-01.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Trái Đất gồm ba lớp chính là vỏ, lớp phủ và lõi.",
+   "en": "The Earth is made of three main layers, the crust, mantle and core.",
+   "ipa": "/ðə ərθ ɪz meɪd əv θri meɪn leɪərz, ðə krəst, ˈmæntəl ənd kɔr/",
+   "am": "/audio/C1000/C1000_10-1-02.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Chúng ta sống trên lớp vỏ, lớp ngoài cùng mỏng của Trái Đất.",
+   "en": "We live on the crust, the thin outer layer of the Earth.",
+   "ipa": "/wi lɪv ɔn ðə krəst, ðə θɪn ˈaʊtər leɪər əv ðə ərθ/",
+   "am": "/audio/C1000/C1000_10-1-03.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Lõi trong của Trái Đất ở thể rắn và chủ yếu là sắt.",
+   "en": "The Earth's inner core is solid and made mostly of iron.",
+   "ipa": "/ðə ərθs ˈɪnər kɔr ɪz ˈsɑləd ənd meɪd ˈmoʊstli əv aɪərn/",
+   "am": "/audio/C1000/C1000_10-1-04.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Trái Đất tự quay một vòng quanh trục mỗi ngày, tạo ra ngày và đêm.",
+   "en": "The Earth spins once on its axis every day, causing day and night.",
+   "ipa": "/ðə ərθ spɪnz wəns ɔn ɪts ˈæksəs ˈɛvəri deɪ, ˈkɔzɪŋ deɪ ənd naɪt/",
+   "am": "/audio/C1000/C1000_10-1-05.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Trái Đất mất khoảng ba trăm sáu mươi lăm ngày để quay quanh Mặt Trời.",
+   "en": "The Earth takes about three hundred and sixty-five days to orbit the sun.",
+   "ipa": "/ðə ərθ teɪks əˈbaʊt θri ˈhənərd ənd ˈsɪkstifaɪv deɪz tɪ ˈɔrbət ðə sən/",
+   "am": "/audio/C1000/C1000_10-1-06.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Các mùa xảy ra vì trục Trái Đất bị nghiêng.",
+   "en": "Seasons happen because the Earth is tilted on its axis.",
+   "ipa": "/ˈsizənz ˈhæpən bɪˈkəz ðə ərθ ɪz ˈtɪltɪd ɔn ɪts ˈæksəs/",
+   "am": "/audio/C1000/C1000_10-1-07.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Khi bắc bán cầu là mùa hè thì nam bán cầu là mùa đông.",
+   "en": "When it is summer in the north, it is winter in the south.",
+   "ipa": "/wɪn ɪt ɪz ˈsəmər ɪn ðə nɔrθ, ɪt ɪz ˈwɪntər ɪn ðə saʊθ/",
+   "am": "/audio/C1000/C1000_10-1-08.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Khí quyển là một lớp khí bao quanh Trái Đất.",
+   "en": "The atmosphere is a layer of gases that surrounds the Earth.",
+   "ipa": "/ðə ˈætməsˌfɪr ɪz ə leɪər əv ˈgæsɪz ðət səraʊndz ðə ərθ/",
+   "am": "/audio/C1000/C1000_10-1-09.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Không khí ta thở chủ yếu là khí ni-tơ, với khoảng một phần năm là ô-xy.",
+   "en": "The air we breathe is mostly nitrogen, with about one fifth oxygen.",
+   "ipa": "/ðə ɛr wi brið ɪz ˈmoʊstli ˈnaɪtrəʤən, wɪθ əˈbaʊt wən fɪθ ˈɑksɪʤən/",
+   "am": "/audio/C1000/C1000_10-1-10.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Vỏ Trái Đất bị vỡ thành những mảng khổng lồ gọi là mảng kiến tạo.",
+   "en": "The Earth's crust is broken into huge pieces called tectonic plates.",
+   "ipa": "/ðə ərθs krəst ɪz ˈbroʊkən ˈɪntu juʤ ˈpisɪz kɔld tɛkˈtɑnɪk pleɪts/",
+   "am": "/audio/C1000/C1000_10-2-01.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Các mảng kiến tạo di chuyển chậm, chỉ vài xen-ti-mét mỗi năm.",
+   "en": "Tectonic plates move slowly, only a few centimeters each year.",
+   "ipa": "/tɛkˈtɑnɪk pleɪts muv ˈsloʊli, ˈoʊnli ə fju ˈsɛntəˌmitərz iʧ jɪr/",
+   "am": "/audio/C1000/C1000_10-2-02.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Phần lớn động đất xảy ra gần rìa các mảng kiến tạo.",
+   "en": "Most earthquakes happen near the edges of tectonic plates.",
+   "ipa": "/moʊst ˈərθkˌweɪks ˈhæpən nɪr ðə ˈɛʤɪz əv tɛkˈtɑnɪk pleɪts/",
+   "am": "/audio/C1000/C1000_10-2-03.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Núi lửa hình thành ở nơi đá nóng chảy trồi lên bề mặt.",
+   "en": "A volcano forms where hot melted rock rises to the surface.",
+   "ipa": "/ə vɑlˈkeɪnoʊ fɔrmz wɛr hɑt ˈmɛltɪd rɑk ˈraɪzɪz tɪ ðə ˈsərfəs/",
+   "am": "/audio/C1000/C1000_10-2-04.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Đá nóng chảy dưới lòng đất gọi là mắc-ma, còn trên mặt đất gọi là dung nham.",
+   "en": "Melted rock is called magma underground and lava above the ground.",
+   "ipa": "/ˈmɛltɪd rɑk ɪz kɔld ˈmægmə ˈəndərˌgraʊnd ənd ˈlɑvə əˈbəv ðə graʊnd/",
+   "am": "/audio/C1000/C1000_10-2-05.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Nhiều núi lửa nằm quanh Thái Bình Dương, trong vùng Vành đai Lửa.",
+   "en": "Many volcanoes lie around the Pacific in the Ring of Fire.",
+   "ipa": "/ˈmɛni vɑlˈkeɪnoʊz laɪ əraʊnd ðə pəˈsɪfɪk ɪn ðə rɪŋ əv faɪər/",
+   "am": "/audio/C1000/C1000_10-2-06.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Một trận động đất dưới biển có thể gây ra con sóng khổng lồ gọi là sóng thần.",
+   "en": "An earthquake under the sea can cause a giant wave called a tsunami.",
+   "ipa": "/ən ˈərθkˌweɪk ˈəndər ðə si kən kɔz ə ʤaɪənt weɪv kɔld ə tsuˈnɑmi/",
+   "am": "/audio/C1000/C1000_10-2-07.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Khi động đất, nấp dưới một chiếc bàn chắc chắn sẽ an toàn hơn.",
+   "en": "During an earthquake, it is safer to take cover under a strong table.",
+   "ipa": "/ˈdʊrɪŋ ən ˈərθkˌweɪk, ɪt ɪz ˈseɪfər tɪ teɪk ˈkəvər ˈəndər ə strɔŋ ˈteɪbəl/",
+   "am": "/audio/C1000/C1000_10-2-08.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Đỉnh Ê-vơ-rét là ngọn núi cao nhất thế giới tính từ mực nước biển.",
+   "en": "Mount Everest is the highest mountain above sea level in the world.",
+   "ipa": "/maʊnt ˈɛvərəst ɪz ðə haɪəst ˈmaʊntən əˈbəv si ˈlɛvəl ɪn ðə wərld/",
+   "am": "/audio/C1000/C1000_10-2-09.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Dãy Hi-ma-lay-a hình thành khi mảng Ấn Độ va chạm với mảng Á-Âu.",
+   "en": "The Himalayas formed when the Indian plate collided with the Eurasian plate.",
+   "ipa": "/ðə ˌhɪməˈleɪəs fɔrmd wɪn ðə ˈɪndiən pleɪt kəˈlaɪdɪd wɪθ ðə jʊˈreɪʒɪn pleɪt/",
+   "am": "/audio/C1000/C1000_10-2-10.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Thời tiết là trạng thái của không khí tại một nơi và thời điểm nhất định.",
+   "en": "Weather is the state of the air at a certain place and time.",
+   "ipa": "/ˈwɛðər ɪz ðə steɪt əv ðə ɛr æt ə ˈsərtən pleɪs ənd taɪm/",
+   "am": "/audio/C1000/C1000_10-3-01.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Mặt Trời làm nóng nước ở biển và hồ, biến nó thành hơi nước.",
+   "en": "The sun heats water in oceans and lakes, turning it into vapor.",
+   "ipa": "/ðə sən hits ˈwɔtər ɪn ˈoʊʃənz ənd leɪks, ˈtərnɪŋ ɪt ˈɪntu ˈveɪpər/",
+   "am": "/audio/C1000/C1000_10-3-02.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Mây hình thành khi hơi nước nguội đi và biến thành những giọt nhỏ li ti.",
+   "en": "Clouds form when water vapor cools and turns into tiny drops.",
+   "ipa": "/klaʊdz fɔrm wɪn ˈwɔtər ˈveɪpər kulz ənd tərnz ˈɪntu ˈtaɪni drɑps/",
+   "am": "/audio/C1000/C1000_10-3-03.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Khi các giọt nước trong mây trở nên nặng, chúng rơi xuống thành mưa.",
+   "en": "When the drops in clouds grow heavy, they fall as rain.",
+   "ipa": "/wɪn ðə drɑps ɪn klaʊdz groʊ ˈhɛvi, ðeɪ fɔl ɛz reɪn/",
+   "am": "/audio/C1000/C1000_10-3-04.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Tuyết hình thành khi hơi nước đóng băng thành tinh thể băng trong mây.",
+   "en": "Snow forms when water vapor freezes into ice crystals inside clouds.",
+   "ipa": "/snoʊ fɔrmz wɪn ˈwɔtər ˈveɪpər ˈfrizɪz ˈɪntu aɪs ˈkrɪstəlz ˌɪnˈsaɪd klaʊdz/",
+   "am": "/audio/C1000/C1000_10-3-05.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Gió là không khí di chuyển từ vùng áp suất cao đến vùng áp suất thấp.",
+   "en": "Wind is air moving from high pressure to low pressure.",
+   "ipa": "/wɪnd ɪz ɛr ˈmuvɪŋ frəm haɪ ˈprɛʃər tɪ loʊ ˈprɛʃər/",
+   "am": "/audio/C1000/C1000_10-3-06.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Tia chớp là một tia lửa điện khổng lồ trên bầu trời.",
+   "en": "Lightning is a giant spark of electricity in the sky.",
+   "ipa": "/ˈlaɪtnɪŋ ɪz ə ʤaɪənt spɑrk əv ɪˌlɛkˈtrɪsəti ɪn ðə skaɪ/",
+   "am": "/audio/C1000/C1000_10-3-07.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Ta nghe tiếng sấm sau khi thấy chớp vì ánh sáng đi nhanh hơn âm thanh.",
+   "en": "We hear thunder after lightning because light travels faster than sound.",
+   "ipa": "/wi hir ˈθəndər ˈæftər ˈlaɪtnɪŋ bɪˈkəz laɪt ˈtrævəlz ˈfæstər ðən saʊnd/",
+   "am": "/audio/C1000/C1000_10-3-08.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Cầu vồng xuất hiện khi ánh nắng chiếu qua những giọt mưa.",
+   "en": "A rainbow appears when sunlight shines through drops of rain.",
+   "ipa": "/ə ˈreɪnˌboʊ əˈpɪrz wɪn ˈsənˌlaɪt ʃaɪnz θru drɑps əv reɪn/",
+   "am": "/audio/C1000/C1000_10-3-09.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Sương mù là một đám mây hình thành sát mặt đất.",
+   "en": "Fog is a cloud that forms close to the ground.",
+   "ipa": "/fɔg ɪz ə klaʊd ðət fɔrmz kloʊz tɪ ðə graʊnd/",
+   "am": "/audio/C1000/C1000_10-3-10.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Bão nhiệt đới hình thành trên vùng biển ấm.",
+   "en": "Tropical storms form over warm ocean water.",
+   "ipa": "/ˈtrɑpɪkəl stɔrmz fɔrm ˈoʊvər wɔrm ˈoʊʃən ˈwɔtər/",
+   "am": "/audio/C1000/C1000_10-4-01.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Bão lớn ở châu Á và bão lớn ở châu Mỹ là cùng một loại, chỉ khác tên gọi.",
+   "en": "Typhoons and hurricanes are the same kind of storm with different names.",
+   "ipa": "/ˌtaɪˈfunz ənd ˈhərəˌkeɪnz ər ðə seɪm kaɪnd əv stɔrm wɪθ ˈdɪfərənt neɪmz/",
+   "am": "/audio/C1000/C1000_10-4-02.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Vùng trung tâm yên tĩnh của một cơn bão nhiệt đới được gọi là mắt bão.",
+   "en": "The calm center of a tropical storm is called the eye.",
+   "ipa": "/ðə kɑm ˈsɛnər əv ə ˈtrɑpɪkəl stɔrm ɪz kɔld ðə aɪ/",
+   "am": "/audio/C1000/C1000_10-4-03.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Bão thường suy yếu nhanh sau khi đi vào đất liền.",
+   "en": "Storms usually weaken quickly after they move over land.",
+   "ipa": "/stɔrmz ˈjuʒəwəli ˈwikən ˈkwɪkli ˈæftər ðeɪ muv ˈoʊvər lænd/",
+   "am": "/audio/C1000/C1000_10-4-04.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Lốc xoáy là một cột không khí xoay tròn chạm xuống mặt đất.",
+   "en": "A tornado is a spinning column of air that touches the ground.",
+   "ipa": "/ə tɔrˈneɪˌdoʊ ɪz ə ˈspɪnɪŋ ˈkɑləm əv ɛr ðət ˈtəʧɪz ðə graʊnd/",
+   "am": "/audio/C1000/C1000_10-4-05.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Hạn hán là một thời gian dài có rất ít mưa.",
+   "en": "A drought is a long period with very little rain.",
+   "ipa": "/ə draʊt ɪz ə lɔŋ ˈpɪriəd wɪθ ˈvɛri ˈlɪtəl reɪn/",
+   "am": "/audio/C1000/C1000_10-4-06.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Mưa lớn trong thời gian ngắn có thể gây ra lũ quét.",
+   "en": "Heavy rain in a short time can cause flash floods.",
+   "ipa": "/ˈhɛvi reɪn ɪn ə ʃɔrt taɪm kən kɔz flæʃ flədz/",
+   "am": "/audio/C1000/C1000_10-4-07.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Trong đợt nắng nóng, mọi người nên uống nhiều nước.",
+   "en": "During a heat wave, people should drink plenty of water.",
+   "ipa": "/ˈdʊrɪŋ ə hit weɪv, ˈpipəl ʃʊd drɪŋk ˈplɛnti əv ˈwɔtər/",
+   "am": "/audio/C1000/C1000_10-4-08.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Người dự báo thời tiết dùng vệ tinh để theo dõi bão từ không gian.",
+   "en": "Weather forecasters use satellites to watch storms from space.",
+   "ipa": "/ˈwɛðər ˈfɔrˌkæstərz juz ˈsætəˌlaɪts tɪ wɔʧ stɔrmz frəm speɪs/",
+   "am": "/audio/C1000/C1000_10-4-09.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Mùa bão ở Việt Nam thường kéo dài từ tháng sáu đến tháng mười một.",
+   "en": "The storm season in Vietnam usually lasts from June to November.",
+   "ipa": "/ðə stɔrm ˈsizən ɪn viˌɛtˈnɑm ˈjuʒəwəli læsts frəm ʤun tɪ noʊˈvɛmbər/",
+   "am": "/audio/C1000/C1000_10-4-10.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Khí hậu là thời tiết trung bình của một nơi qua nhiều năm.",
+   "en": "Climate is the average weather of a place over many years.",
+   "ipa": "/ˈklaɪmɪt ɪz ðə ˈævərɪʤ ˈwɛðər əv ə pleɪs ˈoʊvər ˈmɛni jɪrz/",
+   "am": "/audio/C1000/C1000_10-5-01.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Những nơi gần xích đạo nóng quanh năm.",
+   "en": "Places near the equator are hot all year round.",
+   "ipa": "/ˈpleɪsɪz nɪr ðə ɪkˈweɪtər ər hɑt ɔl jɪr raʊnd/",
+   "am": "/audio/C1000/C1000_10-5-02.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Châu Nam Cực là châu lục lạnh nhất, nhiều gió nhất và khô nhất trên Trái Đất.",
+   "en": "Antarctica is the coldest, windiest and driest continent on Earth.",
+   "ipa": "/ˌæˈnɑrtɪkə ɪz ðə ˈkoʊldəst, ˈwɪndiɪst ənd draɪəst ˈkɑntənənt ɔn ərθ/",
+   "am": "/audio/C1000/C1000_10-5-03.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Miền Nam Việt Nam có hai mùa chính là mùa mưa và mùa khô.",
+   "en": "Southern Vietnam has two main seasons, a rainy season and a dry season.",
+   "ipa": "/ˈsəðərn viˌɛtˈnɑm həz tu meɪn ˈsizənz, ə ˈreɪni ˈsizən ənd ə draɪ ˈsizən/",
+   "am": "/audio/C1000/C1000_10-5-04.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Hiệu ứng nhà kính giữ cho Trái Đất đủ ấm để sự sống tồn tại.",
+   "en": "The greenhouse effect keeps the Earth warm enough for life.",
+   "ipa": "/ðə ˈgrinˌhaʊs ˈifɛkt kips ðə ərθ wɔrm ɪˈnəf fər laɪf/",
+   "am": "/audio/C1000/C1000_10-5-05.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Khí các-bon-níc và khí mê-tan là những khí nhà kính chính do con người thải ra.",
+   "en": "Carbon dioxide and methane are the main greenhouse gases from human activity.",
+   "ipa": "/ˈkɑrbən daɪˈɑkˌsaɪd ənd ˈmɛˌθeɪn ər ðə meɪn ˈgrinˌhaʊs ˈgæsɪz frəm ˈjumən ækˈtɪvɪti/",
+   "am": "/audio/C1000/C1000_10-5-06.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Đốt nhiên liệu hoá thạch là nguyên nhân chính gây biến đổi khí hậu ngày nay.",
+   "en": "Burning fossil fuels is the main cause of climate change today.",
+   "ipa": "/ˈbərnɪŋ ˈfɑsəl fjuəlz ɪz ðə meɪn kɔz əv ˈklaɪmɪt ʧeɪnʤ təˈdeɪ/",
+   "am": "/audio/C1000/C1000_10-5-07.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Trái Đất đã nóng lên hơn một độ kể từ cuối thế kỷ mười chín.",
+   "en": "Earth has warmed by more than one degree Celsius since the late nineteenth century.",
+   "ipa": "/ərθ həz wɔrmd baɪ mɔr ðən wən dɪˈgri ˈsɛlsiəs sɪns ðə leɪt ˈnaɪnˈtinθ ˈsɛnʧəri/",
+   "am": "/audio/C1000/C1000_10-5-08.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Khi khí hậu nóng lên, sông băng tan chảy và mực nước biển dâng cao.",
+   "en": "As the climate warms, glaciers melt and sea levels rise.",
+   "ipa": "/ɛz ðə ˈklaɪmɪt wɔrmz, ˈgleɪʃərz mɛlt ənd si ˈlɛvəlz raɪz/",
+   "am": "/audio/C1000/C1000_10-5-09.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Nước biển dâng đe doạ những vùng ven biển thấp như Đồng bằng sông Cửu Long.",
+   "en": "Rising sea levels threaten low coastal areas like the Mekong Delta.",
+   "ipa": "/ˈraɪzɪŋ si ˈlɛvəlz ˈθrɛtən loʊ ˈkoʊstəl ˈɛriəz laɪk ðə ˈmeɪkɑŋ ˈdɛltə/",
+   "am": "/audio/C1000/C1000_10-5-10.mp3",
+   "bang": 5
+  }
+ ]
+}

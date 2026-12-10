@@ -1,0 +1,386 @@
+{
+ "id": "16",
+ "ten": "Bài 16 · Địa lý & các quốc gia",
+ "tenEn": "Geography and Countries",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "bang": [
+  {
+   "id": "16-1",
+   "so": 1,
+   "ten": "Châu lục và đại dương"
+  },
+  {
+   "id": "16-2",
+   "so": 2,
+   "ten": "Núi, sông, hồ và hoang mạc"
+  },
+  {
+   "id": "16-3",
+   "so": 3,
+   "ten": "Khí hậu và thiên nhiên"
+  },
+  {
+   "id": "16-4",
+   "so": 4,
+   "ten": "Các quốc gia và thủ đô"
+  },
+  {
+   "id": "16-5",
+   "so": 5,
+   "ten": "Việt Nam và Đông Nam Á"
+  }
+ ],
+ "dong": [
+  {
+   "vi": "Trên Trái Đất có bảy châu lục.",
+   "en": "There are seven continents on Earth.",
+   "ipa": "/ðɛr ər ˈsɛvən ˈkɑntənənts ɔn ərθ/",
+   "am": "/audio/C1000/C1000_16-1-01.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Châu Á là châu lục lớn nhất cả về diện tích lẫn dân số.",
+   "en": "Asia is the largest continent by both area and population.",
+   "ipa": "/ˈeɪʒə ɪz ðə ˈlɑrʤəst ˈkɑntənənt baɪ boʊθ ˈɛriə ənd ˌpɑpjəˈleɪʃən/",
+   "am": "/audio/C1000/C1000_16-1-02.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Châu Phi có nhiều quốc gia hơn bất kỳ châu lục nào khác.",
+   "en": "Africa has more countries than any other continent.",
+   "ipa": "/ˈæfrɪkɑ həz mɔr ˈkəntriz ðən ˈɛni ˈəðər ˈkɑntənənt/",
+   "am": "/audio/C1000/C1000_16-1-03.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Úc vừa là một quốc gia vừa là một châu lục.",
+   "en": "Australia is both a country and a continent.",
+   "ipa": "/ɔˈstreɪljə ɪz boʊθ ə ˈkəntri ənd ə ˈkɑntənənt/",
+   "am": "/audio/C1000/C1000_16-1-04.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Châu Nam Cực là châu lục lạnh nhất và không có cư dân thường trú.",
+   "en": "Antarctica is the coldest continent and has no permanent residents.",
+   "ipa": "/ˌæˈnɑrtɪkə ɪz ðə ˈkoʊldəst ˈkɑntənənt ənd həz noʊ ˈpərmɑˌnɛnt ˈrɛzɪdənts/",
+   "am": "/audio/C1000/C1000_16-1-05.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Châu Âu và châu Á cùng nằm trên một khối lục địa lớn gọi là lục địa Á Âu.",
+   "en": "Europe and Asia share one large landmass called Eurasia.",
+   "ipa": "/ˈjʊrəp ənd ˈeɪʒə ʃɛr wən lɑrʤ ˈlændˌmæs kɔld jʊˈreɪʒə/",
+   "am": "/audio/C1000/C1000_16-1-06.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Nam Đại Dương bao quanh châu Nam Cực.",
+   "en": "The Southern Ocean surrounds the continent of Antarctica.",
+   "ipa": "/ðə ˈsəðərn ˈoʊʃən səraʊndz ðə ˈkɑntənənt əv ˌæˈnɑrtɪkə/",
+   "am": "/audio/C1000/C1000_16-1-07.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Đại Tây Dương ngăn cách châu Âu và châu Phi với châu Mỹ.",
+   "en": "The Atlantic Ocean separates Europe and Africa from the Americas.",
+   "ipa": "/ðə əˈtlæntɪk ˈoʊʃən ˈsɛpərˌeɪts ˈjʊrəp ənd ˈæfrɪkɑ frəm ðə əˈmɛrɪkəz/",
+   "am": "/audio/C1000/C1000_16-1-08.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Ấn Độ Dương thường được xem là đại dương ấm nhất thế giới.",
+   "en": "The Indian Ocean is generally considered the warmest ocean in the world.",
+   "ipa": "/ðə ˈɪndiən ˈoʊʃən ɪz ˈʤɛnərəli kənˈsɪdərd ðə ˈwɔrməst ˈoʊʃən ɪn ðə wərld/",
+   "am": "/audio/C1000/C1000_16-1-09.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Bắc Băng Dương là đại dương nhỏ nhất và thường bị băng bao phủ.",
+   "en": "The Arctic Ocean is the smallest ocean and is often covered with ice.",
+   "ipa": "/ðə ˈɑrtɪk ˈoʊʃən ɪz ðə ˈsmɔləst ˈoʊʃən ənd ɪz ˈɔfən ˈkəvərd wɪθ aɪs/",
+   "am": "/audio/C1000/C1000_16-1-10.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Hồ Superior là hồ nước ngọt có diện tích mặt nước lớn nhất.",
+   "en": "Lake Superior is the largest freshwater lake by surface area.",
+   "ipa": "/leɪk suˈpɪriər ɪz ðə ˈlɑrʤəst ˈfrɛʃˌwɔtər leɪk baɪ ˈsərfəs ˈɛriə/",
+   "am": "/audio/C1000/C1000_16-2-01.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Thác Angel ở Venezuela là thác nước cao nhất thế giới.",
+   "en": "Angel Falls in Venezuela is the highest waterfall in the world.",
+   "ipa": "/ˈeɪnʤəl fɔlz ɪn ˌvɛnɪzˈweɪlə ɪz ðə haɪəst ˈwɔtərˌfɔl ɪn ðə wərld/",
+   "am": "/audio/C1000/C1000_16-2-02.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Dãy Andes là dãy núi dài nhất trên đất liền.",
+   "en": "The Andes are the longest mountain range on land.",
+   "ipa": "/ðə ˈændiz ər ðə ˈlɔŋgɪst ˈmaʊntən reɪnʤ ɔn lænd/",
+   "am": "/audio/C1000/C1000_16-2-03.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Sông Nin và sông Amazon là hai con sông dài nhất thế giới.",
+   "en": "The Nile and the Amazon are the two longest rivers in the world.",
+   "ipa": "/ðə naɪl ənd ðə ˈæməˌzɑn ər ðə tu ˈlɔŋgɪst ˈrɪvərz ɪn ðə wərld/",
+   "am": "/audio/C1000/C1000_16-2-04.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Sông Amazon chở nhiều nước hơn bất kỳ con sông nào khác.",
+   "en": "The Amazon carries more water than any other river.",
+   "ipa": "/ðə ˈæməˌzɑn ˈkɛriz mɔr ˈwɔtər ðən ˈɛni ˈəðər ˈrɪvər/",
+   "am": "/audio/C1000/C1000_16-2-05.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Gobi là một hoang mạc lạnh rộng lớn ở châu Á.",
+   "en": "The Gobi is a large cold desert in Asia.",
+   "ipa": "/ðə ˈgoʊbi ɪz ə lɑrʤ koʊld ˈdɛzərt ɪn ˈeɪʒə/",
+   "am": "/audio/C1000/C1000_16-2-06.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Sahara là hoang mạc nóng lớn nhất thế giới.",
+   "en": "The Sahara is the largest hot desert in the world.",
+   "ipa": "/ðə səˈhɛrə ɪz ðə ˈlɑrʤəst hɑt ˈdɛzərt ɪn ðə wərld/",
+   "am": "/audio/C1000/C1000_16-2-07.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Châu Nam Cực là hoang mạc lớn nhất vì có rất ít mưa và tuyết.",
+   "en": "Antarctica is the largest desert because it gets very little rain or snow.",
+   "ipa": "/ˌæˈnɑrtɪkə ɪz ðə ˈlɑrʤəst ˈdɛzərt bɪˈkəz ɪt gɪts ˈvɛri ˈlɪtəl reɪn ər snoʊ/",
+   "am": "/audio/C1000/C1000_16-2-08.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Bờ Biển Chết là điểm thấp nhất trên đất liền.",
+   "en": "The shore of the Dead Sea is the lowest point on land.",
+   "ipa": "/ðə ʃɔr əv ðə dɛd si ɪz ðə loʊəst pɔɪnt ɔn lænd/",
+   "am": "/audio/C1000/C1000_16-2-09.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Hồ Baikal ở Nga là hồ sâu nhất thế giới.",
+   "en": "Lake Baikal in Russia is the deepest lake in the world.",
+   "ipa": "/leɪk baɪˈkɑl ɪn ˈrəʃə ɪz ðə ˈdipəst leɪk ɪn ðə wərld/",
+   "am": "/audio/C1000/C1000_16-2-10.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Đường xích đạo chia Trái Đất thành Bắc bán cầu và Nam bán cầu.",
+   "en": "The equator divides the Earth into the Northern and Southern Hemispheres.",
+   "ipa": "/ðə ɪkˈweɪtər dɪˈvaɪdz ðə ərθ ˈɪntu ðə ˈnɔrðərn ənd ˈsəðərn ˈhɛmɪˌsfɪrz/",
+   "am": "/audio/C1000/C1000_16-3-01.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Nhiệt độ thường giảm dần khi bạn leo lên cao trên núi.",
+   "en": "Temperatures generally drop as you climb higher up a mountain.",
+   "ipa": "/ˈtɛmpərəʧərz ˈʤɛnərəli drɔp ɛz ju klaɪm haɪər əp ə ˈmaʊntən/",
+   "am": "/audio/C1000/C1000_16-3-02.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Những nơi gần biển thường có nhiệt độ ôn hoà hơn vùng sâu trong đất liền.",
+   "en": "Places near the sea usually have milder temperatures than inland areas.",
+   "ipa": "/ˈpleɪsɪz nɪr ðə si ˈjuʒəwəli hæv ˈmaɪldər ˈtɛmpərəʧərz ðən ˈɪnˌlænd ˈɛriəz/",
+   "am": "/audio/C1000/C1000_16-3-03.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Các vùng cực nhận được ít ánh nắng nên luôn lạnh giá.",
+   "en": "The polar regions receive little sunlight, so they stay cold.",
+   "ipa": "/ðə ˈpoʊlər ˈriʤənz rɪˈsiv ˈlɪtəl ˈsənˌlaɪt, soʊ ðeɪ steɪ koʊld/",
+   "am": "/audio/C1000/C1000_16-3-04.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Rừng mưa nhiệt đới mọc ở những vùng nóng và ẩm gần xích đạo.",
+   "en": "Tropical rainforests grow in hot and wet regions near the equator.",
+   "ipa": "/ˈtrɑpɪkəl ˈraɪnˌfɔrəsts groʊ ɪn hɑt ənd wɛt ˈriʤənz nɪr ðə ɪkˈweɪtər/",
+   "am": "/audio/C1000/C1000_16-3-05.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Hoang mạc nhận được rất ít mưa trong suốt cả năm.",
+   "en": "Deserts receive very little rain throughout the year.",
+   "ipa": "/ˈdɛzərts rɪˈsiv ˈvɛri ˈlɪtəl reɪn θruaʊt ðə jɪr/",
+   "am": "/audio/C1000/C1000_16-3-06.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Gió mùa mang mưa lớn đến Nam Á và Đông Nam Á vào mùa hè.",
+   "en": "Monsoon winds bring heavy rain to South and Southeast Asia in summer.",
+   "ipa": "/mɑnˈsun wɪndz brɪŋ ˈhɛvi reɪn tɪ saʊθ ənd ˌsaʊˈθist ˈeɪʒə ɪn ˈsəmər/",
+   "am": "/audio/C1000/C1000_16-3-07.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Động đất thường xảy ra ở nơi các mảng kiến tạo của Trái Đất gặp nhau.",
+   "en": "Earthquakes often happen where the Earth's plates meet.",
+   "ipa": "/ˈərθkˌweɪks ˈɔfən ˈhæpən wɛr ðə ərθs pleɪts mit/",
+   "am": "/audio/C1000/C1000_16-3-08.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Núi có thể chặn mưa, khiến một sườn khô hơn nhiều so với sườn kia.",
+   "en": "Mountains can block rain, leaving one side much drier than the other.",
+   "ipa": "/ˈmaʊntənz kən blɑk reɪn, ˈlivɪŋ wən saɪd məʧ draɪər ðən ðə ˈəðər/",
+   "am": "/audio/C1000/C1000_16-3-09.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Bão nhiệt đới được gọi bằng những tên khác nhau ở các vùng khác nhau trên thế giới.",
+   "en": "Tropical storms have different names in different parts of the world.",
+   "ipa": "/ˈtrɑpɪkəl stɔrmz hæv ˈdɪfərənt neɪmz ɪn ˈdɪfərənt pɑrts əv ðə wərld/",
+   "am": "/audio/C1000/C1000_16-3-10.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Nga là quốc gia lớn nhất thế giới về diện tích.",
+   "en": "Russia is the largest country in the world by area.",
+   "ipa": "/ˈrəʃə ɪz ðə ˈlɑrʤəst ˈkəntri ɪn ðə wərld baɪ ˈɛriə/",
+   "am": "/audio/C1000/C1000_16-4-01.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Ấn Độ và Trung Quốc là hai quốc gia đông dân nhất thế giới.",
+   "en": "India and China are the two most populous countries in the world.",
+   "ipa": "/ˈɪndiə ənd ˈʧaɪnə ər ðə tu moʊst ˈpɑpjələs ˈkəntriz ɪn ðə wərld/",
+   "am": "/audio/C1000/C1000_16-4-02.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Thành Vatican là quốc gia nhỏ nhất thế giới.",
+   "en": "Vatican City is the smallest country in the world.",
+   "ipa": "/ˈvætɪkən ˈsɪti ɪz ðə ˈsmɔləst ˈkəntri ɪn ðə wərld/",
+   "am": "/audio/C1000/C1000_16-4-03.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Thủ đô của Úc là Canberra, không phải Sydney.",
+   "en": "Canberra, not Sydney, is the capital of Australia.",
+   "ipa": "/ˌkænˈbɛrə, nɑt ˈsɪdni, ɪz ðə ˈkæpɪtəl əv ɔˈstreɪljə/",
+   "am": "/audio/C1000/C1000_16-4-04.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Ottawa là thủ đô của Canada.",
+   "en": "Ottawa is the capital of Canada.",
+   "ipa": "/ˈɑtəˌwɑ ɪz ðə ˈkæpɪtəl əv ˈkænədə/",
+   "am": "/audio/C1000/C1000_16-4-05.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Thủ đô của Brazil là Brasilia, không phải Rio de Janeiro.",
+   "en": "Brasilia, not Rio de Janeiro, is the capital of Brazil.",
+   "ipa": "/brəˈzɪljə, nɑt ˈrioʊ də ʤəˈnɛˌroʊ, ɪz ðə ˈkæpɪtəl əv brəˈzɪl/",
+   "am": "/audio/C1000/C1000_16-4-06.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Thủ đô của Ai Cập là Cairo, nằm bên bờ sông Nin.",
+   "en": "Egypt's capital, Cairo, lies on the banks of the Nile.",
+   "ipa": "/ˈiʤɪpts ˈkæpɪtəl, ˈkaɪroʊ, laɪz ɔn ðə bæŋks əv ðə naɪl/",
+   "am": "/audio/C1000/C1000_16-4-07.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Indonesia gồm hàng nghìn hòn đảo.",
+   "en": "Indonesia is made up of thousands of islands.",
+   "ipa": "/ˌɪndoʊˈniʒə ɪz meɪd əp əv ˈθaʊzənz əv ˈaɪləndz/",
+   "am": "/audio/C1000/C1000_16-4-08.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Thụy Sĩ là một quốc gia không giáp biển nổi tiếng với dãy Alps.",
+   "en": "Switzerland is a landlocked country famous for the Alps.",
+   "ipa": "/ˈswɪtsərlənd ɪz ə ˈlænˌdlɑkt ˈkəntri ˈfeɪməs fər ðə ælps/",
+   "am": "/audio/C1000/C1000_16-4-09.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Tiếng Tây Ban Nha là ngôn ngữ chính ở hầu hết các nước Nam Mỹ.",
+   "en": "Spanish is the main language in most countries of South America.",
+   "ipa": "/ˈspænɪʃ ɪz ðə meɪn ˈlæŋgwɪʤ ɪn moʊst ˈkəntriz əv saʊθ əˈmɛrɪkə/",
+   "am": "/audio/C1000/C1000_16-4-10.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Đông Nam Á gồm mười một quốc gia.",
+   "en": "Southeast Asia is made up of eleven countries.",
+   "ipa": "/ˌsaʊˈθist ˈeɪʒə ɪz meɪd əp əv ˈilɛvən ˈkəntriz/",
+   "am": "/audio/C1000/C1000_16-5-01.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Trên bản đồ, Việt Nam có hình chữ S.",
+   "en": "Vietnam is shaped like the letter S on the map.",
+   "ipa": "/viˌɛtˈnɑm ɪz ʃeɪpt laɪk ðə ˈlɛtər ɛs ɔn ðə mæp/",
+   "am": "/audio/C1000/C1000_16-5-02.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Hà Nội, thủ đô của Việt Nam, nằm bên sông Hồng.",
+   "en": "Hanoi, the capital of Vietnam, lies on the Red River.",
+   "ipa": "/ˈhænɔɪ, ðə ˈkæpɪtəl əv viˌɛtˈnɑm, laɪz ɔn ðə rɛd ˈrɪvər/",
+   "am": "/audio/C1000/C1000_16-5-03.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Thành phố Hồ Chí Minh là thành phố đông dân nhất Việt Nam.",
+   "en": "Ho Chi Minh City is the most populous city in Vietnam.",
+   "ipa": "/hoʊ kaɪ mɪn ˈsɪti ɪz ðə moʊst ˈpɑpjələs ˈsɪti ɪn viˌɛtˈnɑm/",
+   "am": "/audio/C1000/C1000_16-5-04.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Việt Nam có đường bờ biển dài hơn ba nghìn ki-lô-mét.",
+   "en": "Vietnam has a long coastline of more than three thousand kilometers.",
+   "ipa": "/viˌɛtˈnɑm həz ə lɔŋ ˈkoʊˌstlaɪn əv mɔr ðən θri ˈθaʊzənd ˈkɪləˌmitərz/",
+   "am": "/audio/C1000/C1000_16-5-05.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Fansipan là ngọn núi cao nhất Việt Nam.",
+   "en": "Fansipan is the highest mountain in Vietnam.",
+   "ipa": "/ˈfænsɪpæn ɪz ðə haɪəst ˈmaʊntən ɪn viˌɛtˈnɑm/",
+   "am": "/audio/C1000/C1000_16-5-06.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Sông Mê Kông chảy qua sáu quốc gia trước khi đổ ra biển.",
+   "en": "The Mekong River flows through six countries before reaching the sea.",
+   "ipa": "/ðə ˈmeɪkɑŋ ˈrɪvər floʊz θru sɪks ˈkəntriz ˌbiˈfɔr ˈriʧɪŋ ðə si/",
+   "am": "/audio/C1000/C1000_16-5-07.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Đồng bằng sông Cửu Long thường được gọi là vựa lúa của Việt Nam.",
+   "en": "The Mekong Delta is often called the rice bowl of Vietnam.",
+   "ipa": "/ðə ˈmeɪkɑŋ ˈdɛltə ɪz ˈɔfən kɔld ðə raɪs boʊl əv viˌɛtˈnɑm/",
+   "am": "/audio/C1000/C1000_16-5-08.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Lào là quốc gia duy nhất ở Đông Nam Á không giáp biển.",
+   "en": "Laos is the only landlocked country in Southeast Asia.",
+   "ipa": "/lɑoʊs ɪz ðə ˈoʊnli ˈlænˌdlɑkt ˈkəntri ɪn ˌsaʊˈθist ˈeɪʒə/",
+   "am": "/audio/C1000/C1000_16-5-09.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Thái Lan là quốc gia Đông Nam Á duy nhất chưa từng chính thức bị người châu Âu đô hộ.",
+   "en": "Thailand is the only Southeast Asian country never formally colonized by Europeans.",
+   "ipa": "/ˈtaɪˌlænd ɪz ðə ˈoʊnli ˌsaʊˈθist ˈeɪʒən ˈkəntri ˈnɛvər ˈfɔrməli ˈkɑləˌnaɪzd baɪ ˌjʊrəˈpiənz/",
+   "am": "/audio/C1000/C1000_16-5-10.mp3",
+   "bang": 5
+  }
+ ]
+}

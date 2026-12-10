@@ -1,0 +1,69 @@
+{
+ "id": "02-5",
+ "ten": "Bài 2 · Bảng 5 · An toàn thực phẩm",
+ "tenEn": "Food Safety",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "dong": [
+  {
+   "vi": "Rửa tay trước khi nấu ăn giúp ngăn ngừa ngộ độc thực phẩm.",
+   "en": "Washing hands before cooking helps prevent food poisoning.",
+   "ipa": "/ˈwɑʃɪŋ hænz ˌbiˈfɔr ˈkʊkɪŋ hɛlps prɪˈvɛnt fud ˈpɔɪzənɪŋ/",
+   "am": "/audio/C1000/C1000_02-5-01.mp3"
+  },
+  {
+   "vi": "Thịt sống nên được để riêng với thức ăn đã nấu chín.",
+   "en": "Raw meat should be kept separate from cooked food.",
+   "ipa": "/rɑ mit ʃʊd bi kɛpt ˈsɛpərˌeɪt frəm kʊkt fud/",
+   "am": "/audio/C1000/C1000_02-5-02.mp3"
+  },
+  {
+   "vi": "Nấu chín kỹ thức ăn tiêu diệt hầu hết vi khuẩn có hại.",
+   "en": "Cooking food thoroughly kills most harmful bacteria.",
+   "ipa": "/ˈkʊkɪŋ fud ˈθəroʊli kɪlz moʊst ˈhɑrmfəl bækˈtɪriə/",
+   "am": "/audio/C1000/C1000_02-5-03.mp3"
+  },
+  {
+   "vi": "Vi khuẩn sinh sôi nhanh trong thức ăn để ở nhiệt độ phòng.",
+   "en": "Bacteria grow quickly in food left at room temperature.",
+   "ipa": "/bækˈtɪriə groʊ ˈkwɪkli ɪn fud lɛft æt rum ˈtɛmpərəʧər/",
+   "am": "/audio/C1000/C1000_02-5-04.mp3"
+  },
+  {
+   "vi": "Tủ lạnh làm chậm sự phát triển của vi khuẩn trong thức ăn.",
+   "en": "A refrigerator slows down the growth of bacteria in food.",
+   "ipa": "/ə rɪˈfrɪʤərˌeɪtər sloʊz daʊn ðə groʊθ əv bækˈtɪriə ɪn fud/",
+   "am": "/audio/C1000/C1000_02-5-05.mp3"
+  },
+  {
+   "vi": "Rau và trái cây nên được rửa bằng nước sạch trước khi ăn.",
+   "en": "Fruit and vegetables should be washed with clean water before eating.",
+   "ipa": "/frut ənd ˈvɛʤtəbəlz ʃʊd bi wɑʃt wɪθ klin ˈwɔtər ˌbiˈfɔr ˈitɪŋ/",
+   "am": "/audio/C1000/C1000_02-5-06.mp3"
+  },
+  {
+   "vi": "Thức ăn thừa nên được cho vào tủ lạnh trong vòng hai giờ sau khi nấu.",
+   "en": "Leftovers should be put in the refrigerator within two hours of cooking.",
+   "ipa": "/ˈlɛfˌtoʊvərz ʃʊd bi pʊt ɪn ðə rɪˈfrɪʤərˌeɪtər wɪˈθɪn tu aʊərz əv ˈkʊkɪŋ/",
+   "am": "/audio/C1000/C1000_02-5-07.mp3"
+  },
+  {
+   "vi": "Thực phẩm đông lạnh nên được rã đông trong tủ lạnh để an toàn nhất.",
+   "en": "Frozen food is safest when thawed in the refrigerator.",
+   "ipa": "/ˈfroʊzən fud ɪz ˈseɪfəst wɪn θɔd ɪn ðə rɪˈfrɪʤərˌeɪtər/",
+   "am": "/audio/C1000/C1000_02-5-08.mp3"
+  },
+  {
+   "vi": "Thực phẩm đã quá hạn sử dụng có thể không an toàn để ăn.",
+   "en": "Food past its expiry date may not be safe to eat.",
+   "ipa": "/fud pæst ɪts ˌɛkˈspaɪri deɪt meɪ nɑt bi seɪf tɪ it/",
+   "am": "/audio/C1000/C1000_02-5-09.mp3"
+  },
+  {
+   "vi": "Nước uống nên được đun sôi nếu không chắc nó an toàn.",
+   "en": "Drinking water should be boiled if its safety is uncertain.",
+   "ipa": "/ˈdrɪŋkɪŋ ˈwɔtər ʃʊd bi bɔɪld ɪf ɪts ˈseɪfti ɪz ənˈsərtən/",
+   "am": "/audio/C1000/C1000_02-5-10.mp3"
+  }
+ ]
+}

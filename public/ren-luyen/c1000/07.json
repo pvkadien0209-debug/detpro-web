@@ -1,0 +1,386 @@
+{
+ "id": "07",
+ "ten": "Bài 7 · Giao tiếp & các mối quan hệ",
+ "tenEn": "Communication and Relationships",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "bang": [
+  {
+   "id": "07-1",
+   "so": 1,
+   "ten": "Lắng nghe"
+  },
+  {
+   "id": "07-2",
+   "so": 2,
+   "ten": "Ngôn ngữ cơ thể"
+  },
+  {
+   "id": "07-3",
+   "so": 3,
+   "ten": "Giải quyết mâu thuẫn"
+  },
+  {
+   "id": "07-4",
+   "so": 4,
+   "ten": "Tình bạn"
+  },
+  {
+   "id": "07-5",
+   "so": 5,
+   "ten": "Tôn trọng & giao tiếp nơi làm việc"
+  }
+ ],
+ "dong": [
+  {
+   "vi": "Người lắng nghe giỏi tập trung vào người nói thay vì lo nghĩ câu đáp.",
+   "en": "Good listeners focus on the speaker instead of planning their reply.",
+   "ipa": "/gʊd ˈlɪsənərz ˈfoʊkɪs ɔn ðə ˈspikər ˌɪnˈstɛd əv ˈplænɪŋ ðɛr rɪˈplaɪ/",
+   "am": "/audio/C1000/C1000_07-1-01.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Nhắc lại ý chính cho thấy bạn thực sự đã hiểu.",
+   "en": "Repeating the main point back shows that you truly understood.",
+   "ipa": "/rɪˈpitɪŋ ðə meɪn pɔɪnt bæk ʃoʊz ðət ju ˈtruli ˌəndərˈstʊd/",
+   "am": "/audio/C1000/C1000_07-1-02.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Hay ngắt lời khiến người khác cảm thấy lời mình nói không quan trọng.",
+   "en": "Interrupting often makes people feel that their words do not matter.",
+   "ipa": "/ˌɪntərˈəptɪŋ ˈɔfən meɪks ˈpipəl fil ðət ðɛr wərdz du nɑt ˈmætər/",
+   "am": "/audio/C1000/C1000_07-1-03.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Câu hỏi mở khuyến khích người khác chia sẻ nhiều hơn về bản thân.",
+   "en": "Open questions encourage people to share more about themselves.",
+   "ipa": "/ˈoʊpən ˈkwɛsʧənz ɪnˈkərəʤ ˈpipəl tɪ ʃɛr mɔr əˈbaʊt ðɛmˈsɛlvz/",
+   "am": "/audio/C1000/C1000_07-1-04.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Cất điện thoại đi thể hiện sự tôn trọng với người đang nói.",
+   "en": "Putting your phone away shows respect for the person speaking.",
+   "ipa": "/ˈpʊtɪŋ jʊr foʊn əˈweɪ ʃoʊz rɪˈspɛkt fər ðə ˈpərsən ˈspikɪŋ/",
+   "am": "/audio/C1000/C1000_07-1-05.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Một khoảng lặng ngắn có thể cho người nói thời gian nói thêm.",
+   "en": "A short pause can give the speaker time to say more.",
+   "ipa": "/ə ʃɔrt pɔz kən gɪv ðə ˈspikər taɪm tɪ seɪ mɔr/",
+   "am": "/audio/C1000/C1000_07-1-06.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Hầu hết mọi người muốn được thấu hiểu trước khi nghe lời khuyên.",
+   "en": "Most people want to be understood before they hear advice.",
+   "ipa": "/moʊst ˈpipəl wɔnt tɪ bi ˌəndərˈstʊd ˌbiˈfɔr ðeɪ hir ədˈvaɪs/",
+   "am": "/audio/C1000/C1000_07-1-07.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Lắng nghe cẩn thận giúp tránh nhiều hiểu lầm ở nhà và nơi làm việc.",
+   "en": "Listening carefully prevents many misunderstandings at home and at work.",
+   "ipa": "/ˈlɪsənɪŋ ˈkɛrfəli prɪˈvɛnts ˈmɛni ˌmɪsəndərˈstændɪŋz æt hoʊm ənd æt wərk/",
+   "am": "/audio/C1000/C1000_07-1-08.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Gật đầu và những tiếng ngắn như vâng cho thấy bạn đang theo dõi.",
+   "en": "Nodding and short words like yes show that you are following.",
+   "ipa": "/ˈnɑdɪŋ ənd ʃɔrt wərdz laɪk jɛs ʃoʊ ðət ju ər ˈfɑloʊɪŋ/",
+   "am": "/audio/C1000/C1000_07-1-09.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Người lắng nghe giỏi để ý cả cảm xúc lẫn sự việc trong cuộc trò chuyện.",
+   "en": "Good listeners notice feelings as well as facts in a conversation.",
+   "ipa": "/gʊd ˈlɪsənərz ˈnoʊtɪs ˈfilɪŋz ɛz wɛl ɛz fækts ɪn ə ˌkɑnvərˈseɪʃən/",
+   "am": "/audio/C1000/C1000_07-1-10.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Giọng điệu có thể làm thay đổi ý nghĩa của cùng một câu nói.",
+   "en": "Tone of voice can change the meaning of the same words.",
+   "ipa": "/toʊn əv vɔɪs kən ʧeɪnʤ ðə ˈminɪŋ əv ðə seɪm wərdz/",
+   "am": "/audio/C1000/C1000_07-2-01.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Ở nhiều nền văn hoá, giao tiếp bằng mắt thường thể hiện sự quan tâm và chú ý.",
+   "en": "In many cultures, eye contact shows interest and attention.",
+   "ipa": "/ɪn ˈmɛni ˈkəlʧərz, aɪ ˈkɑnˌtækt ʃoʊz ˈɪntəˌrɛst ənd əˈtɛnʃən/",
+   "am": "/audio/C1000/C1000_07-2-02.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Khoanh tay đôi khi cho thấy một người đang cảm thấy phòng thủ.",
+   "en": "Crossed arms can sometimes signal that a person feels defensive.",
+   "ipa": "/krɔst ɑrmz kən ˈsəmˌtaɪmz ˈsɪgnəl ðət ə ˈpərsən filz dɪˈfɛnsɪv/",
+   "am": "/audio/C1000/C1000_07-2-03.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Một nụ cười thật lòng còn dùng cả các cơ quanh mắt.",
+   "en": "A genuine smile also uses the muscles around the eyes.",
+   "ipa": "/ə ˈʤɛnjuˌaɪn smaɪl ˈɔlsoʊ ˈjuzɪz ðə ˈməsəlz əraʊnd ðə aɪz/",
+   "am": "/audio/C1000/C1000_07-2-04.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Ý nghĩa của cử chỉ có thể rất khác nhau giữa các nền văn hoá.",
+   "en": "The meaning of gestures can differ greatly between cultures.",
+   "ipa": "/ðə ˈminɪŋ əv ˈʤɛsʧərz kən ˈdɪfər ˈgreɪtli bɪtˈwin ˈkəlʧərz/",
+   "am": "/audio/C1000/C1000_07-2-05.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Đứng quá gần ai đó có thể khiến họ thấy không thoải mái.",
+   "en": "Standing too close to someone can make them feel uncomfortable.",
+   "ipa": "/ˈstændɪŋ tu kloʊz tɪ ˈsəmˌwən kən meɪk ðɛm fil ənˈkəmfərtəbəl/",
+   "am": "/audio/C1000/C1000_07-2-06.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Giọng nói bình tĩnh, ấm áp giúp người khác cảm thấy an toàn và thư thái.",
+   "en": "A calm, warm voice helps people feel safe and relaxed.",
+   "ipa": "/ə kɑm, wɔrm vɔɪs hɛlps ˈpipəl fil seɪf ənd rɪˈlækst/",
+   "am": "/audio/C1000/C1000_07-2-07.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Nhiều nét mặt như vui hay sợ được nhận ra trên khắp thế giới.",
+   "en": "Many facial expressions, like happiness and fear, are recognized worldwide.",
+   "ipa": "/ˈmɛni ˈfeɪʃəl ɪkˈsprɛʃənz, laɪk ˈhæpinəs ənd fɪr, ər ˈrɛkəgˌnaɪzd ˈwərldˈwaɪd/",
+   "am": "/audio/C1000/C1000_07-2-08.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Hơi nghiêng người về phía trước cho thấy bạn quan tâm đến câu chuyện.",
+   "en": "Leaning slightly forward shows that you are interested in the conversation.",
+   "ipa": "/ˈlinɪŋ ˈslaɪtli ˈfɔrwərd ʃoʊz ðət ju ər ˈɪntəˌrɛstɪd ɪn ðə ˌkɑnvərˈseɪʃən/",
+   "am": "/audio/C1000/C1000_07-2-09.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Một cử chỉ đơn lẻ hiếm khi cho biết chính xác người kia đang nghĩ gì.",
+   "en": "A single gesture rarely tells you exactly what someone is thinking.",
+   "ipa": "/ə ˈsɪŋgəl ˈʤɛsʧər ˈrɛrli tɛlz ju ɪgˈzæktli wət ˈsəmˌwən ɪz ˈθɪŋkɪŋ/",
+   "am": "/audio/C1000/C1000_07-2-10.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Nói về cảm xúc của mình hiệu quả hơn đổ lỗi cho người kia.",
+   "en": "Talking about your own feelings works better than blaming the other person.",
+   "ipa": "/ˈtɔkɪŋ əˈbaʊt jʊr oʊn ˈfilɪŋz wərks ˈbɛtər ðən ˈbleɪmɪŋ ðə ˈəðər ˈpərsən/",
+   "am": "/audio/C1000/C1000_07-3-01.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Tạm nghỉ một lát sẽ có ích khi cuộc tranh cãi trở nên quá căng thẳng.",
+   "en": "Taking a short break helps when an argument becomes too heated.",
+   "ipa": "/ˈteɪkɪŋ ə ʃɔrt breɪk hɛlps wɪn ən ˈɑrgjəmənt bɪˈkəmz tu ˈhitɪd/",
+   "am": "/audio/C1000/C1000_07-3-02.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Nên phê bình hành vi, chứ không phải phê bình con người.",
+   "en": "It is wiser to criticize the behavior, not the person.",
+   "ipa": "/ɪt ɪz ˈwaɪzər tɪ ˈkrɪtɪˌsaɪz ðə bɪˈheɪvjər, nɑt ðə ˈpərsən/",
+   "am": "/audio/C1000/C1000_07-3-03.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Các cặp đôi hạnh phúc vẫn cãi nhau, nhưng họ cãi nhau một cách tôn trọng.",
+   "en": "Happy couples still argue, but they argue with respect.",
+   "ipa": "/ˈhæpi ˈkəpəlz stɪl ˈɑrgju, bət ðeɪ ˈɑrgju wɪθ rɪˈspɛkt/",
+   "am": "/audio/C1000/C1000_07-3-04.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Một lời xin lỗi chân thành nhận lỗi mà không viện cớ.",
+   "en": "A sincere apology admits the mistake without making excuses.",
+   "ipa": "/ə sɪnˈsɪr əˈpɑləˌʤi ədˈmɪts ðə mɪˈsteɪk wɪˈθaʊt ˈmeɪkɪŋ ɪkˈskjuzɪz/",
+   "am": "/audio/C1000/C1000_07-3-05.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Tìm ra mục tiêu chung giúp giải quyết bất đồng dễ hơn.",
+   "en": "Finding common goals makes it easier to solve a disagreement.",
+   "ipa": "/ˈfaɪndɪŋ ˈkɑmən goʊlz meɪks ɪt ˈiziər tɪ sɑlv ə dɪsəˈgrimənt/",
+   "am": "/audio/C1000/C1000_07-3-06.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Cơn giận mạnh khiến ta khó suy nghĩ sáng suốt và lắng nghe hơn.",
+   "en": "Strong anger makes it harder to think clearly and listen.",
+   "ipa": "/strɔŋ ˈæŋgər meɪks ɪt ˈhɑrdər tɪ θɪŋk ˈklɪrli ənd ˈlɪsən/",
+   "am": "/audio/C1000/C1000_07-3-07.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Bàn từng vấn đề một giúp cuộc tranh luận không vượt tầm kiểm soát.",
+   "en": "Discussing one problem at a time keeps an argument under control.",
+   "ipa": "/dɪˈskəsɪŋ wən ˈprɑbləm æt ə taɪm kips ən ˈɑrgjəmənt ˈəndər kənˈtroʊl/",
+   "am": "/audio/C1000/C1000_07-3-08.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Tha thứ cho ai đó không có nghĩa là việc họ làm là đúng.",
+   "en": "Forgiving someone does not mean that what they did was right.",
+   "ipa": "/fərˈgɪvɪŋ ˈsəmˌwən dɪz nɑt min ðət wət ðeɪ dɪd wɑz raɪt/",
+   "am": "/audio/C1000/C1000_07-3-09.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Nhiều mâu thuẫn bắt đầu từ những kỳ vọng khác nhau chưa từng được nói ra.",
+   "en": "Many conflicts start from different expectations that were never discussed.",
+   "ipa": "/ˈmɛni ˈkɑnflɪkts stɑrt frəm ˈdɪfərənt ˌɛkspɛkˈteɪʃənz ðət wər ˈnɛvər dɪˈskəst/",
+   "am": "/audio/C1000/C1000_07-3-10.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Kết bạn mới khi đã trưởng thành thường cần thời gian và công sức.",
+   "en": "Making new friends as an adult often takes time and effort.",
+   "ipa": "/ˈmeɪkɪŋ nu frɛndz ɛz ən ˈædəlt ˈɔfən teɪks taɪm ənd ˈɛfərt/",
+   "am": "/audio/C1000/C1000_07-4-01.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Cô đơn kéo dài làm tăng nguy cơ bệnh tim và trầm cảm.",
+   "en": "Long-term loneliness increases the risk of heart disease and depression.",
+   "ipa": "/lɔŋtərm ˈloʊnlinəs ˌɪnˈkrisɪz ðə rɪsk əv hɑrt dɪˈziz ənd dɪˈprɛʃən/",
+   "am": "/audio/C1000/C1000_07-4-02.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Tình bạn bền hơn khi mọi người thường xuyên dành thời gian cho nhau.",
+   "en": "Friendships grow stronger when people spend regular time together.",
+   "ipa": "/ˈfrɛndʃɪps groʊ ˈstrɔŋgər wɪn ˈpipəl spɛnd ˈrɛgjələr taɪm təˈgɛðər/",
+   "am": "/audio/C1000/C1000_07-4-03.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Bạn tốt thành thật với ta ngay cả khi điều đó khó nói.",
+   "en": "Good friends are honest with us even when it is difficult.",
+   "ipa": "/gʊd frɛndz ər ˈɑnəst wɪθ ˈjuˈɛs ˈivɪn wɪn ɪt ɪz ˈdɪfəkəlt/",
+   "am": "/audio/C1000/C1000_07-4-04.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Những việc tử tế nhỏ giúp giữ gìn một tình bạn.",
+   "en": "Small acts of kindness help keep a friendship alive.",
+   "ipa": "/smɔl ækts əv ˈkaɪndnəs hɛlp kip ə ˈfrɛndʃɪp əˈlaɪv/",
+   "am": "/audio/C1000/C1000_07-4-05.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Niềm tin mất nhiều thời gian để xây nhưng có thể vỡ rất nhanh.",
+   "en": "Trust takes a long time to build but can break quickly.",
+   "ipa": "/trəst teɪks ə lɔŋ taɪm tɪ bɪld bət kən breɪk ˈkwɪkli/",
+   "am": "/audio/C1000/C1000_07-4-06.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Nhớ những chi tiết nhỏ về bạn bè cho thấy bạn thực sự quan tâm.",
+   "en": "Remembering small details about friends shows that you really care.",
+   "ipa": "/rɪˈmɛmbərɪŋ smɔl ˈditeɪlz əˈbaʊt frɛndz ʃoʊz ðət ju ˈrɪli kɛr/",
+   "am": "/audio/C1000/C1000_07-4-07.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Hầu hết mọi người chỉ có vài người bạn rất thân.",
+   "en": "Most people have only a few very close friends.",
+   "ipa": "/moʊst ˈpipəl hæv ˈoʊnli ə fju ˈvɛri kloʊz frɛndz/",
+   "am": "/audio/C1000/C1000_07-4-08.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Những trải nghiệm chung thường gắn kết bạn bè hơn quà đắt tiền.",
+   "en": "Shared experiences often bring friends closer than expensive gifts.",
+   "ipa": "/ʃɛrd ɪkˈspɪriənsɪz ˈɔfən brɪŋ frɛndz ˈkloʊzər ðən ɪkˈspɛnsɪv gɪfts/",
+   "am": "/audio/C1000/C1000_07-4-09.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Một người bạn thật sự ủng hộ bạn cả lúc vui lẫn lúc buồn.",
+   "en": "A true friend supports you in both good times and bad.",
+   "ipa": "/ə tru frɛnd səˈpɔrts ju ɪn boʊθ gʊd taɪmz ənd bæd/",
+   "am": "/audio/C1000/C1000_07-4-10.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Thường xuyên nói cảm ơn giúp các mối quan hệ nơi làm việc tích cực hơn.",
+   "en": "Saying thank you often makes relationships at work more positive.",
+   "ipa": "/seɪɪŋ θæŋk ju ˈɔfən meɪks riˈleɪʃənˌʃɪps æt wərk mɔr ˈpɑzətɪv/",
+   "am": "/audio/C1000/C1000_07-5-01.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Lời khen cụ thể có ích hơn lời khen chung chung.",
+   "en": "Specific praise is more useful than general compliments.",
+   "ipa": "/spɪˈsɪfɪk preɪz ɪz mɔr ˈjusfəl ðən ˈʤɛnərəl ˈkɑmpləmɛnts/",
+   "am": "/audio/C1000/C1000_07-5-02.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Góp ý nên nói riêng, không nên nói trước mặt mọi người.",
+   "en": "It is better to give criticism in private, not in public.",
+   "ipa": "/ɪt ɪz ˈbɛtər tɪ gɪv ˈkrɪtɪˌsɪzəm ɪn ˈpraɪvət, nɑt ɪn ˈpəblɪk/",
+   "am": "/audio/C1000/C1000_07-5-03.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Thông điệp rõ ràng và đơn giản giúp giảm sai sót khi làm việc nhóm.",
+   "en": "Clear and simple messages reduce mistakes in teamwork.",
+   "ipa": "/klɪr ənd ˈsɪmpəl ˈmɛsɪʤɪz rɪˈdus mɪˈsteɪks ɪn ˈtimˌwərk/",
+   "am": "/audio/C1000/C1000_07-5-04.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Đúng giờ thể hiện sự tôn trọng thời gian của người khác.",
+   "en": "Being on time shows respect for other people's time.",
+   "ipa": "/biɪŋ ɔn taɪm ʃoʊz rɪˈspɛkt fər ˈəðər ˈpipəlz taɪm/",
+   "am": "/audio/C1000/C1000_07-5-05.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Gọi đúng tên người khác giúp họ cảm thấy được coi trọng và được nhớ đến.",
+   "en": "Calling people by their names helps them feel valued and remembered.",
+   "ipa": "/ˈkɔlɪŋ ˈpipəl baɪ ðɛr neɪmz hɛlps ðɛm fil ˈvæljud ənd rɪˈmɛmbərd/",
+   "am": "/audio/C1000/C1000_07-5-06.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Tin nhắn viết có thể nghe lạnh lùng hơn ý người viết.",
+   "en": "Written messages can sound colder than the writer intended.",
+   "ipa": "/ˈrɪtən ˈmɛsɪʤɪz kən saʊnd ˈkoʊldər ðən ðə ˈraɪtər ˌɪnˈtɛndɪd/",
+   "am": "/audio/C1000/C1000_07-5-07.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Tin quan trọng hoặc tế nhị nên được nói trực tiếp.",
+   "en": "Important or sensitive news is best shared face to face.",
+   "ipa": "/ˌɪmˈpɔrtənt ər ˈsɛnsɪtɪv nuz ɪz bɛst ʃɛrd feɪs tɪ feɪs/",
+   "am": "/audio/C1000/C1000_07-5-08.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Tôn trọng ý kiến khác biệt giúp cả nhóm tìm ra giải pháp tốt hơn.",
+   "en": "Respecting different opinions helps a team find better solutions.",
+   "ipa": "/riˈspɛktɪŋ ˈdɪfərənt əˈpɪnjənz hɛlps ə tim faɪnd ˈbɛtər səˈluʃənz/",
+   "am": "/audio/C1000/C1000_07-5-09.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Thừa nhận điều mình không biết giúp xây dựng niềm tin với đồng nghiệp.",
+   "en": "Admitting what you do not know builds trust with colleagues.",
+   "ipa": "/ədˈmɪtɪŋ wət ju du nɑt noʊ bɪldz trəst wɪθ ˈkɑligz/",
+   "am": "/audio/C1000/C1000_07-5-10.mp3",
+   "bang": 5
+  }
+ ]
+}

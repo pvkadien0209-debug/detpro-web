@@ -1,0 +1,69 @@
+{
+ "id": "18-2",
+ "ten": "Bài 18 · Bảng 2 · Tiền & ngân hàng",
+ "tenEn": "Money and Banking",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "dong": [
+  {
+   "vi": "Thẻ ghi nợ chi tiêu trực tiếp từ tiền trong tài khoản ngân hàng của bạn.",
+   "en": "A debit card spends money directly from your own bank account.",
+   "ipa": "/ə ˈdɛbɪt kɑrd spɛnz ˈməni dɪˈrɛkli frəm jʊr oʊn bæŋk əˈkaʊnt/",
+   "am": "/audio/C1000/C1000_18-2-01.mp3"
+  },
+  {
+   "vi": "Trước khi có tiền, người ta trao đổi hàng lấy hàng.",
+   "en": "Before money existed, people traded goods for other goods.",
+   "ipa": "/ˌbiˈfɔr ˈməni ɪgˈzɪstəd, ˈpipəl ˈtreɪdɪd gʊdz fər ˈəðər gʊdz/",
+   "am": "/audio/C1000/C1000_18-2-02.mp3"
+  },
+  {
+   "vi": "Ngân hàng nhận tiền gửi và cho vay để kiếm lợi nhuận.",
+   "en": "Banks take deposits and lend money to earn a profit.",
+   "ipa": "/bæŋks teɪk dɪˈpɑzəts ənd lɛnd ˈməni tɪ ərn ə ˈprɑfɪt/",
+   "am": "/audio/C1000/C1000_18-2-03.mp3"
+  },
+  {
+   "vi": "Ở nhiều nước, tiền gửi ngân hàng được nhà nước bảo hiểm.",
+   "en": "In many countries, bank deposits are protected by government deposit insurance.",
+   "ipa": "/ɪn ˈmɛni ˈkəntriz, bæŋk dɪˈpɑzəts ər prəˈtɛktɪd baɪ ˈgəvərnmənt dɪˈpɑzət ˌɪnˈʃʊrəns/",
+   "am": "/audio/C1000/C1000_18-2-04.mp3"
+  },
+  {
+   "vi": "Hầu hết các quốc gia có đồng tiền riêng, như đồng ở Việt Nam.",
+   "en": "Most countries have their own currency, like the dong in Vietnam.",
+   "ipa": "/moʊst ˈkəntriz hæv ðɛr oʊn ˈkərənsi, laɪk ðə dɔŋg ɪn viˌɛtˈnɑm/",
+   "am": "/audio/C1000/C1000_18-2-05.mp3"
+  },
+  {
+   "vi": "Lãi kép giúp tiền tiết kiệm tăng nhanh hơn theo thời gian.",
+   "en": "Compound interest helps savings grow faster over time.",
+   "ipa": "/ˈkɑmpaʊnd ˈɪntəˌrɛst hɛlps ˈseɪvɪŋz groʊ ˈfæstər ˈoʊvər taɪm/",
+   "am": "/audio/C1000/C1000_18-2-06.mp3"
+  },
+  {
+   "vi": "Thẻ tín dụng cho phép bạn mua trước và trả tiền sau.",
+   "en": "A credit card lets you buy now and pay later.",
+   "ipa": "/ə ˈkrɛdɪt kɑrd lɛts ju baɪ naʊ ənd peɪ ˈleɪtər/",
+   "am": "/audio/C1000/C1000_18-2-07.mp3"
+  },
+  {
+   "vi": "Không trả nợ thẻ tín dụng đúng hạn có thể rất tốn kém.",
+   "en": "Not paying a credit card on time can be very expensive.",
+   "ipa": "/nɑt peɪɪŋ ə ˈkrɛdɪt kɑrd ɔn taɪm kən bi ˈvɛri ɪkˈspɛnsɪv/",
+   "am": "/audio/C1000/C1000_18-2-08.mp3"
+  },
+  {
+   "vi": "Thanh toán điện tử ngày càng thay thế tiền mặt ở nhiều nơi.",
+   "en": "Digital payments are replacing cash in many places.",
+   "ipa": "/ˈdɪʤɪtəl ˈpeɪmənts ər rɪˈpleɪsɪŋ kæʃ ɪn ˈmɛni ˈpleɪsɪz/",
+   "am": "/audio/C1000/C1000_18-2-09.mp3"
+  },
+  {
+   "vi": "Không bao giờ nên chia sẻ mật khẩu ngân hàng với bất kỳ ai.",
+   "en": "You should never share your bank password with anyone.",
+   "ipa": "/ju ʃʊd ˈnɛvər ʃɛr jʊr bæŋk ˈpæsˌwərd wɪθ ˈɛniˌwən/",
+   "am": "/audio/C1000/C1000_18-2-10.mp3"
+  }
+ ]
+}

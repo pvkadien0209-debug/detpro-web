@@ -1,0 +1,2477 @@
+[
+ {
+  "id": "c1000-03-1",
+  "ListenList": [],
+  "typeSets": [
+   "A1"
+  ],
+  "SEO": {
+   "seo": {
+    "metaTitle": "Bảng 1 · Vì sao cần ngủ",
+    "metaDescription": "1000 câu: nghe tiếng Việt, nói tiếng Anh",
+    "keywords": [
+     "1000 câu tiếng Anh"
+    ]
+   }
+  },
+  "HDTB": {
+   "IF": {
+    "IFname": "Bảng 1 · Vì sao cần ngủ",
+    "IFdes": "Bài 3 · Giấc ngủ, não bộ & tâm trí",
+    "IF-audiocode": "C1000_03-1"
+   },
+   "HD": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 1 · Vì sao cần ngủ",
+     "HD-03": "Bài 3 · Giấc ngủ, não bộ & tâm trí",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Hầu hết người lớn cần ngủ từ bảy đến chín tiếng mỗi đêm.",
+     "HD-03": "Most adults need seven to nine hours of sleep each night.",
+     "HD-04": "/moʊst ˈædəlts nid ˈsɛvən tɪ naɪn aʊərz əv slip iʧ naɪt/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Thanh thiếu niên thường cần ngủ nhiều hơn người lớn.",
+     "HD-03": "Teenagers usually need more sleep than adults do.",
+     "HD-04": "/ˈtiˌneɪʤərz ˈjuʒəwəli nid mɔr slip ðən ˈædəlts du/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Trẻ sơ sinh ngủ phần lớn thời gian trong ngày và đêm.",
+     "HD-03": "Babies sleep for most of the day and night.",
+     "HD-04": "/ˈbeɪbiz slip fər moʊst əv ðə deɪ ənd naɪt/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Giấc ngủ giúp cơ thể phục hồi cơ bắp và các mô khác.",
+     "HD-03": "Sleep helps the body repair muscles and other tissues.",
+     "HD-04": "/slip hɛlps ðə ˈbɑdi rɪˈpɛr ˈməsəlz ənd ˈəðər ˈtɪʃuz/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Thiếu ngủ khiến chúng ta khó tập trung và khó học hơn.",
+     "HD-03": "Lack of sleep makes it harder for us to focus and learn.",
+     "HD-04": "/læk əv slip meɪks ɪt ˈhɑrdər fər ˈjuˈɛs tɪ ˈfoʊkɪs ənd lərn/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Thiếu ngủ làm suy yếu hệ miễn dịch.",
+     "HD-03": "Lack of sleep weakens the immune system.",
+     "HD-04": "/læk əv slip ˈwikənz ðə ˌɪmˈjun ˈsɪstəm/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Tài xế mệt mỏi dễ gây tai nạn giao thông hơn nhiều.",
+     "HD-03": "Tired drivers are much more likely to cause road accidents.",
+     "HD-04": "/taɪərd ˈdraɪvərz ər məʧ mɔr ˈlaɪkli tɪ kɔz roʊd ˈæksədənts/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Ngủ kém trong nhiều năm làm tăng nguy cơ bệnh tim.",
+     "HD-03": "Poor sleep over many years raises the risk of heart disease.",
+     "HD-04": "/pur slip ˈoʊvər ˈmɛni jɪrz ˈreɪzɪz ðə rɪsk əv hɑrt dɪˈziz/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Ngủ không đủ có thể khiến người ta thấy đói hơn bình thường.",
+     "HD-03": "Not sleeping enough can make people feel hungrier than usual.",
+     "HD-04": "/nɑt ˈslipɪŋ ɪˈnəf kən meɪk ˈpipəl fil ˈhəŋgriər ðən ˈjuʒəwəl/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Một giấc ngủ ngắn khoảng hai mươi phút có thể giúp tỉnh táo hơn.",
+     "HD-03": "A short nap of about twenty minutes can improve alertness.",
+     "HD-04": "/ə ʃɔrt næp əv əˈbaʊt ˈtwɛnti ˈmɪnəts kən ˌɪmˈpruv əˈlərtnəs/"
+    }
+   ],
+   "TB": [],
+   "TV": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 1 · Vì sao cần ngủ",
+     "HD-03": "Bài 3 · Giấc ngủ, não bộ & tâm trí",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Hầu hết người lớn cần ngủ từ bảy đến chín tiếng mỗi đêm.",
+     "HD-03": "Most adults need seven to nine hours of sleep each night.",
+     "HD-04": "/moʊst ˈædəlts nid ˈsɛvən tɪ naɪn aʊərz əv slip iʧ naɪt/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Thanh thiếu niên thường cần ngủ nhiều hơn người lớn.",
+     "HD-03": "Teenagers usually need more sleep than adults do.",
+     "HD-04": "/ˈtiˌneɪʤərz ˈjuʒəwəli nid mɔr slip ðən ˈædəlts du/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Trẻ sơ sinh ngủ phần lớn thời gian trong ngày và đêm.",
+     "HD-03": "Babies sleep for most of the day and night.",
+     "HD-04": "/ˈbeɪbiz slip fər moʊst əv ðə deɪ ənd naɪt/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Giấc ngủ giúp cơ thể phục hồi cơ bắp và các mô khác.",
+     "HD-03": "Sleep helps the body repair muscles and other tissues.",
+     "HD-04": "/slip hɛlps ðə ˈbɑdi rɪˈpɛr ˈməsəlz ənd ˈəðər ˈtɪʃuz/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Thiếu ngủ khiến chúng ta khó tập trung và khó học hơn.",
+     "HD-03": "Lack of sleep makes it harder for us to focus and learn.",
+     "HD-04": "/læk əv slip meɪks ɪt ˈhɑrdər fər ˈjuˈɛs tɪ ˈfoʊkɪs ənd lərn/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Thiếu ngủ làm suy yếu hệ miễn dịch.",
+     "HD-03": "Lack of sleep weakens the immune system.",
+     "HD-04": "/læk əv slip ˈwikənz ðə ˌɪmˈjun ˈsɪstəm/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Tài xế mệt mỏi dễ gây tai nạn giao thông hơn nhiều.",
+     "HD-03": "Tired drivers are much more likely to cause road accidents.",
+     "HD-04": "/taɪərd ˈdraɪvərz ər məʧ mɔr ˈlaɪkli tɪ kɔz roʊd ˈæksədənts/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Ngủ kém trong nhiều năm làm tăng nguy cơ bệnh tim.",
+     "HD-03": "Poor sleep over many years raises the risk of heart disease.",
+     "HD-04": "/pur slip ˈoʊvər ˈmɛni jɪrz ˈreɪzɪz ðə rɪsk əv hɑrt dɪˈziz/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Ngủ không đủ có thể khiến người ta thấy đói hơn bình thường.",
+     "HD-03": "Not sleeping enough can make people feel hungrier than usual.",
+     "HD-04": "/nɑt ˈslipɪŋ ɪˈnəf kən meɪk ˈpipəl fil ˈhəŋgriər ðən ˈjuʒəwəl/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Một giấc ngủ ngắn khoảng hai mươi phút có thể giúp tỉnh táo hơn.",
+     "HD-03": "A short nap of about twenty minutes can improve alertness.",
+     "HD-04": "/ə ʃɔrt næp əv əˈbaʊt ˈtwɛnti ˈmɪnəts kən ˌɪmˈpruv əˈlərtnəs/"
+    }
+   ],
+   "IPA": []
+  },
+  "charactor": [
+   {
+    "type": "A1",
+    "fsp": "Hầu hết người lớn cần ngủ từ bảy đến chín tiếng mỗi đêm.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Mai Anh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Most adults need seven to nine hours of sleep each night."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Hầu hết người lớn cần ngủ từ bảy đến chín tiếng mỗi đêm.",
+      "id": "C1000_03-1-01"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Thanh thiếu niên thường cần ngủ nhiều hơn người lớn.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Thái Sơn",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Teenagers usually need more sleep than adults do."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Thanh thiếu niên thường cần ngủ nhiều hơn người lớn.",
+      "id": "C1000_03-1-02"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Trẻ sơ sinh ngủ phần lớn thời gian trong ngày và đêm.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Hải Đăng",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Babies sleep for most of the day and night."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Trẻ sơ sinh ngủ phần lớn thời gian trong ngày và đêm.",
+      "id": "C1000_03-1-03"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Giấc ngủ giúp cơ thể phục hồi cơ bắp và các mô khác.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Thục Đoan",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Sleep helps the body repair muscles and other tissues."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Giấc ngủ giúp cơ thể phục hồi cơ bắp và các mô khác.",
+      "id": "C1000_03-1-04"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Thiếu ngủ khiến chúng ta khó tập trung và khó học hơn.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Ngọc Huyền",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Lack of sleep makes it harder for us to focus and learn."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Thiếu ngủ khiến chúng ta khó tập trung và khó học hơn.",
+      "id": "C1000_03-1-05"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Thiếu ngủ làm suy yếu hệ miễn dịch.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Đức Trí",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Lack of sleep weakens the immune system."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Thiếu ngủ làm suy yếu hệ miễn dịch.",
+      "id": "C1000_03-1-06"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Tài xế mệt mỏi dễ gây tai nạn giao thông hơn nhiều.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Thiền Tâm Đức",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Tired drivers are much more likely to cause road accidents."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Tài xế mệt mỏi dễ gây tai nạn giao thông hơn nhiều.",
+      "id": "C1000_03-1-07"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Ngủ kém trong nhiều năm làm tăng nguy cơ bệnh tim.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Mỹ Duyên",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Poor sleep over many years raises the risk of heart disease."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Ngủ kém trong nhiều năm làm tăng nguy cơ bệnh tim.",
+      "id": "C1000_03-1-08"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Ngủ không đủ có thể khiến người ta thấy đói hơn bình thường.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Ngọc Linh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Not sleeping enough can make people feel hungrier than usual."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Ngủ không đủ có thể khiến người ta thấy đói hơn bình thường.",
+      "id": "C1000_03-1-09"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Một giấc ngủ ngắn khoảng hai mươi phút có thể giúp tỉnh táo hơn.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Adam",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "A short nap of about twenty minutes can improve alertness."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Một giấc ngủ ngắn khoảng hai mươi phút có thể giúp tỉnh táo hơn.",
+      "id": "C1000_03-1-10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c1000-03-2",
+  "ListenList": [],
+  "typeSets": [
+   "A1"
+  ],
+  "SEO": {
+   "seo": {
+    "metaTitle": "Bảng 2 · Chu kỳ giấc ngủ và đồng hồ sinh học",
+    "metaDescription": "1000 câu: nghe tiếng Việt, nói tiếng Anh",
+    "keywords": [
+     "1000 câu tiếng Anh"
+    ]
+   }
+  },
+  "HDTB": {
+   "IF": {
+    "IFname": "Bảng 2 · Chu kỳ giấc ngủ và đồng hồ sinh học",
+    "IFdes": "Bài 3 · Giấc ngủ, não bộ & tâm trí",
+    "IF-audiocode": "C1000_03-2"
+   },
+   "HD": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 2 · Chu kỳ giấc ngủ và đồng hồ sinh học",
+     "HD-03": "Bài 3 · Giấc ngủ, não bộ & tâm trí",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Giấc ngủ diễn ra theo các chu kỳ, mỗi chu kỳ khoảng chín mươi phút.",
+     "HD-03": "Sleep happens in cycles that last about ninety minutes each.",
+     "HD-04": "/slip ˈhæpənz ɪn ˈsaɪkəlz ðət læst əˈbaʊt ˈnaɪnti ˈmɪnəts iʧ/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Phần lớn giấc mơ sống động xảy ra trong giai đoạn ngủ chuyển động mắt nhanh.",
+     "HD-03": "Most vivid dreams happen during rapid eye movement sleep.",
+     "HD-04": "/moʊst ˈvɪvɪd drimz ˈhæpən ˈdʊrɪŋ ˈræpɪd aɪ ˈmuvmənt slip/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Ngủ sâu là giai đoạn cơ thể phát triển và tự phục hồi.",
+     "HD-03": "Deep sleep is the stage when the body grows and repairs itself.",
+     "HD-04": "/dip slip ɪz ðə steɪʤ wɪn ðə ˈbɑdi groʊz ənd rɪˈpɛrz ˌɪtˈsɛlf/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Đồng hồ sinh học vận hành theo chu kỳ khoảng hai mươi bốn giờ.",
+     "HD-03": "The body clock follows a cycle of roughly twenty-four hours.",
+     "HD-04": "/ðə ˈbɑdi klɑk ˈfɑloʊz ə ˈsaɪkəl əv ˈrəfli ˈtwɛntifɔr aʊərz/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Bóng tối báo cho não tiết ra melatonin, hoóc-môn gây ngủ.",
+     "HD-03": "Darkness tells the brain to release the sleep hormone melatonin.",
+     "HD-04": "/ˈdɑrknəs tɛlz ðə breɪn tɪ riˈlis ðə slip ˈhɔrˌmoʊn ˌmɛləˈtoʊnɪn/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Ánh nắng buổi sáng giúp đồng hồ sinh học chạy đúng giờ.",
+     "HD-03": "Morning sunlight helps keep the body clock on time.",
+     "HD-04": "/ˈmɔrnɪŋ ˈsənˌlaɪt hɛlps kip ðə ˈbɑdi klɑk ɔn taɪm/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Dùng màn hình sáng vào đêm khuya có thể làm chậm giấc ngủ.",
+     "HD-03": "Using bright screens late at night can delay sleep.",
+     "HD-04": "/ˈjuzɪŋ braɪt skrinz leɪt æt naɪt kən dɪˈleɪ slip/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Caffeine có thể lưu lại trong cơ thể nhiều giờ.",
+     "HD-03": "Caffeine can stay in the body for several hours.",
+     "HD-04": "/kæˈfin kən steɪ ɪn ðə ˈbɑdi fər ˈsɛvərəl aʊərz/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Đi ngủ cùng một giờ mỗi ngày giúp ngủ ngon hơn.",
+     "HD-03": "Going to bed at the same time every day improves sleep.",
+     "HD-04": "/goʊɪŋ tɪ bɛd æt ðə seɪm taɪm ˈɛvəri deɪ ˌɪmˈpruvz slip/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Phòng ngủ mát, tối và yên tĩnh giúp con người ngủ ngon hơn.",
+     "HD-03": "A cool, dark and quiet bedroom helps people sleep better.",
+     "HD-04": "/ə kul, dɑrk ənd kwaɪət ˈbɛˌdrum hɛlps ˈpipəl slip ˈbɛtər/"
+    }
+   ],
+   "TB": [],
+   "TV": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 2 · Chu kỳ giấc ngủ và đồng hồ sinh học",
+     "HD-03": "Bài 3 · Giấc ngủ, não bộ & tâm trí",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Giấc ngủ diễn ra theo các chu kỳ, mỗi chu kỳ khoảng chín mươi phút.",
+     "HD-03": "Sleep happens in cycles that last about ninety minutes each.",
+     "HD-04": "/slip ˈhæpənz ɪn ˈsaɪkəlz ðət læst əˈbaʊt ˈnaɪnti ˈmɪnəts iʧ/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Phần lớn giấc mơ sống động xảy ra trong giai đoạn ngủ chuyển động mắt nhanh.",
+     "HD-03": "Most vivid dreams happen during rapid eye movement sleep.",
+     "HD-04": "/moʊst ˈvɪvɪd drimz ˈhæpən ˈdʊrɪŋ ˈræpɪd aɪ ˈmuvmənt slip/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Ngủ sâu là giai đoạn cơ thể phát triển và tự phục hồi.",
+     "HD-03": "Deep sleep is the stage when the body grows and repairs itself.",
+     "HD-04": "/dip slip ɪz ðə steɪʤ wɪn ðə ˈbɑdi groʊz ənd rɪˈpɛrz ˌɪtˈsɛlf/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Đồng hồ sinh học vận hành theo chu kỳ khoảng hai mươi bốn giờ.",
+     "HD-03": "The body clock follows a cycle of roughly twenty-four hours.",
+     "HD-04": "/ðə ˈbɑdi klɑk ˈfɑloʊz ə ˈsaɪkəl əv ˈrəfli ˈtwɛntifɔr aʊərz/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Bóng tối báo cho não tiết ra melatonin, hoóc-môn gây ngủ.",
+     "HD-03": "Darkness tells the brain to release the sleep hormone melatonin.",
+     "HD-04": "/ˈdɑrknəs tɛlz ðə breɪn tɪ riˈlis ðə slip ˈhɔrˌmoʊn ˌmɛləˈtoʊnɪn/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Ánh nắng buổi sáng giúp đồng hồ sinh học chạy đúng giờ.",
+     "HD-03": "Morning sunlight helps keep the body clock on time.",
+     "HD-04": "/ˈmɔrnɪŋ ˈsənˌlaɪt hɛlps kip ðə ˈbɑdi klɑk ɔn taɪm/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Dùng màn hình sáng vào đêm khuya có thể làm chậm giấc ngủ.",
+     "HD-03": "Using bright screens late at night can delay sleep.",
+     "HD-04": "/ˈjuzɪŋ braɪt skrinz leɪt æt naɪt kən dɪˈleɪ slip/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Caffeine có thể lưu lại trong cơ thể nhiều giờ.",
+     "HD-03": "Caffeine can stay in the body for several hours.",
+     "HD-04": "/kæˈfin kən steɪ ɪn ðə ˈbɑdi fər ˈsɛvərəl aʊərz/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Đi ngủ cùng một giờ mỗi ngày giúp ngủ ngon hơn.",
+     "HD-03": "Going to bed at the same time every day improves sleep.",
+     "HD-04": "/goʊɪŋ tɪ bɛd æt ðə seɪm taɪm ˈɛvəri deɪ ˌɪmˈpruvz slip/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Phòng ngủ mát, tối và yên tĩnh giúp con người ngủ ngon hơn.",
+     "HD-03": "A cool, dark and quiet bedroom helps people sleep better.",
+     "HD-04": "/ə kul, dɑrk ənd kwaɪət ˈbɛˌdrum hɛlps ˈpipəl slip ˈbɛtər/"
+    }
+   ],
+   "IPA": []
+  },
+  "charactor": [
+   {
+    "type": "A1",
+    "fsp": "Giấc ngủ diễn ra theo các chu kỳ, mỗi chu kỳ khoảng chín mươi phút.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Minh Đức",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Sleep happens in cycles that last about ninety minutes each."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Giấc ngủ diễn ra theo các chu kỳ, mỗi chu kỳ khoảng chín mươi phút.",
+      "id": "C1000_03-2-01"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Phần lớn giấc mơ sống động xảy ra trong giai đoạn ngủ chuyển động mắt nhanh.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Kim Thanh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Most vivid dreams happen during rapid eye movement sleep."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Phần lớn giấc mơ sống động xảy ra trong giai đoạn ngủ chuyển động mắt nhanh.",
+      "id": "C1000_03-2-02"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Ngủ sâu là giai đoạn cơ thể phát triển và tự phục hồi.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Đoan Trang",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Deep sleep is the stage when the body grows and repairs itself."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Ngủ sâu là giai đoạn cơ thể phát triển và tự phục hồi.",
+      "id": "C1000_03-2-03"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Đồng hồ sinh học vận hành theo chu kỳ khoảng hai mươi bốn giờ.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Minh Triết",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "The body clock follows a cycle of roughly twenty-four hours."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Đồng hồ sinh học vận hành theo chu kỳ khoảng hai mươi bốn giờ.",
+      "id": "C1000_03-2-04"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Bóng tối báo cho não tiết ra melatonin, hoóc-môn gây ngủ.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Phạm Tuyên",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Darkness tells the brain to release the sleep hormone melatonin."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Bóng tối báo cho não tiết ra melatonin, hoóc-môn gây ngủ.",
+      "id": "C1000_03-2-05"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Ánh nắng buổi sáng giúp đồng hồ sinh học chạy đúng giờ.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Thùy Dung",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Morning sunlight helps keep the body clock on time."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Ánh nắng buổi sáng giúp đồng hồ sinh học chạy đúng giờ.",
+      "id": "C1000_03-2-06"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Dùng màn hình sáng vào đêm khuya có thể làm chậm giấc ngủ.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Quỳnh Anh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Using bright screens late at night can delay sleep."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Dùng màn hình sáng vào đêm khuya có thể làm chậm giấc ngủ.",
+      "id": "C1000_03-2-07"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Caffeine có thể lưu lại trong cơ thể nhiều giờ.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Thái Sơn",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Caffeine can stay in the body for several hours."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Caffeine có thể lưu lại trong cơ thể nhiều giờ.",
+      "id": "C1000_03-2-08"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Đi ngủ cùng một giờ mỗi ngày giúp ngủ ngon hơn.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Xuân Vĩnh",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Going to bed at the same time every day improves sleep."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Đi ngủ cùng một giờ mỗi ngày giúp ngủ ngon hơn.",
+      "id": "C1000_03-2-09"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Phòng ngủ mát, tối và yên tĩnh giúp con người ngủ ngon hơn.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Thục Đoan",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "A cool, dark and quiet bedroom helps people sleep better."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Phòng ngủ mát, tối và yên tĩnh giúp con người ngủ ngon hơn.",
+      "id": "C1000_03-2-10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c1000-03-3",
+  "ListenList": [],
+  "typeSets": [
+   "A1"
+  ],
+  "SEO": {
+   "seo": {
+    "metaTitle": "Bảng 3 · Bộ não hoạt động thế nào",
+    "metaDescription": "1000 câu: nghe tiếng Việt, nói tiếng Anh",
+    "keywords": [
+     "1000 câu tiếng Anh"
+    ]
+   }
+  },
+  "HDTB": {
+   "IF": {
+    "IFname": "Bảng 3 · Bộ não hoạt động thế nào",
+    "IFdes": "Bài 3 · Giấc ngủ, não bộ & tâm trí",
+    "IF-audiocode": "C1000_03-3"
+   },
+   "HD": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 3 · Bộ não hoạt động thế nào",
+     "HD-03": "Bài 3 · Giấc ngủ, não bộ & tâm trí",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Não chỉ chiếm khoảng hai phần trăm trọng lượng cơ thể người lớn.",
+     "HD-03": "The brain makes up only about two percent of an adult's body weight.",
+     "HD-04": "/ðə breɪn meɪks əp ˈoʊnli əˈbaʊt tu pərˈsɛnt əv ən əˈdəlts ˈbɑdi weɪt/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Não chứa khoảng tám mươi sáu tỷ tế bào thần kinh.",
+     "HD-03": "The brain contains around eighty-six billion nerve cells.",
+     "HD-04": "/ðə breɪn kənˈteɪnz əraʊnd ˈeɪtisɪks ˈbɪljən nərv sɛlz/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Não sử dụng khoảng hai mươi phần trăm năng lượng của cơ thể.",
+     "HD-03": "The brain uses about twenty percent of the body's energy.",
+     "HD-04": "/ðə breɪn ˈjuzɪz əˈbaʊt ˈtwɛnti pərˈsɛnt əv ðə ˈbɑdiz ˈɛnərʤi/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Tế bào thần kinh truyền tin bằng tín hiệu điện và hoá học.",
+     "HD-03": "Nerve cells send messages using electrical and chemical signals.",
+     "HD-04": "/nərv sɛlz sɛnd ˈmɛsɪʤɪz ˈjuzɪŋ ɪˈlɛktrɪkəl ənd ˈkɛmɪkəl ˈsɪgnəlz/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Bán cầu não trái điều khiển nửa người bên phải.",
+     "HD-03": "The left side of the brain controls the right side of the body.",
+     "HD-04": "/ðə lɛft saɪd əv ðə breɪn kənˈtroʊlz ðə raɪt saɪd əv ðə ˈbɑdi/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Tiểu não giúp chúng ta giữ thăng bằng và phối hợp cử động.",
+     "HD-03": "The cerebellum helps us keep our balance and coordinate movement.",
+     "HD-04": "/ðə ˌsɛrəˈbɛləm hɛlps ˈjuˈɛs kip ɑr ˈbæləns ənd koʊˈɔrdəˌneɪt ˈmuvmənt/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Thân não điều khiển nhịp thở và nhịp tim.",
+     "HD-03": "The brain stem controls breathing and heartbeat.",
+     "HD-04": "/ðə breɪn stɛm kənˈtroʊlz ˈbriðɪŋ ənd ˈhɑrtˌbit/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Phần trước của não giúp chúng ta lập kế hoạch và ra quyết định.",
+     "HD-03": "The front part of the brain helps us plan and make decisions.",
+     "HD-04": "/ðə frənt pɑrt əv ðə breɪn hɛlps ˈjuˈɛs plæn ənd meɪk dɪˈsɪʒənz/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Não được bảo vệ bởi hộp sọ và một lớp dịch.",
+     "HD-03": "The brain is protected by the skull and a layer of fluid.",
+     "HD-04": "/ðə breɪn ɪz prəˈtɛktɪd baɪ ðə skəl ənd ə leɪər əv fluɪd/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Đội mũ bảo hiểm bảo vệ não khỏi chấn thương nghiêm trọng.",
+     "HD-03": "Wearing a helmet protects the brain from serious injury.",
+     "HD-04": "/ˈwɛrɪŋ ə ˈhɛlmət prəˈtɛkts ðə breɪn frəm ˈsɪriəs ˈɪnʤəri/"
+    }
+   ],
+   "TB": [],
+   "TV": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 3 · Bộ não hoạt động thế nào",
+     "HD-03": "Bài 3 · Giấc ngủ, não bộ & tâm trí",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Não chỉ chiếm khoảng hai phần trăm trọng lượng cơ thể người lớn.",
+     "HD-03": "The brain makes up only about two percent of an adult's body weight.",
+     "HD-04": "/ðə breɪn meɪks əp ˈoʊnli əˈbaʊt tu pərˈsɛnt əv ən əˈdəlts ˈbɑdi weɪt/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Não chứa khoảng tám mươi sáu tỷ tế bào thần kinh.",
+     "HD-03": "The brain contains around eighty-six billion nerve cells.",
+     "HD-04": "/ðə breɪn kənˈteɪnz əraʊnd ˈeɪtisɪks ˈbɪljən nərv sɛlz/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Não sử dụng khoảng hai mươi phần trăm năng lượng của cơ thể.",
+     "HD-03": "The brain uses about twenty percent of the body's energy.",
+     "HD-04": "/ðə breɪn ˈjuzɪz əˈbaʊt ˈtwɛnti pərˈsɛnt əv ðə ˈbɑdiz ˈɛnərʤi/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Tế bào thần kinh truyền tin bằng tín hiệu điện và hoá học.",
+     "HD-03": "Nerve cells send messages using electrical and chemical signals.",
+     "HD-04": "/nərv sɛlz sɛnd ˈmɛsɪʤɪz ˈjuzɪŋ ɪˈlɛktrɪkəl ənd ˈkɛmɪkəl ˈsɪgnəlz/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Bán cầu não trái điều khiển nửa người bên phải.",
+     "HD-03": "The left side of the brain controls the right side of the body.",
+     "HD-04": "/ðə lɛft saɪd əv ðə breɪn kənˈtroʊlz ðə raɪt saɪd əv ðə ˈbɑdi/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Tiểu não giúp chúng ta giữ thăng bằng và phối hợp cử động.",
+     "HD-03": "The cerebellum helps us keep our balance and coordinate movement.",
+     "HD-04": "/ðə ˌsɛrəˈbɛləm hɛlps ˈjuˈɛs kip ɑr ˈbæləns ənd koʊˈɔrdəˌneɪt ˈmuvmənt/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Thân não điều khiển nhịp thở và nhịp tim.",
+     "HD-03": "The brain stem controls breathing and heartbeat.",
+     "HD-04": "/ðə breɪn stɛm kənˈtroʊlz ˈbriðɪŋ ənd ˈhɑrtˌbit/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Phần trước của não giúp chúng ta lập kế hoạch và ra quyết định.",
+     "HD-03": "The front part of the brain helps us plan and make decisions.",
+     "HD-04": "/ðə frənt pɑrt əv ðə breɪn hɛlps ˈjuˈɛs plæn ənd meɪk dɪˈsɪʒənz/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Não được bảo vệ bởi hộp sọ và một lớp dịch.",
+     "HD-03": "The brain is protected by the skull and a layer of fluid.",
+     "HD-04": "/ðə breɪn ɪz prəˈtɛktɪd baɪ ðə skəl ənd ə leɪər əv fluɪd/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Đội mũ bảo hiểm bảo vệ não khỏi chấn thương nghiêm trọng.",
+     "HD-03": "Wearing a helmet protects the brain from serious injury.",
+     "HD-04": "/ˈwɛrɪŋ ə ˈhɛlmət prəˈtɛkts ðə breɪn frəm ˈsɪriəs ˈɪnʤəri/"
+    }
+   ],
+   "IPA": []
+  },
+  "charactor": [
+   {
+    "type": "A1",
+    "fsp": "Não chỉ chiếm khoảng hai phần trăm trọng lượng cơ thể người lớn.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Trúc Ly",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "The brain makes up only about two percent of an adult's body weight."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Não chỉ chiếm khoảng hai phần trăm trọng lượng cơ thể người lớn.",
+      "id": "C1000_03-3-01"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Não chứa khoảng tám mươi sáu tỷ tế bào thần kinh.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Đức Trí",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "The brain contains around eighty-six billion nerve cells."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Não chứa khoảng tám mươi sáu tỷ tế bào thần kinh.",
+      "id": "C1000_03-3-02"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Não sử dụng khoảng hai mươi phần trăm năng lượng của cơ thể.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Thanh Bình",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "The brain uses about twenty percent of the body's energy."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Não sử dụng khoảng hai mươi phần trăm năng lượng của cơ thể.",
+      "id": "C1000_03-3-03"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Tế bào thần kinh truyền tin bằng tín hiệu điện và hoá học.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Mỹ Duyên",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Nerve cells send messages using electrical and chemical signals."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Tế bào thần kinh truyền tin bằng tín hiệu điện và hoá học.",
+      "id": "C1000_03-3-04"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Bán cầu não trái điều khiển nửa người bên phải.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Mai Anh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "The left side of the brain controls the right side of the body."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Bán cầu não trái điều khiển nửa người bên phải.",
+      "id": "C1000_03-3-05"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Tiểu não giúp chúng ta giữ thăng bằng và phối hợp cử động.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Adam",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "The cerebellum helps us keep our balance and coordinate movement."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Tiểu não giúp chúng ta giữ thăng bằng và phối hợp cử động.",
+      "id": "C1000_03-3-06"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Thân não điều khiển nhịp thở và nhịp tim.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Quốc Tuấn",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "The brain stem controls breathing and heartbeat."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Thân não điều khiển nhịp thở và nhịp tim.",
+      "id": "C1000_03-3-07"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Phần trước của não giúp chúng ta lập kế hoạch và ra quyết định.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Kim Thanh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "The front part of the brain helps us plan and make decisions."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Phần trước của não giúp chúng ta lập kế hoạch và ra quyết định.",
+      "id": "C1000_03-3-08"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Não được bảo vệ bởi hộp sọ và một lớp dịch.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Ngọc Huyền",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "The brain is protected by the skull and a layer of fluid."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Não được bảo vệ bởi hộp sọ và một lớp dịch.",
+      "id": "C1000_03-3-09"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Đội mũ bảo hiểm bảo vệ não khỏi chấn thương nghiêm trọng.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Minh Triết",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Wearing a helmet protects the brain from serious injury."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Đội mũ bảo hiểm bảo vệ não khỏi chấn thương nghiêm trọng.",
+      "id": "C1000_03-3-10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c1000-03-4",
+  "ListenList": [],
+  "typeSets": [
+   "A1"
+  ],
+  "SEO": {
+   "seo": {
+    "metaTitle": "Bảng 4 · Trí nhớ và học tập",
+    "metaDescription": "1000 câu: nghe tiếng Việt, nói tiếng Anh",
+    "keywords": [
+     "1000 câu tiếng Anh"
+    ]
+   }
+  },
+  "HDTB": {
+   "IF": {
+    "IFname": "Bảng 4 · Trí nhớ và học tập",
+    "IFdes": "Bài 3 · Giấc ngủ, não bộ & tâm trí",
+    "IF-audiocode": "C1000_03-4"
+   },
+   "HD": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 4 · Trí nhớ và học tập",
+     "HD-03": "Bài 3 · Giấc ngủ, não bộ & tâm trí",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Trí nhớ ngắn hạn chỉ giữ được vài thứ cùng một lúc.",
+     "HD-03": "Short-term memory can hold only a few items at once.",
+     "HD-04": "/ʃɔrttərm ˈmɛməri kən hoʊld ˈoʊnli ə fju ˈaɪtəmz æt wəns/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Giấc ngủ giúp não biến thông tin mới thành ký ức lâu dài.",
+     "HD-03": "Sleep helps the brain turn new information into lasting memories.",
+     "HD-04": "/slip hɛlps ðə breɪn tərn nu ˌɪnˌfɔrˈmeɪʃən ˈɪntu ˈlæstɪŋ ˈmɛməriz/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Chúng ta nhanh quên phần lớn thông tin mới nếu không ôn lại.",
+     "HD-03": "We forget most new information quickly unless we review it.",
+     "HD-04": "/wi fərˈgɛt moʊst nu ˌɪnˌfɔrˈmeɪʃən ˈkwɪkli ənˈlɛs wi ˌrivˈju ɪt/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Ôn bài rải ra nhiều ngày hiệu quả hơn học dồn một lúc.",
+     "HD-03": "Reviewing material over several days works better than cramming.",
+     "HD-04": "/rivˈjuɪŋ məˈtɪriəl ˈoʊvər ˈsɛvərəl deɪz wərks ˈbɛtər ðən ˈkræmɪŋ/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Tự kiểm tra là một trong những cách ghi nhớ tốt nhất.",
+     "HD-03": "Testing yourself is one of the best ways to remember.",
+     "HD-04": "/ˈtɛstɪŋ ˈjɔrsɛlf ɪz wən əv ðə bɛst weɪz tɪ rɪˈmɛmbər/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Liên kết kiến thức mới với điều đã biết giúp ghi nhớ tốt hơn.",
+     "HD-03": "Linking new facts to things you already know aids memory.",
+     "HD-04": "/ˈlɪŋkɪŋ nu fækts tɪ θɪŋz ju ɔˈrɛdi noʊ eɪdz ˈmɛməri/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Hình ảnh và câu chuyện thường dễ nhớ hơn danh sách.",
+     "HD-03": "Pictures and stories are often easier to remember than lists.",
+     "HD-04": "/ˈpɪkʧərz ənd ˈstɔriz ər ˈɔfən ˈiziər tɪ rɪˈmɛmbər ðən lɪsts/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Tập thể dục đều đặn cải thiện lưu lượng máu lên não.",
+     "HD-03": "Regular exercise improves blood flow to the brain.",
+     "HD-04": "/ˈrɛgjələr ˈɛksərˌsaɪz ˌɪmˈpruvz bləd floʊ tɪ ðə breɪn/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Làm nhiều việc cùng lúc thường khiến người ta chậm hơn và dễ mắc lỗi hơn.",
+     "HD-03": "Multitasking usually makes people slower and more likely to make mistakes.",
+     "HD-04": "/ˈməltiˌtæskɪŋ ˈjuʒəwəli meɪks ˈpipəl sloʊər ənd mɔr ˈlaɪkli tɪ meɪk mɪˈsteɪks/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Học một kỹ năng mới tạo ra những đường kết nối mới trong não.",
+     "HD-03": "Learning a new skill creates new pathways in the brain.",
+     "HD-04": "/ˈlərnɪŋ ə nu skɪl kriˈeɪts nu ˈpæθˌweɪz ɪn ðə breɪn/"
+    }
+   ],
+   "TB": [],
+   "TV": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 4 · Trí nhớ và học tập",
+     "HD-03": "Bài 3 · Giấc ngủ, não bộ & tâm trí",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Trí nhớ ngắn hạn chỉ giữ được vài thứ cùng một lúc.",
+     "HD-03": "Short-term memory can hold only a few items at once.",
+     "HD-04": "/ʃɔrttərm ˈmɛməri kən hoʊld ˈoʊnli ə fju ˈaɪtəmz æt wəns/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Giấc ngủ giúp não biến thông tin mới thành ký ức lâu dài.",
+     "HD-03": "Sleep helps the brain turn new information into lasting memories.",
+     "HD-04": "/slip hɛlps ðə breɪn tərn nu ˌɪnˌfɔrˈmeɪʃən ˈɪntu ˈlæstɪŋ ˈmɛməriz/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Chúng ta nhanh quên phần lớn thông tin mới nếu không ôn lại.",
+     "HD-03": "We forget most new information quickly unless we review it.",
+     "HD-04": "/wi fərˈgɛt moʊst nu ˌɪnˌfɔrˈmeɪʃən ˈkwɪkli ənˈlɛs wi ˌrivˈju ɪt/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Ôn bài rải ra nhiều ngày hiệu quả hơn học dồn một lúc.",
+     "HD-03": "Reviewing material over several days works better than cramming.",
+     "HD-04": "/rivˈjuɪŋ məˈtɪriəl ˈoʊvər ˈsɛvərəl deɪz wərks ˈbɛtər ðən ˈkræmɪŋ/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Tự kiểm tra là một trong những cách ghi nhớ tốt nhất.",
+     "HD-03": "Testing yourself is one of the best ways to remember.",
+     "HD-04": "/ˈtɛstɪŋ ˈjɔrsɛlf ɪz wən əv ðə bɛst weɪz tɪ rɪˈmɛmbər/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Liên kết kiến thức mới với điều đã biết giúp ghi nhớ tốt hơn.",
+     "HD-03": "Linking new facts to things you already know aids memory.",
+     "HD-04": "/ˈlɪŋkɪŋ nu fækts tɪ θɪŋz ju ɔˈrɛdi noʊ eɪdz ˈmɛməri/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Hình ảnh và câu chuyện thường dễ nhớ hơn danh sách.",
+     "HD-03": "Pictures and stories are often easier to remember than lists.",
+     "HD-04": "/ˈpɪkʧərz ənd ˈstɔriz ər ˈɔfən ˈiziər tɪ rɪˈmɛmbər ðən lɪsts/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Tập thể dục đều đặn cải thiện lưu lượng máu lên não.",
+     "HD-03": "Regular exercise improves blood flow to the brain.",
+     "HD-04": "/ˈrɛgjələr ˈɛksərˌsaɪz ˌɪmˈpruvz bləd floʊ tɪ ðə breɪn/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Làm nhiều việc cùng lúc thường khiến người ta chậm hơn và dễ mắc lỗi hơn.",
+     "HD-03": "Multitasking usually makes people slower and more likely to make mistakes.",
+     "HD-04": "/ˈməltiˌtæskɪŋ ˈjuʒəwəli meɪks ˈpipəl sloʊər ənd mɔr ˈlaɪkli tɪ meɪk mɪˈsteɪks/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Học một kỹ năng mới tạo ra những đường kết nối mới trong não.",
+     "HD-03": "Learning a new skill creates new pathways in the brain.",
+     "HD-04": "/ˈlərnɪŋ ə nu skɪl kriˈeɪts nu ˈpæθˌweɪz ɪn ðə breɪn/"
+    }
+   ],
+   "IPA": []
+  },
+  "charactor": [
+   {
+    "type": "A1",
+    "fsp": "Trí nhớ ngắn hạn chỉ giữ được vài thứ cùng một lúc.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Thiện Minh",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Short-term memory can hold only a few items at once."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Trí nhớ ngắn hạn chỉ giữ được vài thứ cùng một lúc.",
+      "id": "C1000_03-4-01"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Giấc ngủ giúp não biến thông tin mới thành ký ức lâu dài.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Thùy Dung",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Sleep helps the brain turn new information into lasting memories."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Giấc ngủ giúp não biến thông tin mới thành ký ức lâu dài.",
+      "id": "C1000_03-4-02"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Chúng ta nhanh quên phần lớn thông tin mới nếu không ôn lại.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Ngọc Linh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "We forget most new information quickly unless we review it."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Chúng ta nhanh quên phần lớn thông tin mới nếu không ôn lại.",
+      "id": "C1000_03-4-03"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Ôn bài rải ra nhiều ngày hiệu quả hơn học dồn một lúc.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Thái Sơn",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Reviewing material over several days works better than cramming."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Ôn bài rải ra nhiều ngày hiệu quả hơn học dồn một lúc.",
+      "id": "C1000_03-4-04"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Tự kiểm tra là một trong những cách ghi nhớ tốt nhất.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Hải Đăng",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Testing yourself is one of the best ways to remember."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Tự kiểm tra là một trong những cách ghi nhớ tốt nhất.",
+      "id": "C1000_03-4-05"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Liên kết kiến thức mới với điều đã biết giúp ghi nhớ tốt hơn.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Thục Đoan",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Linking new facts to things you already know aids memory."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Liên kết kiến thức mới với điều đã biết giúp ghi nhớ tốt hơn.",
+      "id": "C1000_03-4-06"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Hình ảnh và câu chuyện thường dễ nhớ hơn danh sách.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Đoan Trang",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Pictures and stories are often easier to remember than lists."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Hình ảnh và câu chuyện thường dễ nhớ hơn danh sách.",
+      "id": "C1000_03-4-07"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Tập thể dục đều đặn cải thiện lưu lượng máu lên não.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Đức Trí",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Regular exercise improves blood flow to the brain."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Tập thể dục đều đặn cải thiện lưu lượng máu lên não.",
+      "id": "C1000_03-4-08"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Làm nhiều việc cùng lúc thường khiến người ta chậm hơn và dễ mắc lỗi hơn.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Thiền Tâm Đức",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Multitasking usually makes people slower and more likely to make mistakes."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Làm nhiều việc cùng lúc thường khiến người ta chậm hơn và dễ mắc lỗi hơn.",
+      "id": "C1000_03-4-09"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Học một kỹ năng mới tạo ra những đường kết nối mới trong não.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Mỹ Duyên",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Learning a new skill creates new pathways in the brain."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Học một kỹ năng mới tạo ra những đường kết nối mới trong não.",
+      "id": "C1000_03-4-10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c1000-03-5",
+  "ListenList": [],
+  "typeSets": [
+   "A1"
+  ],
+  "SEO": {
+   "seo": {
+    "metaTitle": "Bảng 5 · Cảm xúc, căng thẳng và sức khoẻ tinh thần",
+    "metaDescription": "1000 câu: nghe tiếng Việt, nói tiếng Anh",
+    "keywords": [
+     "1000 câu tiếng Anh"
+    ]
+   }
+  },
+  "HDTB": {
+   "IF": {
+    "IFname": "Bảng 5 · Cảm xúc, căng thẳng và sức khoẻ tinh thần",
+    "IFdes": "Bài 3 · Giấc ngủ, não bộ & tâm trí",
+    "IF-audiocode": "C1000_03-5"
+   },
+   "HD": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 5 · Cảm xúc, căng thẳng và sức khoẻ tinh thần",
+     "HD-03": "Bài 3 · Giấc ngủ, não bộ & tâm trí",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Căng thẳng khiến cơ thể tiết ra hoóc-môn cortisol.",
+     "HD-03": "Stress causes the body to release the hormone cortisol.",
+     "HD-04": "/strɛs ˈkɔzɪz ðə ˈbɑdi tɪ riˈlis ðə ˈhɔrˌmoʊn ˈkɔrtɪˌsɔl/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Căng thẳng ngắn hạn có thể giúp ta phản ứng nhanh trước nguy hiểm.",
+     "HD-03": "Short-term stress can help us react quickly to danger.",
+     "HD-04": "/ʃɔrttərm strɛs kən hɛlp ˈjuˈɛs riækt ˈkwɪkli tɪ ˈdeɪnʤər/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Căng thẳng kéo dài có thể gây hại cả cơ thể lẫn tâm trí.",
+     "HD-03": "Long-term stress can harm both the body and the mind.",
+     "HD-04": "/lɔŋtərm strɛs kən hɑrm boʊθ ðə ˈbɑdi ənd ðə maɪnd/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Hít thở chậm và sâu có thể giúp làm dịu hệ thần kinh.",
+     "HD-03": "Slow, deep breathing can help calm the nervous system.",
+     "HD-04": "/sloʊ, dip ˈbriðɪŋ kən hɛlp kɑm ðə ˈnərvəs ˈsɪstəm/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Dành thời gian với thiên nhiên có thể giảm cảm giác căng thẳng.",
+     "HD-03": "Spending time in nature can reduce feelings of stress.",
+     "HD-04": "/ˈspɛndɪŋ taɪm ɪn ˈneɪʧər kən rɪˈdus ˈfilɪŋz əv strɛs/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Những tình bạn bền chặt gắn liền với sức khoẻ tốt hơn và tuổi thọ dài hơn.",
+     "HD-03": "Strong friendships are linked to better health and longer lives.",
+     "HD-04": "/strɔŋ ˈfrɛndʃɪps ər lɪŋkt tɪ ˈbɛtər hɛlθ ənd ˈlɔŋgər lɪvz/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Vận động thể chất có thể cải thiện tâm trạng và giảm lo âu.",
+     "HD-03": "Physical activity can improve mood and reduce anxiety.",
+     "HD-04": "/ˈfɪzɪkəl ækˈtɪvɪti kən ˌɪmˈpruv mud ənd rɪˈdus æŋˈzaɪəti/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Trầm cảm là một bệnh phổ biến và có thể điều trị được.",
+     "HD-03": "Depression is a common illness that can be treated.",
+     "HD-04": "/dɪˈprɛʃən ɪz ə ˈkɑmən ˈɪlnəs ðət kən bi ˈtritɪd/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Nói chuyện với người mình tin tưởng có thể khiến vấn đề nhẹ nhõm hơn.",
+     "HD-03": "Talking to a trusted person can make problems feel lighter.",
+     "HD-04": "/ˈtɔkɪŋ tɪ ə ˈtrəstɪd ˈpərsən kən meɪk ˈprɑbləmz fil ˈlaɪtər/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Sức khoẻ tinh thần quan trọng như sức khoẻ thể chất.",
+     "HD-03": "Mental health is as important as physical health.",
+     "HD-04": "/ˈmɛntəl hɛlθ ɪz ɛz ˌɪmˈpɔrtənt ɛz ˈfɪzɪkəl hɛlθ/"
+    }
+   ],
+   "TB": [],
+   "TV": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 5 · Cảm xúc, căng thẳng và sức khoẻ tinh thần",
+     "HD-03": "Bài 3 · Giấc ngủ, não bộ & tâm trí",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Căng thẳng khiến cơ thể tiết ra hoóc-môn cortisol.",
+     "HD-03": "Stress causes the body to release the hormone cortisol.",
+     "HD-04": "/strɛs ˈkɔzɪz ðə ˈbɑdi tɪ riˈlis ðə ˈhɔrˌmoʊn ˈkɔrtɪˌsɔl/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Căng thẳng ngắn hạn có thể giúp ta phản ứng nhanh trước nguy hiểm.",
+     "HD-03": "Short-term stress can help us react quickly to danger.",
+     "HD-04": "/ʃɔrttərm strɛs kən hɛlp ˈjuˈɛs riækt ˈkwɪkli tɪ ˈdeɪnʤər/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Căng thẳng kéo dài có thể gây hại cả cơ thể lẫn tâm trí.",
+     "HD-03": "Long-term stress can harm both the body and the mind.",
+     "HD-04": "/lɔŋtərm strɛs kən hɑrm boʊθ ðə ˈbɑdi ənd ðə maɪnd/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Hít thở chậm và sâu có thể giúp làm dịu hệ thần kinh.",
+     "HD-03": "Slow, deep breathing can help calm the nervous system.",
+     "HD-04": "/sloʊ, dip ˈbriðɪŋ kən hɛlp kɑm ðə ˈnərvəs ˈsɪstəm/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Dành thời gian với thiên nhiên có thể giảm cảm giác căng thẳng.",
+     "HD-03": "Spending time in nature can reduce feelings of stress.",
+     "HD-04": "/ˈspɛndɪŋ taɪm ɪn ˈneɪʧər kən rɪˈdus ˈfilɪŋz əv strɛs/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Những tình bạn bền chặt gắn liền với sức khoẻ tốt hơn và tuổi thọ dài hơn.",
+     "HD-03": "Strong friendships are linked to better health and longer lives.",
+     "HD-04": "/strɔŋ ˈfrɛndʃɪps ər lɪŋkt tɪ ˈbɛtər hɛlθ ənd ˈlɔŋgər lɪvz/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Vận động thể chất có thể cải thiện tâm trạng và giảm lo âu.",
+     "HD-03": "Physical activity can improve mood and reduce anxiety.",
+     "HD-04": "/ˈfɪzɪkəl ækˈtɪvɪti kən ˌɪmˈpruv mud ənd rɪˈdus æŋˈzaɪəti/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Trầm cảm là một bệnh phổ biến và có thể điều trị được.",
+     "HD-03": "Depression is a common illness that can be treated.",
+     "HD-04": "/dɪˈprɛʃən ɪz ə ˈkɑmən ˈɪlnəs ðət kən bi ˈtritɪd/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Nói chuyện với người mình tin tưởng có thể khiến vấn đề nhẹ nhõm hơn.",
+     "HD-03": "Talking to a trusted person can make problems feel lighter.",
+     "HD-04": "/ˈtɔkɪŋ tɪ ə ˈtrəstɪd ˈpərsən kən meɪk ˈprɑbləmz fil ˈlaɪtər/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Sức khoẻ tinh thần quan trọng như sức khoẻ thể chất.",
+     "HD-03": "Mental health is as important as physical health.",
+     "HD-04": "/ˈmɛntəl hɛlθ ɪz ɛz ˌɪmˈpɔrtənt ɛz ˈfɪzɪkəl hɛlθ/"
+    }
+   ],
+   "IPA": []
+  },
+  "charactor": [
+   {
+    "type": "A1",
+    "fsp": "Căng thẳng khiến cơ thể tiết ra hoóc-môn cortisol.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Quỳnh Anh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Stress causes the body to release the hormone cortisol."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Căng thẳng khiến cơ thể tiết ra hoóc-môn cortisol.",
+      "id": "C1000_03-5-01"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Căng thẳng ngắn hạn có thể giúp ta phản ứng nhanh trước nguy hiểm.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Adam",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Short-term stress can help us react quickly to danger."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Căng thẳng ngắn hạn có thể giúp ta phản ứng nhanh trước nguy hiểm.",
+      "id": "C1000_03-5-02"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Căng thẳng kéo dài có thể gây hại cả cơ thể lẫn tâm trí.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Minh Đức",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Long-term stress can harm both the body and the mind."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Căng thẳng kéo dài có thể gây hại cả cơ thể lẫn tâm trí.",
+      "id": "C1000_03-5-03"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Hít thở chậm và sâu có thể giúp làm dịu hệ thần kinh.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Kim Thanh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Slow, deep breathing can help calm the nervous system."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Hít thở chậm và sâu có thể giúp làm dịu hệ thần kinh.",
+      "id": "C1000_03-5-04"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Dành thời gian với thiên nhiên có thể giảm cảm giác căng thẳng.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Trúc Ly",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Spending time in nature can reduce feelings of stress."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Dành thời gian với thiên nhiên có thể giảm cảm giác căng thẳng.",
+      "id": "C1000_03-5-05"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Những tình bạn bền chặt gắn liền với sức khoẻ tốt hơn và tuổi thọ dài hơn.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Minh Triết",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Strong friendships are linked to better health and longer lives."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Những tình bạn bền chặt gắn liền với sức khoẻ tốt hơn và tuổi thọ dài hơn.",
+      "id": "C1000_03-5-06"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Vận động thể chất có thể cải thiện tâm trạng và giảm lo âu.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Phạm Tuyên",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Physical activity can improve mood and reduce anxiety."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Vận động thể chất có thể cải thiện tâm trạng và giảm lo âu.",
+      "id": "C1000_03-5-07"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Trầm cảm là một bệnh phổ biến và có thể điều trị được.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Thùy Dung",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Depression is a common illness that can be treated."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Trầm cảm là một bệnh phổ biến và có thể điều trị được.",
+      "id": "C1000_03-5-08"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Nói chuyện với người mình tin tưởng có thể khiến vấn đề nhẹ nhõm hơn.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Mai Anh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Talking to a trusted person can make problems feel lighter."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Nói chuyện với người mình tin tưởng có thể khiến vấn đề nhẹ nhõm hơn.",
+      "id": "C1000_03-5-09"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Sức khoẻ tinh thần quan trọng như sức khoẻ thể chất.",
+    "img": "/ren-luyen/svg/c1000-03.svg",
+    "name": "Thái Sơn",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Mental health is as important as physical health."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Sức khoẻ tinh thần quan trọng như sức khoẻ thể chất.",
+      "id": "C1000_03-5-10"
+     }
+    ]
+   }
+  ]
+ }
+]

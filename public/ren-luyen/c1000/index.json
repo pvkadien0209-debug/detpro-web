@@ -1,0 +1,667 @@
+{
+ "ghiChu": "#1241 anh 10/12: 1000 câu khẳng định có tri thức — nghe tiếng Việt (mp3 public/audio/C1000/C1000_<bài>-<bảng>-<câu>.mp3) → nói tiếng Anh. Thiếu mp3 thì máy đọc tiếng Việt bằng giọng trình duyệt.",
+ "ten": "1000 câu",
+ "moTa": "Nghe câu tiếng Việt → nói lại câu tiếng Anh, học thuộc theo bài. 20 bài, mỗi bài 50 câu chia 5 bảng × 10 câu. Luyện cả bài hoặc từng bảng.",
+ "bai": [
+  {
+   "so": 1,
+   "id": "01",
+   "ten": "Cơ thể người & sức khoẻ",
+   "tenEn": "The Human Body and Health",
+   "bang": [
+    {
+     "id": "01-1",
+     "so": 1,
+     "ten": "Xương và cơ"
+    },
+    {
+     "id": "01-2",
+     "so": 2,
+     "ten": "Tim, máu và hơi thở"
+    },
+    {
+     "id": "01-3",
+     "so": 3,
+     "ten": "Não và giác quan"
+    },
+    {
+     "id": "01-4",
+     "so": 4,
+     "ten": "Tiêu hóa và các cơ quan"
+    },
+    {
+     "id": "01-5",
+     "so": 5,
+     "ten": "Thói quen sống khỏe"
+    }
+   ]
+  },
+  {
+   "so": 2,
+   "id": "02",
+   "ten": "Ăn uống & dinh dưỡng",
+   "tenEn": "Food and Nutrition",
+   "bang": [
+    {
+     "id": "02-1",
+     "so": 1,
+     "ten": "Các nhóm chất dinh dưỡng"
+    },
+    {
+     "id": "02-2",
+     "so": 2,
+     "ten": "Chất dinh dưỡng có trong thực phẩm nào"
+    },
+    {
+     "id": "02-3",
+     "so": 3,
+     "ten": "Ăn uống cân bằng"
+    },
+    {
+     "id": "02-4",
+     "so": 4,
+     "ten": "Những thứ nên hạn chế"
+    },
+    {
+     "id": "02-5",
+     "so": 5,
+     "ten": "An toàn thực phẩm"
+    }
+   ]
+  },
+  {
+   "so": 3,
+   "id": "03",
+   "ten": "Giấc ngủ, não bộ & tâm trí",
+   "tenEn": "Sleep, the Brain and the Mind",
+   "bang": [
+    {
+     "id": "03-1",
+     "so": 1,
+     "ten": "Vì sao cần ngủ"
+    },
+    {
+     "id": "03-2",
+     "so": 2,
+     "ten": "Chu kỳ giấc ngủ và đồng hồ sinh học"
+    },
+    {
+     "id": "03-3",
+     "so": 3,
+     "ten": "Bộ não hoạt động thế nào"
+    },
+    {
+     "id": "03-4",
+     "so": 4,
+     "ten": "Trí nhớ và học tập"
+    },
+    {
+     "id": "03-5",
+     "so": 5,
+     "ten": "Cảm xúc, căng thẳng và sức khoẻ tinh thần"
+    }
+   ]
+  },
+  {
+   "so": 4,
+   "id": "04",
+   "ten": "Tiền bạc & tài chính cá nhân",
+   "tenEn": "Money and Personal Finance",
+   "bang": [
+    {
+     "id": "04-1",
+     "so": 1,
+     "ten": "Tiền là gì"
+    },
+    {
+     "id": "04-2",
+     "so": 2,
+     "ten": "Lập ngân sách và chi tiêu"
+    },
+    {
+     "id": "04-3",
+     "so": 3,
+     "ten": "Tiết kiệm"
+    },
+    {
+     "id": "04-4",
+     "so": 4,
+     "ten": "Vay nợ và tín dụng"
+    },
+    {
+     "id": "04-5",
+     "so": 5,
+     "ten": "Đầu tư và bảo vệ tài sản"
+    }
+   ]
+  },
+  {
+   "so": 5,
+   "id": "05",
+   "ten": "Công việc & nghề nghiệp",
+   "tenEn": "Work and Careers",
+   "bang": [
+    {
+     "id": "05-1",
+     "so": 1,
+     "ten": "Tìm việc & phỏng vấn"
+    },
+    {
+     "id": "05-2",
+     "so": 2,
+     "ten": "Giao tiếp & làm việc nhóm"
+    },
+    {
+     "id": "05-3",
+     "so": 3,
+     "ten": "Năng suất & quản lý thời gian"
+    },
+    {
+     "id": "05-4",
+     "so": 4,
+     "ten": "Lương, hợp đồng & quyền lợi"
+    },
+    {
+     "id": "05-5",
+     "so": 5,
+     "ten": "Phát triển sự nghiệp & sức khoẻ"
+    }
+   ]
+  },
+  {
+   "so": 6,
+   "id": "06",
+   "ten": "Học tập & cách học",
+   "tenEn": "Learning and How to Study",
+   "bang": [
+    {
+     "id": "06-1",
+     "so": 1,
+     "ten": "Trí nhớ & cách ghi nhớ"
+    },
+    {
+     "id": "06-2",
+     "so": 2,
+     "ten": "Phương pháp học hiệu quả"
+    },
+    {
+     "id": "06-3",
+     "so": 3,
+     "ten": "Học ngoại ngữ"
+    },
+    {
+     "id": "06-4",
+     "so": 4,
+     "ten": "Tập trung, giấc ngủ & sức khoẻ"
+    },
+    {
+     "id": "06-5",
+     "so": 5,
+     "ten": "Tư duy & động lực học"
+    }
+   ]
+  },
+  {
+   "so": 7,
+   "id": "07",
+   "ten": "Giao tiếp & các mối quan hệ",
+   "tenEn": "Communication and Relationships",
+   "bang": [
+    {
+     "id": "07-1",
+     "so": 1,
+     "ten": "Lắng nghe"
+    },
+    {
+     "id": "07-2",
+     "so": 2,
+     "ten": "Ngôn ngữ cơ thể"
+    },
+    {
+     "id": "07-3",
+     "so": 3,
+     "ten": "Giải quyết mâu thuẫn"
+    },
+    {
+     "id": "07-4",
+     "so": 4,
+     "ten": "Tình bạn"
+    },
+    {
+     "id": "07-5",
+     "so": 5,
+     "ten": "Tôn trọng & giao tiếp nơi làm việc"
+    }
+   ]
+  },
+  {
+   "so": 8,
+   "id": "08",
+   "ten": "Gia đình & nuôi dạy con",
+   "tenEn": "Family and Raising Children",
+   "bang": [
+    {
+     "id": "08-1",
+     "so": 1,
+     "ten": "Em bé & những năm đầu đời"
+    },
+    {
+     "id": "08-2",
+     "so": 2,
+     "ten": "Nuôi dạy con tích cực"
+    },
+    {
+     "id": "08-3",
+     "so": 3,
+     "ten": "Học tập & phát triển"
+    },
+    {
+     "id": "08-4",
+     "so": 4,
+     "ten": "Tuổi mới lớn"
+    },
+    {
+     "id": "08-5",
+     "so": 5,
+     "ten": "Đời sống gia đình & các thế hệ"
+    }
+   ]
+  },
+  {
+   "so": 9,
+   "id": "09",
+   "ten": "Thiên nhiên & môi trường",
+   "tenEn": "Nature and the Environment",
+   "bang": [
+    {
+     "id": "09-1",
+     "so": 1,
+     "ten": "Rừng và thực vật"
+    },
+    {
+     "id": "09-2",
+     "so": 2,
+     "ten": "Động vật và đa dạng sinh học"
+    },
+    {
+     "id": "09-3",
+     "so": 3,
+     "ten": "Đại dương và nước ngọt"
+    },
+    {
+     "id": "09-4",
+     "so": 4,
+     "ten": "Ô nhiễm môi trường"
+    },
+    {
+     "id": "09-5",
+     "so": 5,
+     "ten": "Bảo vệ môi trường"
+    }
+   ]
+  },
+  {
+   "so": 10,
+   "id": "10",
+   "ten": "Trái Đất, thời tiết & khí hậu",
+   "tenEn": "Earth, Weather and Climate",
+   "bang": [
+    {
+     "id": "10-1",
+     "so": 1,
+     "ten": "Cấu tạo và chuyển động của Trái Đất"
+    },
+    {
+     "id": "10-2",
+     "so": 2,
+     "ten": "Động đất, núi lửa và núi"
+    },
+    {
+     "id": "10-3",
+     "so": 3,
+     "ten": "Thời tiết và vòng tuần hoàn nước"
+    },
+    {
+     "id": "10-4",
+     "so": 4,
+     "ten": "Bão và thời tiết cực đoan"
+    },
+    {
+     "id": "10-5",
+     "so": 5,
+     "ten": "Khí hậu và biến đổi khí hậu"
+    }
+   ]
+  },
+  {
+   "so": 11,
+   "id": "11",
+   "ten": "Vũ trụ & thiên văn",
+   "tenEn": "Space and Astronomy",
+   "bang": [
+    {
+     "id": "11-1",
+     "so": 1,
+     "ten": "Hệ Mặt Trời"
+    },
+    {
+     "id": "11-2",
+     "so": 2,
+     "ten": "Mặt Trời và các vì sao"
+    },
+    {
+     "id": "11-3",
+     "so": 3,
+     "ten": "Trái Đất và Mặt Trăng"
+    },
+    {
+     "id": "11-4",
+     "so": 4,
+     "ten": "Thiên hà và vũ trụ"
+    },
+    {
+     "id": "11-5",
+     "so": 5,
+     "ten": "Khám phá không gian"
+    }
+   ]
+  },
+  {
+   "so": 12,
+   "id": "12",
+   "ten": "Động vật & thực vật",
+   "tenEn": "Animals and Plants",
+   "bang": [
+    {
+     "id": "12-1",
+     "so": 1,
+     "ten": "Động vật có vú"
+    },
+    {
+     "id": "12-2",
+     "so": 2,
+     "ten": "Chim, bò sát và cá"
+    },
+    {
+     "id": "12-3",
+     "so": 3,
+     "ten": "Côn trùng và sinh vật nhỏ"
+    },
+    {
+     "id": "12-4",
+     "so": 4,
+     "ten": "Thế giới thực vật"
+    },
+    {
+     "id": "12-5",
+     "so": 5,
+     "ten": "Hệ sinh thái và bảo tồn"
+    }
+   ]
+  },
+  {
+   "so": 13,
+   "id": "13",
+   "ten": "Khoa học quanh ta",
+   "tenEn": "Everyday Science",
+   "bang": [
+    {
+     "id": "13-1",
+     "so": 1,
+     "ten": "Nhiệt và nhiệt độ"
+    },
+    {
+     "id": "13-2",
+     "so": 2,
+     "ten": "Ánh sáng, màu sắc và âm thanh"
+    },
+    {
+     "id": "13-3",
+     "so": 3,
+     "ten": "Điện và từ trong nhà"
+    },
+    {
+     "id": "13-4",
+     "so": 4,
+     "ten": "Hoá học trong bếp"
+    },
+    {
+     "id": "13-5",
+     "so": 5,
+     "ten": "Lực và chuyển động quanh ta"
+    }
+   ]
+  },
+  {
+   "so": 14,
+   "id": "14",
+   "ten": "Công nghệ, internet & an toàn mạng",
+   "tenEn": "Technology, the Internet and Online Safety",
+   "bang": [
+    {
+     "id": "14-1",
+     "so": 1,
+     "ten": "Máy tính hoạt động thế nào"
+    },
+    {
+     "id": "14-2",
+     "so": 2,
+     "ten": "Internet và web"
+    },
+    {
+     "id": "14-3",
+     "so": 3,
+     "ten": "Mật khẩu và bảo vệ tài khoản"
+    },
+    {
+     "id": "14-4",
+     "so": 4,
+     "ten": "Lừa đảo, mã độc và tin giả"
+    },
+    {
+     "id": "14-5",
+     "so": 5,
+     "ten": "Thói quen số lành mạnh và quyền riêng tư"
+    }
+   ]
+  },
+  {
+   "so": 15,
+   "id": "15",
+   "ten": "Lịch sử thế giới",
+   "tenEn": "World History",
+   "bang": [
+    {
+     "id": "15-1",
+     "so": 1,
+     "ten": "Các nền văn minh cổ đại"
+    },
+    {
+     "id": "15-2",
+     "so": 2,
+     "ten": "Thời Trung Cổ và các đế chế"
+    },
+    {
+     "id": "15-3",
+     "so": 3,
+     "ten": "Phục Hưng và thời đại khám phá"
+    },
+    {
+     "id": "15-4",
+     "so": 4,
+     "ten": "Cách mạng và công nghiệp hoá"
+    },
+    {
+     "id": "15-5",
+     "so": 5,
+     "ten": "Thế kỷ hai mươi"
+    }
+   ]
+  },
+  {
+   "so": 16,
+   "id": "16",
+   "ten": "Địa lý & các quốc gia",
+   "tenEn": "Geography and Countries",
+   "bang": [
+    {
+     "id": "16-1",
+     "so": 1,
+     "ten": "Châu lục và đại dương"
+    },
+    {
+     "id": "16-2",
+     "so": 2,
+     "ten": "Núi, sông, hồ và hoang mạc"
+    },
+    {
+     "id": "16-3",
+     "so": 3,
+     "ten": "Khí hậu và thiên nhiên"
+    },
+    {
+     "id": "16-4",
+     "so": 4,
+     "ten": "Các quốc gia và thủ đô"
+    },
+    {
+     "id": "16-5",
+     "so": 5,
+     "ten": "Việt Nam và Đông Nam Á"
+    }
+   ]
+  },
+  {
+   "so": 17,
+   "id": "17",
+   "ten": "Xã hội & pháp luật cơ bản",
+   "tenEn": "Society and Basic Law",
+   "bang": [
+    {
+     "id": "17-1",
+     "so": 1,
+     "ten": "Gia đình & cộng đồng"
+    },
+    {
+     "id": "17-2",
+     "so": 2,
+     "ten": "Quyền & nghĩa vụ công dân"
+    },
+    {
+     "id": "17-3",
+     "so": 3,
+     "ten": "Nguyên tắc pháp luật cơ bản"
+    },
+    {
+     "id": "17-4",
+     "so": 4,
+     "ten": "Hợp đồng & đời sống hằng ngày"
+    },
+    {
+     "id": "17-5",
+     "so": 5,
+     "ten": "An toàn & ứng xử nơi công cộng"
+    }
+   ]
+  },
+  {
+   "so": 18,
+   "id": "18",
+   "ten": "Kinh doanh & kinh tế",
+   "tenEn": "Business and Economics",
+   "bang": [
+    {
+     "id": "18-1",
+     "so": 1,
+     "ten": "Khái niệm kinh tế cơ bản"
+    },
+    {
+     "id": "18-2",
+     "so": 2,
+     "ten": "Tiền & ngân hàng"
+    },
+    {
+     "id": "18-3",
+     "so": 3,
+     "ten": "Khởi nghiệp & điều hành doanh nghiệp"
+    },
+    {
+     "id": "18-4",
+     "so": 4,
+     "ten": "Tiếp thị & khách hàng"
+    },
+    {
+     "id": "18-5",
+     "so": 5,
+     "ten": "Tài chính cá nhân"
+    }
+   ]
+  },
+  {
+   "so": 19,
+   "id": "19",
+   "ten": "Văn hoá, nghệ thuật & thể thao",
+   "tenEn": "Culture, Arts and Sports",
+   "bang": [
+    {
+     "id": "19-1",
+     "so": 1,
+     "ten": "Âm nhạc"
+    },
+    {
+     "id": "19-2",
+     "so": 2,
+     "ten": "Hội hoạ & kiến trúc"
+    },
+    {
+     "id": "19-3",
+     "so": 3,
+     "ten": "Văn học, sân khấu & điện ảnh"
+    },
+    {
+     "id": "19-4",
+     "so": 4,
+     "ten": "Thể thao & Thế vận hội"
+    },
+    {
+     "id": "19-5",
+     "so": 5,
+     "ten": "Phong tục & lễ hội"
+    }
+   ]
+  },
+  {
+   "so": 20,
+   "id": "20",
+   "ten": "Tư duy, thói quen & phát triển bản thân",
+   "tenEn": "Thinking, Habits and Personal Growth",
+   "bang": [
+    {
+     "id": "20-1",
+     "so": 1,
+     "ten": "Xây dựng thói quen"
+    },
+    {
+     "id": "20-2",
+     "so": 2,
+     "ten": "Tư duy & học tập"
+    },
+    {
+     "id": "20-3",
+     "so": 3,
+     "ten": "Mục tiêu & quản lý thời gian"
+    },
+    {
+     "id": "20-4",
+     "so": 4,
+     "ten": "Cảm xúc & giao tiếp"
+    },
+    {
+     "id": "20-5",
+     "so": 5,
+     "ten": "Kiên cường & phát triển bản thân"
+    }
+   ]
+  }
+ ]
+}

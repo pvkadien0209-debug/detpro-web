@@ -1,0 +1,386 @@
+{
+ "id": "04",
+ "ten": "Bài 4 · Tiền bạc & tài chính cá nhân",
+ "tenEn": "Money and Personal Finance",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "bang": [
+  {
+   "id": "04-1",
+   "so": 1,
+   "ten": "Tiền là gì"
+  },
+  {
+   "id": "04-2",
+   "so": 2,
+   "ten": "Lập ngân sách và chi tiêu"
+  },
+  {
+   "id": "04-3",
+   "so": 3,
+   "ten": "Tiết kiệm"
+  },
+  {
+   "id": "04-4",
+   "so": 4,
+   "ten": "Vay nợ và tín dụng"
+  },
+  {
+   "id": "04-5",
+   "so": 5,
+   "ten": "Đầu tư và bảo vệ tài sản"
+  }
+ ],
+ "dong": [
+  {
+   "vi": "Tiền được dùng để trao đổi hàng hoá và dịch vụ.",
+   "en": "Money is used to exchange goods and services.",
+   "ipa": "/ˈməni ɪz juzd tɪ ɪksˈʧeɪnʤ gʊdz ənd ˈsərvɪsɪz/",
+   "am": "/audio/C1000/C1000_04-1-01.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Trao đổi hàng hoá trực tiếp mà không dùng tiền gọi là hàng đổi hàng.",
+   "en": "Trading goods directly without using money is called barter.",
+   "ipa": "/ˈtreɪdɪŋ gʊdz dɪˈrɛkli wɪˈθaʊt ˈjuzɪŋ ˈməni ɪz kɔld ˈbɑrtər/",
+   "am": "/audio/C1000/C1000_04-1-02.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Các xã hội xưa dùng vỏ sò, muối và kim loại làm tiền.",
+   "en": "Early societies used shells, salt and metals as money.",
+   "ipa": "/ˈərli səˈsaɪɪtiz juzd ʃɛlz, sɔlt ənd ˈmɛtəlz ɛz ˈməni/",
+   "am": "/audio/C1000/C1000_04-1-03.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Người Trung Quốc là những người đầu tiên dùng tiền giấy.",
+   "en": "The Chinese were the first to use paper money.",
+   "ipa": "/ðə ʧaɪˈniz wər ðə fərst tɪ juz ˈpeɪpər ˈməni/",
+   "am": "/audio/C1000/C1000_04-1-04.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Ngân hàng trung ương phát hành tiền của một quốc gia và quản lý lượng tiền.",
+   "en": "A central bank issues a country's money and manages its supply.",
+   "ipa": "/ə ˈsɛntrəl bæŋk ˈɪʃuz ə ˈkəntriz ˈməni ənd ˈmænɪʤɪz ɪts səˈplaɪ/",
+   "am": "/audio/C1000/C1000_04-1-05.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Lạm phát nghĩa là giá cả tăng và đồng tiền mua được ít hơn theo thời gian.",
+   "en": "Inflation means that prices rise and money buys less over time.",
+   "ipa": "/ˌɪnˈfleɪʃən minz ðət ˈpraɪsɪz raɪz ənd ˈməni baɪz lɛs ˈoʊvər taɪm/",
+   "am": "/audio/C1000/C1000_04-1-06.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Tỷ giá hối đoái cho biết một đồng tiền đáng giá bao nhiêu so với đồng tiền khác.",
+   "en": "An exchange rate shows how much one currency is worth in another.",
+   "ipa": "/ən ɪksˈʧeɪnʤ reɪt ʃoʊz haʊ məʧ wən ˈkərənsi ɪz wərθ ɪn əˈnəðər/",
+   "am": "/audio/C1000/C1000_04-1-07.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Ở nhiều nước, phần lớn tiền tồn tại dưới dạng số dư trong ngân hàng, không phải tiền mặt.",
+   "en": "In many countries, most money exists as bank balances rather than cash.",
+   "ipa": "/ɪn ˈmɛni ˈkəntriz, moʊst ˈməni ɪgˈzɪsts ɛz bæŋk ˈbælənsɪz ˈrəðər ðən kæʃ/",
+   "am": "/audio/C1000/C1000_04-1-08.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Ngân hàng giữ tiền an toàn cho mọi người và cho người khác vay một phần.",
+   "en": "Banks keep people's money safe and lend some of it to others.",
+   "ipa": "/bæŋks kip ˈpipəlz ˈməni seɪf ənd lɛnd səm əv ɪt tɪ ˈəðərz/",
+   "am": "/audio/C1000/C1000_04-1-09.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Tiền lãi là cái giá phải trả khi vay tiền.",
+   "en": "Interest is the price paid for borrowing money.",
+   "ipa": "/ˈɪntəˌrɛst ɪz ðə praɪs peɪd fər ˈbɑroʊɪŋ ˈməni/",
+   "am": "/audio/C1000/C1000_04-1-10.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Ngân sách là kế hoạch chi tiêu thu nhập của bạn.",
+   "en": "A budget is a plan for how to spend your income.",
+   "ipa": "/ə ˈbəʤɪt ɪz ə plæn fər haʊ tɪ spɛnd jʊr ˈɪnˌkəm/",
+   "am": "/audio/C1000/C1000_04-2-01.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Ghi lại mọi khoản chi cho thấy tiền của bạn thực sự đi đâu.",
+   "en": "Tracking every expense shows where your money really goes.",
+   "ipa": "/ˈtrækɪŋ ˈɛvəri ɪkˈspɛns ʃoʊz wɛr jʊr ˈməni ˈrɪli goʊz/",
+   "am": "/audio/C1000/C1000_04-2-02.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Chi tiêu ít hơn số tiền kiếm được là nền tảng của tài chính lành mạnh.",
+   "en": "Spending less than you earn is the basis of good finances.",
+   "ipa": "/ˈspɛndɪŋ lɛs ðən ju ərn ɪz ðə ˈbeɪsɪs əv gʊd ˈfaɪˌnænsɪz/",
+   "am": "/audio/C1000/C1000_04-2-03.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Nhu cầu là những thứ ta bắt buộc phải có, còn mong muốn là những thứ thêm vào.",
+   "en": "Needs are things we must have, while wants are extras.",
+   "ipa": "/nidz ər θɪŋz wi məst hæv, waɪl wɔnts ər ˈɛkstrəz/",
+   "am": "/audio/C1000/C1000_04-2-04.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Những khoản mua nhỏ hằng ngày có thể cộng lại thành số tiền lớn mỗi năm.",
+   "en": "Small daily purchases can add up to a large amount each year.",
+   "ipa": "/smɔl ˈdeɪli ˈpərʧəsɪz kən æd əp tɪ ə lɑrʤ əˈmaʊnt iʧ jɪr/",
+   "am": "/audio/C1000/C1000_04-2-05.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "So sánh giá trước khi mua có thể tiết kiệm được nhiều tiền.",
+   "en": "Comparing prices before buying can save a lot of money.",
+   "ipa": "/kəmˈpɛrɪŋ ˈpraɪsɪz ˌbiˈfɔr baɪɪŋ kən seɪv ə lɔt əv ˈməni/",
+   "am": "/audio/C1000/C1000_04-2-06.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Chờ một ngày trước khi mua món đồ lớn giúp tránh mua sắm bốc đồng.",
+   "en": "Waiting a day before a big purchase helps avoid impulse buying.",
+   "ipa": "/ˈweɪtɪŋ ə deɪ ˌbiˈfɔr ə bɪg ˈpərʧəs hɛlps əˈvɔɪd ˌɪmˈpəls baɪɪŋ/",
+   "am": "/audio/C1000/C1000_04-2-07.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Đi mua sắm có danh sách giúp tránh mua những thứ không cần.",
+   "en": "Shopping with a list helps people avoid buying things they do not need.",
+   "ipa": "/ˈʃɑpɪŋ wɪθ ə lɪst hɛlps ˈpipəl əˈvɔɪd baɪɪŋ θɪŋz ðeɪ du nɑt nid/",
+   "am": "/audio/C1000/C1000_04-2-08.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Nấu ăn ở nhà thường tốn ít tiền hơn ăn ngoài.",
+   "en": "Cooking at home usually costs less than eating out.",
+   "ipa": "/ˈkʊkɪŋ æt hoʊm ˈjuʒəwəli kɔsts lɛs ðən ˈitɪŋ aʊt/",
+   "am": "/audio/C1000/C1000_04-2-09.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Quảng cáo được tạo ra để khiến người ta muốn mua nhiều hơn.",
+   "en": "Advertising is designed to make people want to buy more.",
+   "ipa": "/ˈædvərˌtaɪzɪŋ ɪz dɪˈzaɪnd tɪ meɪk ˈpipəl wɔnt tɪ baɪ mɔr/",
+   "am": "/audio/C1000/C1000_04-2-10.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Để dành một phần mỗi kỳ lương giúp tích luỹ tài sản theo thời gian.",
+   "en": "Saving a part of every paycheck builds wealth over time.",
+   "ipa": "/ˈseɪvɪŋ ə pɑrt əv ˈɛvəri ˈpeɪˌʧɛk bɪldz wɛlθ ˈoʊvər taɪm/",
+   "am": "/audio/C1000/C1000_04-3-01.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Nhiều chuyên gia khuyên nên tiết kiệm ít nhất mười phần trăm thu nhập.",
+   "en": "Many experts suggest saving at least ten percent of your income.",
+   "ipa": "/ˈmɛni ˈɛkspərts səˈʤɛst ˈseɪvɪŋ æt list tɛn pərˈsɛnt əv jʊr ˈɪnˌkəm/",
+   "am": "/audio/C1000/C1000_04-3-02.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Quỹ khẩn cấp nên đủ chi tiêu từ ba đến sáu tháng.",
+   "en": "An emergency fund should cover three to six months of expenses.",
+   "ipa": "/ən ˈimərʤənsi fənd ʃʊd ˈkəvər θri tɪ sɪks mənθs əv ɪkˈspɛnsɪz/",
+   "am": "/audio/C1000/C1000_04-3-03.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Trả cho mình trước nghĩa là để dành tiền trước khi chi tiêu bất cứ thứ gì.",
+   "en": "Paying yourself first means saving before you spend anything else.",
+   "ipa": "/peɪɪŋ ˈjɔrsɛlf fərst minz ˈseɪvɪŋ ˌbiˈfɔr ju spɛnd ˈɛniˌθɪŋ ɛls/",
+   "am": "/audio/C1000/C1000_04-3-04.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Chuyển tiền tự động vào tài khoản tiết kiệm giúp việc để dành dễ hơn nhiều.",
+   "en": "Automatic transfers to a savings account make saving much easier.",
+   "ipa": "/ˌɔtəˈmætɪk ˈtrænsfərz tɪ ə ˈseɪvɪŋz əˈkaʊnt meɪk ˈseɪvɪŋ məʧ ˈiziər/",
+   "am": "/audio/C1000/C1000_04-3-05.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Lãi kép nghĩa là bạn còn được nhận lãi trên cả tiền lãi.",
+   "en": "Compound interest means you earn interest on your interest too.",
+   "ipa": "/ˈkɑmpaʊnd ˈɪntəˌrɛst minz ju ərn ˈɪntəˌrɛst ɔn jʊr ˈɪntəˌrɛst tu/",
+   "am": "/audio/C1000/C1000_04-3-06.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Bắt đầu tiết kiệm sớm cho đồng tiền nhiều thời gian hơn để sinh sôi.",
+   "en": "Starting to save early gives your money more time to grow.",
+   "ipa": "/ˈstɑrtɪŋ tɪ seɪv ˈərli gɪvz jʊr ˈməni mɔr taɪm tɪ groʊ/",
+   "am": "/audio/C1000/C1000_04-3-07.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Mục tiêu tiết kiệm rõ ràng giúp dễ duy trì động lực hơn.",
+   "en": "Clear saving goals make it easier to stay motivated.",
+   "ipa": "/klɪr ˈseɪvɪŋ goʊlz meɪk ɪt ˈiziər tɪ steɪ ˈmoʊtəˌveɪtəd/",
+   "am": "/audio/C1000/C1000_04-3-08.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Giữ nhiều tiền mặt ở nhà là rủi ro.",
+   "en": "Keeping large amounts of cash at home is risky.",
+   "ipa": "/ˈkipɪŋ lɑrʤ əˈmaʊnts əv kæʃ æt hoʊm ɪz ˈrɪski/",
+   "am": "/audio/C1000/C1000_04-3-09.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Việc tiết kiệm cho tuổi nghỉ hưu nên bắt đầu từ rất lâu trước khi ngừng làm việc.",
+   "en": "Saving for retirement should begin long before you stop working.",
+   "ipa": "/ˈseɪvɪŋ fər rɪˈtaɪərmənt ʃʊd bɪˈgɪn lɔŋ ˌbiˈfɔr ju stɑp ˈwərkɪŋ/",
+   "am": "/audio/C1000/C1000_04-3-10.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Khoản vay phải được trả lại kèm theo lãi.",
+   "en": "A loan must be paid back with interest.",
+   "ipa": "/ə loʊn məst bi peɪd bæk wɪθ ˈɪntəˌrɛst/",
+   "am": "/audio/C1000/C1000_04-4-01.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Thẻ tín dụng thường tính lãi rất cao trên số dư chưa trả.",
+   "en": "Credit cards often charge very high interest on unpaid balances.",
+   "ipa": "/ˈkrɛdɪt kɑrdz ˈɔfən ʧɑrʤ ˈvɛri haɪ ˈɪntəˌrɛst ɔn ənˈpeɪd ˈbælənsɪz/",
+   "am": "/audio/C1000/C1000_04-4-02.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Trả đủ hoá đơn thẻ tín dụng mỗi tháng giúp tránh bị tính lãi.",
+   "en": "Paying the full credit card bill each month avoids interest.",
+   "ipa": "/peɪɪŋ ðə fʊl ˈkrɛdɪt kɑrd bɪl iʧ mənθ əˈvɔɪdz ˈɪntəˌrɛst/",
+   "am": "/audio/C1000/C1000_04-4-03.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Chỉ trả mức tối thiểu khiến bạn mắc nợ lâu hơn nhiều.",
+   "en": "Paying only the minimum keeps you in debt much longer.",
+   "ipa": "/peɪɪŋ ˈoʊnli ðə ˈmɪnəməm kips ju ɪn dɛt məʧ ˈlɔŋgər/",
+   "am": "/audio/C1000/C1000_04-4-04.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Thanh toán hoá đơn đúng hạn giúp xây dựng lịch sử tín dụng tốt.",
+   "en": "Paying bills on time helps build a good credit history.",
+   "ipa": "/peɪɪŋ bɪlz ɔn taɪm hɛlps bɪld ə gʊd ˈkrɛdɪt ˈhɪstəri/",
+   "am": "/audio/C1000/C1000_04-4-05.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Lịch sử tín dụng tốt giúp vay dễ hơn với lãi suất thấp hơn.",
+   "en": "A good credit history makes it easier to borrow at lower rates.",
+   "ipa": "/ə gʊd ˈkrɛdɪt ˈhɪstəri meɪks ɪt ˈiziər tɪ ˈbɑˌroʊ æt loʊər reɪts/",
+   "am": "/audio/C1000/C1000_04-4-06.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Vay tiền để mua những thứ không cần thiết thường là thiếu khôn ngoan.",
+   "en": "Borrowing to buy things you do not need is usually unwise.",
+   "ipa": "/ˈbɑroʊɪŋ tɪ baɪ θɪŋz ju du nɑt nid ɪz ˈjuʒəwəli ənˈwaɪz/",
+   "am": "/audio/C1000/C1000_04-4-07.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Trả trước khoản nợ có lãi suất cao nhất giúp tiết kiệm tiền.",
+   "en": "Paying off the debt with the highest interest first saves money.",
+   "ipa": "/peɪɪŋ ɔf ðə dɛt wɪθ ðə haɪəst ˈɪntəˌrɛst fərst seɪvz ˈməni/",
+   "am": "/audio/C1000/C1000_04-4-08.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Những khoản vay trông quá dễ dàng thường có chi phí ẩn.",
+   "en": "Loans that seem too easy to get often have hidden costs.",
+   "ipa": "/loʊnz ðət sim tu ˈizi tɪ gɪt ˈɔfən hæv ˈhɪdən kɔsts/",
+   "am": "/audio/C1000/C1000_04-4-09.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Đọc kỹ mọi hợp đồng vay trước khi ký là việc khôn ngoan.",
+   "en": "It is wise to read every loan contract carefully before signing.",
+   "ipa": "/ɪt ɪz waɪz tɪ rɛd ˈɛvəri loʊn ˈkɑnˌtrækt ˈkɛrfəli ˌbiˈfɔr ˈsaɪnɪŋ/",
+   "am": "/audio/C1000/C1000_04-4-10.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Đầu tư nghĩa là dùng tiền để cố gắng kiếm thêm tiền.",
+   "en": "Investing means using money to try to earn more money.",
+   "ipa": "/ˌɪnˈvɛstɪŋ minz ˈjuzɪŋ ˈməni tɪ traɪ tɪ ərn mɔr ˈməni/",
+   "am": "/audio/C1000/C1000_04-5-01.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Lợi nhuận tiềm năng càng cao thường đi kèm rủi ro càng cao.",
+   "en": "Higher possible returns usually come with higher risk.",
+   "ipa": "/haɪər ˈpɑsəbəl rɪˈtərnz ˈjuʒəwəli kəm wɪθ haɪər rɪsk/",
+   "am": "/audio/C1000/C1000_04-5-02.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Cổ phiếu là một phần sở hữu nhỏ trong một công ty.",
+   "en": "A share is a small part of ownership in a company.",
+   "ipa": "/ə ʃɛr ɪz ə smɔl pɑrt əv ˈoʊnərˌʃɪp ɪn ə ˈkəmpəˌni/",
+   "am": "/audio/C1000/C1000_04-5-03.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Trái phiếu là khoản vay mà nhà đầu tư cho chính phủ hoặc công ty vay.",
+   "en": "A bond is a loan that an investor gives to a government or company.",
+   "ipa": "/ə bɑnd ɪz ə loʊn ðət ən ˌɪnˈvɛstər gɪvz tɪ ə ˈgəvərnmənt ər ˈkəmpəˌni/",
+   "am": "/audio/C1000/C1000_04-5-04.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Đa dạng hoá nghĩa là phân bổ tiền vào nhiều khoản đầu tư khác nhau để giảm rủi ro.",
+   "en": "Diversification means spreading money across different investments to lower risk.",
+   "ipa": "/dɪˌvərsəfəˈkeɪʃən minz ˈsprɛdɪŋ ˈməni əˈkrɔs ˈdɪfərənt ˌɪnˈvɛstmənts tɪ loʊər rɪsk/",
+   "am": "/audio/C1000/C1000_04-5-05.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Đầu tư dài hạn thường hiệu quả hơn cố đoán thời điểm thị trường.",
+   "en": "Investing for the long term usually beats trying to time the market.",
+   "ipa": "/ˌɪnˈvɛstɪŋ fər ðə lɔŋ tərm ˈjuʒəwəli bits traɪɪŋ tɪ taɪm ðə ˈmɑrkɪt/",
+   "am": "/audio/C1000/C1000_04-5-06.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Lời hứa lợi nhuận cao mà không có rủi ro là dấu hiệu lừa đảo.",
+   "en": "Promises of high returns with no risk are a sign of fraud.",
+   "ipa": "/ˈprɑməsəz əv haɪ rɪˈtərnz wɪθ noʊ rɪsk ər ə saɪn əv frɔd/",
+   "am": "/audio/C1000/C1000_04-5-07.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Bảo hiểm bảo vệ con người khỏi những tổn thất tài chính lớn, bất ngờ.",
+   "en": "Insurance protects people from large, unexpected financial losses.",
+   "ipa": "/ˌɪnˈʃʊrəns prəˈtɛkts ˈpipəl frəm lɑrʤ, ˌənɪkˈspɛktɪd ˌfaɪˈnænʃəl ˈlɔsɪz/",
+   "am": "/audio/C1000/C1000_04-5-08.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Ngân hàng không bao giờ yêu cầu khách hàng cung cấp mật khẩu qua điện thoại hay tin nhắn.",
+   "en": "Banks never ask customers to share their passwords by phone or message.",
+   "ipa": "/bæŋks ˈnɛvər æsk ˈkəstəmərz tɪ ʃɛr ðɛr ˈpæsˌwərdz baɪ foʊn ər ˈmɛsɪʤ/",
+   "am": "/audio/C1000/C1000_04-5-09.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Hiểu biết về tiền bạc từ sớm giúp con người lựa chọn khôn ngoan hơn suốt đời.",
+   "en": "Learning about money early helps people make wiser choices throughout life.",
+   "ipa": "/ˈlərnɪŋ əˈbaʊt ˈməni ˈərli hɛlps ˈpipəl meɪk ˈwaɪzər ˈʧɔɪsɪz θruaʊt laɪf/",
+   "am": "/audio/C1000/C1000_04-5-10.mp3",
+   "bang": 5
+  }
+ ]
+}

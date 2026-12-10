@@ -4,6 +4,8 @@
 // mỗi dòng luyện MỘT lần, thứ tự + chiều (nghe Hỏi → nói Đáp, hoặc nghe Đáp → nói Hỏi) trộn ngẫu nhiên cho đỡ ngán.
 // Dữ liệu: public/ren-luyen/index.json + public/ren-luyen/<bộ>/<bảng>.json { id, ten, svg, dong: [{ h, d, svg? }] } — hiện A1 là MẪU.
 // Giao diện dùng lại lớp kt-* / nh-* và AnswerBox (Nói / Gõ) của bài học → cùng một kiểu CSS.
+// #1241 (anh 10/12): bộ "1000 câu" (20 bài × 5 bảng × 10 câu, bảng: STT · Việt · Anh · IPA) kieu "vi-en": nghe câu TIẾNG VIỆT (mp3 anh thu, /audio/C1000/…) → nói câu TIẾNG ANH; học thuộc nên
+//   mặc định THEO THỨ TỰ, nút "Trộn câu" (nhớ theo máy) để kiểm thuộc thật. Trang /ren-luyen hiện 20 ô (mỗi bài một ô); bấm ô → phòng luyện /ren-luyen/c1000/<bài>: 50 câu, 5 bảng (STT · Việt · Anh · IPA), luyện chung cả 50 câu.
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useNavigate } from "@/lib/router";
 import { Mic, Monitor, Volume2, Eye, RotateCcw, ArrowRight, Check, X } from "lucide-react";
@@ -37,6 +39,55 @@ const tron = (a) => {
     [x[i], x[j]] = [x[j], x[i]];
   }
   return x;
+};
+// #1241 phát câu tiếng Việt: mp3 của anh; thiếu tệp → giọng trình duyệt vi-VN (nếu máy có)
+let amVi = null;
+function dungVi() {
+  try {
+    amVi?.pause();
+  } catch {
+    /* bỏ qua */
+  }
+  amVi = null;
+  try {
+    window.speechSynthesis?.cancel();
+  } catch {
+    /* bỏ qua */
+  }
+}
+function docVi(text) {
+  return new Promise((ok) => {
+    const s = window.speechSynthesis;
+    if (!s || !text) return ok();
+    s.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = "vi-VN";
+    const g = s.getVoices().find((v) => v.lang && v.lang.toLowerCase().startsWith("vi"));
+    if (g) u.voice = g;
+    u.onend = () => ok();
+    u.onerror = () => ok();
+    s.speak(u);
+  });
+}
+function phatVi(v) {
+  stopAudio();
+  dungVi();
+  if (!v?.am) return docVi(v?.vi);
+  return new Promise((ok) => {
+    const a = new Audio(v.am);
+    amVi = a;
+    a.onended = () => ok();
+    a.onerror = () => docVi(v.vi).then(ok);
+    a.play().catch(() => docVi(v.vi).then(ok));
+  });
+}
+const TRON_K = "hkt.ren.tron";
+const docTron = () => {
+  try {
+    return localStorage.getItem(TRON_K) === "1";
+  } catch {
+    return false;
+  }
 };
 async function tai(url) {
   const r = await fetch(url, { cache: "no-cache" });
@@ -122,10 +173,29 @@ export function RenLuyenBai({ bo, id }) {
   const navigate = useNavigate();
   useEffect(() => {
     tai(`/ren-luyen/${bo}/${id}.json`).then(setBang).catch((e) => setErr(e.message));
-    return () => stopAudio();
+    return () => {
+      stopAudio();
+      dungVi();
+    };
   }, [bo, id]);
+  const laVi = bang?.kieu === "vi-en"; // #1241 nghe Việt → nói Anh
+  const coBang = laVi && Array.isArray(bang?.bang); // #1241 tệp BÀI = phòng luyện 50 câu (5 bảng × 10): luyện ngay cả 50 câu, 5 bảng luôn hiện đủ bên dưới
+  // anh 10/12: luôn thực hành chung cả 50 câu; 5 bảng luôn hiện đủ bên dưới, không tô dòng đang hỏi (tự tìm), không che chữ
+  const maKq = id;
+  const [tronCau, setTronCau] = useState(false);
+  useEffect(() => setTronCau(docTron()), []);
   // mỗi dòng MỘT việc: chiều ngẫu nhiên (nghe Hỏi → nói Đáp, hoặc nghe Đáp → nói Hỏi), thứ tự trộn
-  const viec = useMemo(() => (bang ? tron(bang.dong.filter((d) => String(d.h || "").trim().length > 2 && String(d.d || "").trim().length > 2).map((d, i) => ({ i, ...d, nguoc: Math.random() < 0.5 }))) : []), [bang, vong]);
+  const viec = useMemo(() => {
+    if (!bang) return [];
+    if (bang.kieu === "vi-en") {
+      // #1241 mỗi câu: h = tiếng Việt (nghe), d = tiếng Anh (nói); theo thứ tự trừ khi bật Trộn
+      const ds = bang.dong
+        .filter((d) => String(d.vi || "").trim() && String(d.en || "").trim())
+        .map((d, i) => ({ i, h: d.vi, d: d.en, vi: d.vi, ipa: d.ipa, am: d.am, nguoc: false }));
+      return tronCau ? tron(ds) : ds;
+    }
+    return tron(bang.dong.filter((d) => String(d.h || "").trim().length > 2 && String(d.d || "").trim().length > 2).map((d, i) => ({ i, ...d, nguoc: Math.random() < 0.5 })));
+  }, [bang, vong, tronCau]);
   const [n, setN] = useState(0);
   const [kq, setKq] = useState([]); // { dung, noi, sim, xemChu }
   const [xemChu, setXemChu] = useState(false);
@@ -134,10 +204,11 @@ export function RenLuyenBai({ bo, id }) {
     setN(0);
     setKq([]);
   }, [viec]);
-  const v = viec[n];
-  const xong = bang && n >= viec.length;
+  const dangLuyen = true;
+  const v = dangLuyen ? viec[n] : undefined;
+  const xong = bang && dangLuyen && n >= viec.length;
   const nghe = useRef(null);
-  nghe.current = () => v && playText(v.nguoc ? v.d : v.h).then(() => setDaNghe(true));
+  nghe.current = () => v && (laVi ? phatVi(v) : playText(v.nguoc ? v.d : v.h)).then(() => setDaNghe(true));
   // vào câu mới → đọc luôn (bấm vào bảng là luyện luôn)
   useEffect(() => {
     setXemChu(false);
@@ -156,7 +227,7 @@ export function RenLuyenBai({ bo, id }) {
     const moi = [...kq];
     moi[n] = { dung, noi: alts[0], sim: tot.sim, xemChu };
     setKq(moi);
-    if (n + 1 >= viec.length) ghiKq(bo, id, { dung: moi.filter((x) => x?.dung).length, tong: viec.length, luc: Date.now() });
+    if (n + 1 >= viec.length) ghiKq(bo, maKq, { dung: moi.filter((x) => x?.dung).length, tong: viec.length, luc: Date.now() });
   };
   useEffect(() => {
     const k = (e) => {
@@ -168,25 +239,59 @@ export function RenLuyenBai({ bo, id }) {
     return () => window.removeEventListener("keydown", k);
   }, [kq, n]);
 
+  const nutTron = (
+    <button
+      type="button"
+      className="kt-btn"
+      aria-pressed={tronCau}
+      title="Bật: câu ra ngẫu nhiên để kiểm thuộc thật. Tắt: theo thứ tự."
+      onClick={() => {
+        const m = !tronCau;
+        try {
+          localStorage.setItem(TRON_K, m ? "1" : "0");
+        } catch {
+          /* bỏ qua */
+        }
+        setTronCau(m);
+      }}
+    >
+      <RotateCcw size={16} aria-hidden="true" /> {tronCau ? "Đang trộn câu" : "Theo thứ tự"}
+    </button>
+  );
+  const kqBai = coBang ? docKq(bo, id) : null;
+
   return (
     <KtShell active="ren">
       <p className="kt-muted rl-duong">
-        <Link to="/ren-luyen">Rèn luyện</Link> › {bang?.ten || id}
+        <Link to="/ren-luyen">Rèn luyện</Link> › {laVi && bang?.boTen && !coBang ? <><Link to={`/ren-luyen/${bo}`}>{bang.boTen}</Link> › </> : null}
+        {bang?.ten || id}
       </p>
       {!mt && <BaoDienThoai />}
       {err && <p className="nh-err">{err}</p>}
+      {coBang && (
+        <div className="rl-chon">
+          <h1 className="kt-h1">{bang.ten}</h1>
+          <p className="kt-muted">
+            {bang.dong.length} câu · {bang.bang.length} bảng × 10 câu{kqBai ? ` · tốt nhất ${kqBai.tot}/${kqBai.tong || bang.dong.length}` : ""}
+          </p>
+        </div>
+      )}
       {bang && !xong && v && (
         <div className="rl-khung">
           <div className="rl-tren">
             <span>
-              Dòng <b>{n + 1}</b>/{viec.length}
+              {laVi ? "Câu" : "Dòng"} <b>{n + 1}</b>/{viec.length}
             </span>
             <span className="rl-diem">✓ {kq.filter((x) => x?.dung).length}</span>
             <NutCham className="kt-dicon kt-cham" />
           </div>
-          <div className="rl-hinh-lon">{v.svg || bang.svg ? <img src={v.svg || bang.svg} alt="" /> : null}</div>
+          {!laVi && <div className="rl-hinh-lon">{v.svg || bang.svg ? <img src={v.svg || bang.svg} alt="" /> : null}</div>}
           <p className="rl-yeucau">
-            {v.nguoc ? (
+            {laVi ? (
+              <>
+                🎧 Nghe <b>tiếng Việt</b> → 🎤 nói <b>tiếng Anh</b>
+              </>
+            ) : v.nguoc ? (
               <>
                 🎧 Nghe <b>câu trả lời</b> → 🎤 nói lại <b>câu hỏi</b>
               </>
@@ -202,13 +307,14 @@ export function RenLuyenBai({ bo, id }) {
             </button>
             {!kq[n] && (
               <button type="button" className="kt-btn" onClick={() => setXemChu((x) => !x)} aria-pressed={xemChu}>
-                <Eye size={16} aria-hidden="true" /> {xemChu ? "Ẩn chữ" : "Xem chữ vế đã nghe"}
+                <Eye size={16} aria-hidden="true" /> {xemChu ? "Ẩn chữ" : laVi ? "Xem chữ tiếng Việt" : "Xem chữ vế đã nghe"}
               </button>
             )}
+            {laVi && nutTron}
           </div>
           {(xemChu || kq[n]) && <p className="rl-nghe">“{v.nguoc ? v.d : v.h}”</p>}
           {!kq[n] ? (
-            <AnswerBox onSubmit={tra} placeholder={v.nguoc ? "Gõ câu hỏi…" : "Gõ câu trả lời…"} hint={daNghe ? "Bấm Nói rồi nói, xong bấm Gửi." : "Đang đọc…"} compact />
+            <AnswerBox onSubmit={tra} placeholder={laVi ? "Gõ câu tiếng Anh…" : v.nguoc ? "Gõ câu hỏi…" : "Gõ câu trả lời…"} hint={daNghe ? "Bấm Nói rồi nói, xong bấm Gửi." : "Đang đọc…"} compact />
           ) : (
             <div className={`rl-kq ${kq[n].dung ? "is-dung" : "is-sai"}`}>
               <p>
@@ -219,13 +325,13 @@ export function RenLuyenBai({ bo, id }) {
                 Bạn nói: <i>{kq[n].noi || "—"}</i>
               </p>
               <p>
-                Đáp đúng: <b>{v.nguoc ? v.h : v.d}</b>{" "}
+                Đáp đúng: <b>{v.nguoc ? v.h : v.d}</b> {v.ipa ? <span className="rl-ipa">{v.ipa}</span> : null}{" "}
                 <button type="button" className="kt-linkbtn" onClick={() => playText(v.nguoc ? v.h : v.d)}>
                   🔊 nghe
                 </button>
               </p>
               <button type="button" className="kt-btn kt-btn--pri" onClick={() => setN((x) => x + 1)} autoFocus>
-                {n + 1 < viec.length ? "Dòng tiếp" : "Xem kết quả"} <ArrowRight size={16} aria-hidden="true" /> <small>(Enter)</small>
+                {n + 1 < viec.length ? (laVi ? "Câu tiếp" : "Dòng tiếp") : "Xem kết quả"} <ArrowRight size={16} aria-hidden="true" /> <small>(Enter)</small>
               </button>
             </div>
           )}
@@ -234,14 +340,14 @@ export function RenLuyenBai({ bo, id }) {
       {xong && (
         <div className="nh-card rl-ketqua">
           <h2>
-            Xong bảng “{bang.ten}”: {kq.filter((x) => x?.dung).length}/{viec.length} dòng đúng
+            Xong {coBang ? "" : laVi ? "" : "bảng"} “{bang.ten}”: {kq.filter((x) => x?.dung).length}/{viec.length} {laVi ? "câu" : "dòng"} đúng
           </h2>
           {kq.some((x) => !x?.dung) && (
             <ul className="rl-sai">
               {viec.map((x, i) =>
                 kq[i]?.dung ? null : (
                   <li key={i}>
-                    <b>{x.h}</b> → {x.d}
+                    {laVi ? x.vi : <b>{x.h}</b>} → {laVi ? <b>{x.d}</b> : x.d}
                   </li>
                 )
               )}
@@ -249,12 +355,107 @@ export function RenLuyenBai({ bo, id }) {
           )}
           <div className="nh-row">
             <button type="button" className="kt-btn kt-btn--pri" onClick={() => setVong((x) => x + 1)}>
-              <RotateCcw size={16} aria-hidden="true" /> Luyện lại (trộn mới)
+              <RotateCcw size={16} aria-hidden="true" /> {laVi && !tronCau ? "Luyện lại" : "Luyện lại (trộn mới)"}
             </button>
-            <button type="button" className="kt-btn" onClick={() => navigate("/ren-luyen")}>
-              Chọn bảng khác
+            <button type="button" className="kt-btn" onClick={() => navigate(laVi && !coBang ? `/ren-luyen/${bo}` : "/ren-luyen")}>
+              {laVi ? "Chọn bài khác" : "Chọn bảng khác"}
             </button>
           </div>
+        </div>
+      )}
+      {coBang && (
+        <div className="rl-bang-xem">
+          {bang.bang.map((b) => (
+            <section key={b.so} className="kt-card rl-bang">
+              <h2 className="rl-bang-ten">
+                Bảng {b.so} · {b.ten}
+              </h2>
+              <div className="rl-bang-cuon">
+                <table className="rl-bang-tb">
+                  <thead>
+                    <tr>
+                      <th>STT</th>
+                      <th>Câu tiếng Việt</th>
+                      <th>Câu tiếng Anh</th>
+                      <th>IPA</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {bang.dong
+                      .filter((d) => d.bang === b.so)
+                      .map((d, i) => (
+                        <tr key={i}>
+                          <td className="rl-stt">{i + 1}</td>
+                          <td>{d.vi}</td>
+                          <td>
+                            <b>{d.en}</b>
+                          </td>
+                          <td className="rl-ipa">{d.ipa}</td>
+                        </tr>
+                      ))}
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          ))}
+        </div>
+      )}
+    </KtShell>
+  );
+}
+
+// ---------- #1241 Trang một bộ: 20 bài, mỗi bài 5 bảng (vd /ren-luyen/c1000) ----------
+export function RenLuyenBo({ bo }) {
+  const [ds, setDs] = useState(null);
+  const [err, setErr] = useState("");
+  const mt = useMayTinh();
+  useEffect(() => {
+    tai(`/ren-luyen/${bo}/index.json`).then(setDs).catch((e) => setErr(e.message));
+  }, [bo]);
+  return (
+    <KtShell active="ren">
+      <p className="kt-muted rl-duong">
+        <Link to="/ren-luyen">Rèn luyện</Link> › {ds?.ten || bo}
+      </p>
+      <h1 className="kt-h1">{ds?.ten || "Rèn luyện"}</h1>
+      {ds?.moTa && <p className="kt-lead">{ds.moTa}</p>}
+      {!mt && <BaoDienThoai />}
+      {err && <p className="nh-err">{err}</p>}
+      {!ds && !err && <p className="kt-muted">Đang tải…</p>}
+      {ds && (
+        <div className="rl-bai-luoi">
+          {ds.bai.map((b) => (
+            <section key={b.so} className="kt-card rl-bai-lon">
+              <h2>
+                <Link to={`/ren-luyen/${bo}/${b.id}`}>
+                  <span className="rl-bai-so">Bài {b.so}</span> {b.ten}
+                </Link>
+                {b.tenEn && <small className="kt-muted"> · {b.tenEn}</small>}
+              </h2>
+              {(() => {
+                const kb = docKq(bo, b.id);
+                return kb ? <p className="kt-muted rl-bai-kq">Cả bài tốt nhất {kb.tot}/{kb.tong || 50}</p> : null;
+              })()}
+              <ol className="rl-bai-nho">
+                {b.bang.map((x) => {
+                  const kq = docKq(bo, x.id);
+                  return (
+                    <li key={x.id}>
+                      <Link to={`/ren-luyen/${bo}/${x.id}`}>
+                        Bảng {x.so} · {x.ten}
+                      </Link>
+                      {kq ? (
+                        <small className={kq.tot >= (kq.tong || 10) ? "rl-ok" : "kt-muted"}>
+                          {" "}
+                          · tốt nhất {kq.tot}/{kq.tong || 10}
+                        </small>
+                      ) : null}
+                    </li>
+                  );
+                })}
+              </ol>
+            </section>
+          ))}
         </div>
       )}
     </KtShell>

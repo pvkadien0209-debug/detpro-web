@@ -1,0 +1,69 @@
+{
+ "id": "02-1",
+ "ten": "Bài 2 · Bảng 1 · Các nhóm chất dinh dưỡng",
+ "tenEn": "The Main Nutrients",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "dong": [
+  {
+   "vi": "Chất bột đường là nguồn năng lượng chính của cơ thể.",
+   "en": "Carbohydrates are the body's main source of energy.",
+   "ipa": "/ˌkɑrboʊˈhaɪdreɪts ər ðə ˈbɑdiz meɪn sɔrs əv ˈɛnərʤi/",
+   "am": "/audio/C1000/C1000_02-1-01.mp3"
+  },
+  {
+   "vi": "Chất đạm giúp cơ thể xây dựng và phục hồi cơ bắp.",
+   "en": "Protein helps the body build and repair muscles.",
+   "ipa": "/ˈproʊˌtin hɛlps ðə ˈbɑdi bɪld ənd rɪˈpɛr ˈməsəlz/",
+   "am": "/audio/C1000/C1000_02-1-02.mp3"
+  },
+  {
+   "vi": "Chất béo dự trữ năng lượng và giúp cơ thể hấp thụ một số vitamin.",
+   "en": "Fat stores energy and helps the body absorb some vitamins.",
+   "ipa": "/fæt stɔrz ˈɛnərʤi ənd hɛlps ðə ˈbɑdi əbˈzɔrb səm ˈvaɪtəmənz/",
+   "am": "/audio/C1000/C1000_02-1-03.mp3"
+  },
+  {
+   "vi": "Một gam chất béo chứa năng lượng gấp hơn hai lần chất đạm.",
+   "en": "A gram of fat contains more than twice the energy of protein.",
+   "ipa": "/ə græm əv fæt kənˈteɪnz mɔr ðən twaɪs ðə ˈɛnərʤi əv ˈproʊˌtin/",
+   "am": "/audio/C1000/C1000_02-1-04.mp3"
+  },
+  {
+   "vi": "Vitamin và khoáng chất chỉ cần với lượng nhỏ.",
+   "en": "Vitamins and minerals are needed only in small amounts.",
+   "ipa": "/ˈvaɪtəmənz ənd ˈmɪnərəlz ər ˈnidɪd ˈoʊnli ɪn smɔl əˈmaʊnts/",
+   "am": "/audio/C1000/C1000_02-1-05.mp3"
+  },
+  {
+   "vi": "Chất xơ giúp hệ tiêu hóa hoạt động trơn tru.",
+   "en": "Fiber helps the digestive system work smoothly.",
+   "ipa": "/ˈfaɪbər hɛlps ðə daɪˈʤɛstɪv ˈsɪstəm wərk ˈsmuðli/",
+   "am": "/audio/C1000/C1000_02-1-06.mp3"
+  },
+  {
+   "vi": "Nước cần thiết cho hầu hết mọi quá trình trong cơ thể.",
+   "en": "Water is essential for almost every process in the body.",
+   "ipa": "/ˈwɔtər ɪz ɛˈsɛnʃəl fər ˈɔlˌmoʊst ˈɛvəri ˈprɔˌsɛs ɪn ðə ˈbɑdi/",
+   "am": "/audio/C1000/C1000_02-1-07.mp3"
+  },
+  {
+   "vi": "Sắt giúp hồng cầu vận chuyển oxy đi khắp cơ thể.",
+   "en": "Iron helps red blood cells carry oxygen around the body.",
+   "ipa": "/aɪərn hɛlps rɛd bləd sɛlz ˈkɛri ˈɑksɪʤən əraʊnd ðə ˈbɑdi/",
+   "am": "/audio/C1000/C1000_02-1-08.mp3"
+  },
+  {
+   "vi": "Cơ thể cần i-ốt để tuyến giáp hoạt động bình thường.",
+   "en": "The body needs iodine for the thyroid gland to work properly.",
+   "ipa": "/ðə ˈbɑdi nidz ˈaɪəˌdaɪn fər ðə ˈθaɪrɔɪd glænd tɪ wərk ˈprɑpərli/",
+   "am": "/audio/C1000/C1000_02-1-09.mp3"
+  },
+  {
+   "vi": "Cơ thể tạo ra vitamin D khi da tiếp xúc với ánh nắng.",
+   "en": "The body makes vitamin D when skin is exposed to sunlight.",
+   "ipa": "/ðə ˈbɑdi meɪks ˈvaɪtəmən di wɪn skɪn ɪz ɪkˈspoʊzd tɪ ˈsənˌlaɪt/",
+   "am": "/audio/C1000/C1000_02-1-10.mp3"
+  }
+ ]
+}

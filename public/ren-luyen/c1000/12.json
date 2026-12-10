@@ -1,0 +1,386 @@
+{
+ "id": "12",
+ "ten": "Bài 12 · Động vật & thực vật",
+ "tenEn": "Animals and Plants",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "bang": [
+  {
+   "id": "12-1",
+   "so": 1,
+   "ten": "Động vật có vú"
+  },
+  {
+   "id": "12-2",
+   "so": 2,
+   "ten": "Chim, bò sát và cá"
+  },
+  {
+   "id": "12-3",
+   "so": 3,
+   "ten": "Côn trùng và sinh vật nhỏ"
+  },
+  {
+   "id": "12-4",
+   "so": 4,
+   "ten": "Thế giới thực vật"
+  },
+  {
+   "id": "12-5",
+   "so": 5,
+   "ten": "Hệ sinh thái và bảo tồn"
+  }
+ ],
+ "dong": [
+  {
+   "vi": "Động vật có vú là loài máu nóng và nuôi con bằng sữa.",
+   "en": "Mammals are warm-blooded and feed their babies with milk.",
+   "ipa": "/ˈmæməlz ər wɔrmˈblədɪd ənd fid ðɛr ˈbeɪbiz wɪθ mɪlk/",
+   "am": "/audio/C1000/C1000_12-1-01.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Cá voi xanh là loài động vật lớn nhất từng sống trên Trái Đất.",
+   "en": "The blue whale is the largest animal that has ever lived on Earth.",
+   "ipa": "/ðə blu weɪl ɪz ðə ˈlɑrʤəst ˈænəməl ðət həz ˈɛvər lɪvd ɔn ərθ/",
+   "am": "/audio/C1000/C1000_12-1-02.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Cá voi và cá heo là động vật có vú nên chúng phải thở bằng không khí.",
+   "en": "Whales and dolphins are mammals, so they must breathe air.",
+   "ipa": "/weɪlz ənd ˈdɑlfənz ər ˈmæməlz, soʊ ðeɪ məst brið ɛr/",
+   "am": "/audio/C1000/C1000_12-1-03.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Báo săn là loài động vật trên cạn nhanh nhất thế giới.",
+   "en": "The cheetah is the fastest land animal in the world.",
+   "ipa": "/ðə ˈʧitə ɪz ðə ˈfæstəst lænd ˈænəməl ɪn ðə wərld/",
+   "am": "/audio/C1000/C1000_12-1-04.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Dơi là loài động vật có vú duy nhất thực sự biết bay.",
+   "en": "Bats are the only mammals that can truly fly.",
+   "ipa": "/bæts ər ðə ˈoʊnli ˈmæməlz ðət kən ˈtruli flaɪ/",
+   "am": "/audio/C1000/C1000_12-1-05.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Voi là loài động vật trên cạn lớn nhất trên Trái Đất.",
+   "en": "Elephants are the largest land animals on Earth.",
+   "ipa": "/ˈɛləfənts ər ðə ˈlɑrʤəst lænd ˈænəməlz ɔn ərθ/",
+   "am": "/audio/C1000/C1000_12-1-06.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Voi dùng vòi để thở, ngửi, uống nước và cầm nắm đồ vật.",
+   "en": "An elephant uses its trunk to breathe, smell, drink, and grab things.",
+   "ipa": "/ən ˈɛləfənt ˈjuzɪz ɪts trəŋk tɪ brið, smɛl, drɪŋk, ənd græb θɪŋz/",
+   "am": "/audio/C1000/C1000_12-1-07.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Hươu cao cổ là loài động vật cao nhất thế giới.",
+   "en": "Giraffes are the tallest animals in the world.",
+   "ipa": "/ʤəræfs ər ðə ˈtɔlɪst ˈænəməlz ɪn ðə wərld/",
+   "am": "/audio/C1000/C1000_12-1-08.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Một số loài dơi và cá heo định vị vật thể bằng tiếng vang.",
+   "en": "Some bats and dolphins find objects by using echoes.",
+   "ipa": "/səm bæts ənd ˈdɑlfənz faɪnd ˈɑbʤɛkts baɪ ˈjuzɪŋ ˈɛkoʊz/",
+   "am": "/audio/C1000/C1000_12-1-09.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Nhiều loài động vật có vú có lông mao để giữ ấm cơ thể.",
+   "en": "Many mammals have hair or fur to keep their bodies warm.",
+   "ipa": "/ˈmɛni ˈmæməlz hæv hɛr ər fər tɪ kip ðɛr ˈbɑdiz wɔrm/",
+   "am": "/audio/C1000/C1000_12-1-10.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Mọi loài chim đều có lông vũ và đẻ trứng.",
+   "en": "All birds have feathers, and they lay eggs.",
+   "ipa": "/ɔl bərdz hæv ˈfɛðərz, ənd ðeɪ leɪ ɛgz/",
+   "am": "/audio/C1000/C1000_12-2-01.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Chim cánh cụt và đà điểu là chim nhưng chúng không biết bay.",
+   "en": "Penguins and ostriches are birds, but they cannot fly.",
+   "ipa": "/ˈpɛŋgwənz ənd ˈɑstrɪʧɪz ər bərdz, bət ðeɪ ˈkænɑt flaɪ/",
+   "am": "/audio/C1000/C1000_12-2-02.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Đà điểu đẻ trứng lớn nhất trong các loài chim còn sống.",
+   "en": "The ostrich lays the largest eggs of any living bird.",
+   "ipa": "/ðə ˈɔstrɪʧ leɪz ðə ˈlɑrʤəst ɛgz əv ˈɛni ˈlɪvɪŋ bərd/",
+   "am": "/audio/C1000/C1000_12-2-03.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Nhiều loài chim bay hàng nghìn ki-lô-mét mỗi năm đến những nơi ấm hơn.",
+   "en": "Many birds fly thousands of kilometers each year to warmer places.",
+   "ipa": "/ˈmɛni bərdz flaɪ ˈθaʊzənz əv ˈkɪləˌmitərz iʧ jɪr tɪ ˈwɔrmər ˈpleɪsɪz/",
+   "am": "/audio/C1000/C1000_12-2-04.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Chim ruồi có thể bay đứng yên một chỗ và thậm chí bay lùi.",
+   "en": "Hummingbirds can hover in one place and even fly backward.",
+   "ipa": "/ˈhəmɪŋˌbərdz kən ˈhəvər ɪn wən pleɪs ənd ˈivɪn flaɪ ˈbækwərd/",
+   "am": "/audio/C1000/C1000_12-2-05.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Bò sát là loài máu lạnh nên chúng sưởi ấm dưới ánh nắng.",
+   "en": "Reptiles are cold-blooded, so they warm themselves in the sun.",
+   "ipa": "/ˈrɛptaɪlz ər koʊldˈblədɪd, soʊ ðeɪ wɔrm ðɛmˈsɛlvz ɪn ðə sən/",
+   "am": "/audio/C1000/C1000_12-2-06.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Rắn ngửi không khí bằng cách thè lưỡi ra vào.",
+   "en": "Snakes smell the air by flicking their tongues.",
+   "ipa": "/sneɪks smɛl ðə ɛr baɪ ˈflɪkɪŋ ðɛr təŋz/",
+   "am": "/audio/C1000/C1000_12-2-07.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Rùa biển cái thường quay về bãi biển nơi chúng nở ra để đẻ trứng.",
+   "en": "Female sea turtles often return to the beach where they hatched to lay eggs.",
+   "ipa": "/ˈfiˌmeɪl si ˈtərtəlz ˈɔfən rɪˈtərn tɪ ðə biʧ wɛr ðeɪ hæʧt tɪ leɪ ɛgz/",
+   "am": "/audio/C1000/C1000_12-2-08.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Cá thở bằng cách lấy ô-xy từ nước qua mang.",
+   "en": "Fish breathe by taking oxygen from water through their gills.",
+   "ipa": "/fɪʃ brið baɪ ˈteɪkɪŋ ˈɑksɪʤən frəm ˈwɔtər θru ðɛr gɪlz/",
+   "am": "/audio/C1000/C1000_12-2-09.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Cá mập có bộ xương bằng sụn, không phải bằng xương.",
+   "en": "Sharks have skeletons made of cartilage, not bone.",
+   "ipa": "/ʃɑrks hæv ˈskɛlətənz meɪd əv ˈkɑrtəlɪʤ, nɑt boʊn/",
+   "am": "/audio/C1000/C1000_12-2-10.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Côn trùng có sáu chân và ba phần cơ thể chính.",
+   "en": "Insects have six legs and three main body parts.",
+   "ipa": "/ˈɪnˌsɛkts hæv sɪks lɛgz ənd θri meɪn ˈbɑdi pɑrts/",
+   "am": "/audio/C1000/C1000_12-3-01.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Nhện không phải côn trùng vì chúng có tám chân.",
+   "en": "Spiders are not insects because they have eight legs.",
+   "ipa": "/ˈspaɪdərz ər nɑt ˈɪnˌsɛkts bɪˈkəz ðeɪ hæv eɪt lɛgz/",
+   "am": "/audio/C1000/C1000_12-3-02.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Sâu bướm biến thành bướm bên trong một cái nhộng.",
+   "en": "A caterpillar changes into a butterfly inside a chrysalis.",
+   "ipa": "/ə ˈkætəˌpɪlər ˈʧeɪnʤɪz ˈɪntu ə ˈbətərˌflaɪ ˌɪnˈsaɪd ə ˈkrɪsəlɪs/",
+   "am": "/audio/C1000/C1000_12-3-03.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Ong giúp cây tạo hạt bằng cách mang phấn hoa giữa các bông hoa.",
+   "en": "Bees help plants make seeds by carrying pollen between flowers.",
+   "ipa": "/biz hɛlp plænts meɪk sidz baɪ ˈkɛriɪŋ ˈpɑlən bɪtˈwin flaʊərz/",
+   "am": "/audio/C1000/C1000_12-3-04.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Ong mật làm mật từ mật hoa mà chúng thu thập từ các bông hoa.",
+   "en": "Honeybees make honey from the nectar they collect from flowers.",
+   "ipa": "/ˈhəniˌbiz meɪk ˈhəni frəm ðə ˈnɛktər ðeɪ kəˈlɛkt frəm flaʊərz/",
+   "am": "/audio/C1000/C1000_12-3-05.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Kiến sống thành đàn lớn và làm việc cùng nhau như một tập thể.",
+   "en": "Ants live in large colonies and work together as a team.",
+   "ipa": "/ænts lɪv ɪn lɑrʤ ˈkɑləniz ənd wərk təˈgɛðər ɛz ə tim/",
+   "am": "/audio/C1000/C1000_12-3-06.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Một con kiến có thể mang vật nặng gấp nhiều lần cơ thể nó.",
+   "en": "An ant can carry objects many times heavier than itself.",
+   "ipa": "/ən ænt kən ˈkɛri ˈɑbʤɛkts ˈmɛni taɪmz ˈhɛviər ðən ˌɪtˈsɛlf/",
+   "am": "/audio/C1000/C1000_12-3-07.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Chỉ muỗi cái mới đốt vì chúng cần máu để tạo trứng.",
+   "en": "Only female mosquitoes bite, because they need blood to make eggs.",
+   "ipa": "/ˈoʊnli ˈfiˌmeɪl məˈskitoʊz baɪt, bɪˈkəz ðeɪ nid bləd tɪ meɪk ɛgz/",
+   "am": "/audio/C1000/C1000_12-3-08.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Giun đất làm đất tốt hơn bằng cách xới trộn và làm đất thoáng khí.",
+   "en": "Earthworms make soil healthier by mixing it and adding air.",
+   "ipa": "/ˈərθˌwərmz meɪk sɔɪl ˈhɛlθiər baɪ ˈmɪksɪŋ ɪt ənd ˈædɪŋ ɛr/",
+   "am": "/audio/C1000/C1000_12-3-09.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Đom đóm tự phát ra ánh sáng để thu hút bạn tình.",
+   "en": "Fireflies produce their own light to attract partners.",
+   "ipa": "/ˈfaɪərˌflaɪz ˈproʊdus ðɛr oʊn laɪt tɪ əˈtrækt ˈpɑrtnərz/",
+   "am": "/audio/C1000/C1000_12-3-10.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Một số loài cây, như cây bắt ruồi, bắt côn trùng để lấy thêm chất dinh dưỡng.",
+   "en": "Some plants, like the Venus flytrap, catch insects for extra nutrients.",
+   "ipa": "/səm plænts, laɪk ðə ˈvinəs ˈflaɪˌtræp, kæʧ ˈɪnˌsɛkts fər ˈɛkstrə ˈnutriənts/",
+   "am": "/audio/C1000/C1000_12-4-01.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Lá cây có màu xanh vì chứa một sắc tố gọi là diệp lục.",
+   "en": "Leaves are green because they contain a pigment called chlorophyll.",
+   "ipa": "/livz ər grin bɪˈkəz ðeɪ kənˈteɪn ə ˈpɪgmɛnt kɔld ˈklɔrəfɪl/",
+   "am": "/audio/C1000/C1000_12-4-02.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Thực vật hấp thụ khí các-bô-níc và thải ô-xy vào không khí.",
+   "en": "Plants take in carbon dioxide and release oxygen into the air.",
+   "ipa": "/plænts teɪk ɪn ˈkɑrbən daɪˈɑkˌsaɪd ənd riˈlis ˈɑksɪʤən ˈɪntu ðə ɛr/",
+   "am": "/audio/C1000/C1000_12-4-03.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Rễ giữ cây trong đất và hút nước.",
+   "en": "Roots hold a plant in the ground and absorb water.",
+   "ipa": "/ruts hoʊld ə plænt ɪn ðə graʊnd ənd əbˈzɔrb ˈwɔtər/",
+   "am": "/audio/C1000/C1000_12-4-04.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Hầu hết thực vật mọc lên từ hạt, và hạt cần nước và hơi ấm.",
+   "en": "Most plants grow from seeds that need water and warmth.",
+   "ipa": "/moʊst plænts groʊ frəm sidz ðət nid ˈwɔtər ənd wɔrmθ/",
+   "am": "/audio/C1000/C1000_12-4-05.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Nhiều loại quả có vị ngọt để động vật ăn chúng và phát tán hạt.",
+   "en": "Many fruits are sweet so animals will eat them and spread their seeds.",
+   "ipa": "/ˈmɛni fruts ər swit soʊ ˈænəməlz wɪl it ðɛm ənd sprɛd ðɛr sidz/",
+   "am": "/audio/C1000/C1000_12-4-06.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Cây uốn về phía ánh sáng để lá hứng được nhiều ánh nắng hơn.",
+   "en": "Plants bend toward light so their leaves can catch more sunlight.",
+   "ipa": "/plænts bɛnd təˈwɔrd laɪt soʊ ðɛr livz kən kæʧ mɔr ˈsənˌlaɪt/",
+   "am": "/audio/C1000/C1000_12-4-07.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Xương rồng trữ nước trong thân dày để sống sót ở sa mạc.",
+   "en": "Cactuses store water in their thick stems to survive in deserts.",
+   "ipa": "/ˈkæktəsɪz stɔr ˈwɔtər ɪn ðɛr θɪk stɛmz tɪ sərˈvaɪv ɪn ˈdɛzərts/",
+   "am": "/audio/C1000/C1000_12-4-08.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Nước di chuyển từ rễ lên lá qua những ống nhỏ li ti.",
+   "en": "Water moves up from the roots to the leaves through tiny tubes.",
+   "ipa": "/ˈwɔtər muvz əp frəm ðə ruts tɪ ðə livz θru ˈtaɪni tubz/",
+   "am": "/audio/C1000/C1000_12-4-09.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Một số loài cây có thể sống hàng nghìn năm.",
+   "en": "Some trees can live for thousands of years.",
+   "ipa": "/səm triz kən lɪv fər ˈθaʊzənz əv jɪrz/",
+   "am": "/audio/C1000/C1000_12-4-10.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Loài xâm lấn có thể gây hại cho hệ sinh thái bằng cách lấn át các loài bản địa.",
+   "en": "Invasive species can harm ecosystems by pushing out native plants and animals.",
+   "ipa": "/ˌɪnˈveɪsɪv ˈspiʃiz kən hɑrm ˈikoʊˌsɪstəmz baɪ ˈpʊʃɪŋ aʊt ˈneɪtɪv plænts ənd ˈænəməlz/",
+   "am": "/audio/C1000/C1000_12-5-01.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Động vật ăn tạp, như gấu và con người, ăn cả thực vật lẫn thịt.",
+   "en": "Omnivores, such as bears and humans, eat both plants and meat.",
+   "ipa": "/ˈɑmnəˌvɔrz, səʧ ɛz bɛrz ənd ˈjumənz, it boʊθ plænts ənd mit/",
+   "am": "/audio/C1000/C1000_12-5-02.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Những loài ăn các động vật khác được gọi là động vật ăn thịt.",
+   "en": "Animals that eat other animals are called carnivores.",
+   "ipa": "/ˈænəməlz ðət it ˈəðər ˈænəməlz ər kɔld ˈkɑrnəˌvɔrz/",
+   "am": "/audio/C1000/C1000_12-5-03.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Nấm và vi khuẩn phân hủy xác thực vật và động vật.",
+   "en": "Fungi and bacteria break down dead plants and animals.",
+   "ipa": "/ˈfənʤaɪ ənd bækˈtɪriə breɪk daʊn dɛd plænts ənd ˈænəməlz/",
+   "am": "/audio/C1000/C1000_12-5-04.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Rừng mưa nhiệt đới có nhiều loài thực vật và động vật hơn mọi môi trường sống trên cạn khác.",
+   "en": "Tropical rainforests have more plant and animal species than any other land habitat.",
+   "ipa": "/ˈtrɑpɪkəl ˈraɪnˌfɔrəsts hæv mɔr plænt ənd ˈænəməl ˈspiʃiz ðən ˈɛni ˈəðər lænd ˈhæbəˌtæt/",
+   "am": "/audio/C1000/C1000_12-5-05.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Rạn san hô được xây nên bởi những động vật nhỏ bé gọi là san hô.",
+   "en": "Coral reefs are built by tiny animals called corals.",
+   "ipa": "/ˈkɔrəl rifs ər bɪlt baɪ ˈtaɪni ˈænəməlz kɔld ˈkɔrəlz/",
+   "am": "/audio/C1000/C1000_12-5-06.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Ngụy trang giúp động vật trốn kẻ săn mồi bằng cách hòa lẫn vào môi trường xung quanh.",
+   "en": "Camouflage helps animals hide from predators by blending into their surroundings.",
+   "ipa": "/ˈkæməˌflɑʒ hɛlps ˈænəməlz haɪd frəm ˈprɛdətərz baɪ ˈblɛndɪŋ ˈɪntu ðɛr sərˈaʊndɪŋz/",
+   "am": "/audio/C1000/C1000_12-5-07.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Khi một loài bị tuyệt chủng, nó biến mất mãi mãi.",
+   "en": "When a species becomes extinct, it is gone forever.",
+   "ipa": "/wɪn ə ˈspiʃiz bɪˈkəmz ɪkˈstɪŋkt, ɪt ɪz gɔn fərˈɛvər/",
+   "am": "/audio/C1000/C1000_12-5-08.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Mất môi trường sống là mối đe dọa lớn nhất với nhiều loài động vật hoang dã.",
+   "en": "Losing their habitat is the biggest threat to many wild animals.",
+   "ipa": "/ˈluzɪŋ ðɛr ˈhæbəˌtæt ɪz ðə ˈbɪgəst θrɛt tɪ ˈmɛni waɪld ˈænəməlz/",
+   "am": "/audio/C1000/C1000_12-5-09.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Hầu hết khủng long đã tuyệt chủng khoảng sáu mươi sáu triệu năm trước.",
+   "en": "Most dinosaurs died out about sixty-six million years ago.",
+   "ipa": "/moʊst ˈdaɪnəˌsɔrz daɪd aʊt əˈbaʊt ˈsɪkstisɪks ˈmɪljən jɪrz əˈgoʊ/",
+   "am": "/audio/C1000/C1000_12-5-10.mp3",
+   "bang": 5
+  }
+ ]
+}

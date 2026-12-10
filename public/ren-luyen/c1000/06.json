@@ -1,0 +1,386 @@
+{
+ "id": "06",
+ "ten": "Bài 6 · Học tập & cách học",
+ "tenEn": "Learning and How to Study",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "bang": [
+  {
+   "id": "06-1",
+   "so": 1,
+   "ten": "Trí nhớ & cách ghi nhớ"
+  },
+  {
+   "id": "06-2",
+   "so": 2,
+   "ten": "Phương pháp học hiệu quả"
+  },
+  {
+   "id": "06-3",
+   "so": 3,
+   "ten": "Học ngoại ngữ"
+  },
+  {
+   "id": "06-4",
+   "so": 4,
+   "ten": "Tập trung, giấc ngủ & sức khoẻ"
+  },
+  {
+   "id": "06-5",
+   "so": 5,
+   "ten": "Tư duy & động lực học"
+  }
+ ],
+ "dong": [
+  {
+   "vi": "Hermann Ebbinghaus đã nghiên cứu con người quên thông tin mới nhanh đến mức nào.",
+   "en": "Hermann Ebbinghaus studied how quickly people forget new information.",
+   "ipa": "/ˈhərmən ˈɛbɪŋˌhaʊs ˈstədid haʊ ˈkwɪkli ˈpipəl fərˈgɛt nu ˌɪnˌfɔrˈmeɪʃən/",
+   "am": "/audio/C1000/C1000_06-1-01.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Lặp lại ngắt quãng nghĩa là ôn bài theo những khoảng cách dài dần theo thời gian.",
+   "en": "Spaced repetition means reviewing material at increasing intervals over time.",
+   "ipa": "/speɪst ˌrɛpəˈtɪʃən minz rivˈjuɪŋ məˈtɪriəl æt ˌɪnˈkrisɪŋ ˈɪntərvəlz ˈoʊvər taɪm/",
+   "am": "/audio/C1000/C1000_06-1-02.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Những sự kiện gây xúc động thường được nhớ rõ hơn những sự kiện bình thường.",
+   "en": "Emotional events are usually remembered more clearly than ordinary ones.",
+   "ipa": "/ˈiˌmoʊʃənəl ɪˈvɛnts ər ˈjuʒəwəli rɪˈmɛmbərd mɔr ˈklɪrli ðən ˈɔrdəˌnɛri wənz/",
+   "am": "/audio/C1000/C1000_06-1-03.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Trí nhớ dài hạn có thể lưu giữ một lượng thông tin khổng lồ.",
+   "en": "Long-term memory can store a huge amount of information.",
+   "ipa": "/lɔŋtərm ˈmɛməri kən stɔr ə juʤ əˈmaʊnt əv ˌɪnˌfɔrˈmeɪʃən/",
+   "am": "/audio/C1000/C1000_06-1-04.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Liên kết ý mới với điều bạn đã biết giúp nhớ chúng dễ hơn.",
+   "en": "Connecting new ideas to things you already know makes them easier to remember.",
+   "ipa": "/kəˈnɛktɪŋ nu aɪˈdiəz tɪ θɪŋz ju ɔˈrɛdi noʊ meɪks ðɛm ˈiziər tɪ rɪˈmɛmbər/",
+   "am": "/audio/C1000/C1000_06-1-05.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Hình ảnh kèm chữ thường được nhớ tốt hơn chỉ có chữ.",
+   "en": "Pictures combined with words are often remembered better than words alone.",
+   "ipa": "/ˈpɪkʧərz kəmˈbaɪnd wɪθ wərdz ər ˈɔfən rɪˈmɛmbərd ˈbɛtər ðən wərdz əˈloʊn/",
+   "am": "/audio/C1000/C1000_06-1-06.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Ký ức không phải bản ghi hoàn hảo và có thể thay đổi theo thời gian.",
+   "en": "Memories are not perfect recordings and can change over time.",
+   "ipa": "/ˈmɛməriz ər nɑt ˈpərˌfɪkt rɪˈkɔrdɪŋz ənd kən ʧeɪnʤ ˈoʊvər taɪm/",
+   "am": "/audio/C1000/C1000_06-1-07.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Nhóm thông tin thành các cụm nhỏ giúp nhớ dễ hơn.",
+   "en": "Grouping information into small chunks makes it easier to remember.",
+   "ipa": "/ˈgrupɪŋ ˌɪnˌfɔrˈmeɪʃən ˈɪntu smɔl ʧəŋks meɪks ɪt ˈiziər tɪ rɪˈmɛmbər/",
+   "am": "/audio/C1000/C1000_06-1-08.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Các mẹo ghi nhớ, như vần điệu và chữ viết tắt, giúp người ta nhớ danh sách.",
+   "en": "Memory tricks, such as rhymes and acronyms, help people remember lists.",
+   "ipa": "/ˈmɛməri trɪks, səʧ ɛz raɪmz ənd ˈækrənɪmz, hɛlp ˈpipəl rɪˈmɛmbər lɪsts/",
+   "am": "/audio/C1000/C1000_06-1-09.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Giấc ngủ giúp não lưu giữ những gì bạn đã học trong ngày.",
+   "en": "Sleep helps the brain store what you learned during the day.",
+   "ipa": "/slip hɛlps ðə breɪn stɔr wət ju ˈlərnɪd ˈdʊrɪŋ ðə deɪ/",
+   "am": "/audio/C1000/C1000_06-1-10.mp3",
+   "bang": 1
+  },
+  {
+   "vi": "Chỉ đọc lại ghi chép kém hiệu quả hơn nhiều học sinh vẫn tưởng.",
+   "en": "Simply rereading notes is less effective than many students believe.",
+   "ipa": "/ˈsɪmpli ˈriˈridɪŋ noʊts ɪz lɛs ˈifɛktɪv ðən ˈmɛni ˈstudənts bɪˈliv/",
+   "am": "/audio/C1000/C1000_06-2-01.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Chỉ tô đánh dấu văn bản giúp rất ít cho việc học lâu dài.",
+   "en": "Highlighting text alone does little to improve long-term learning.",
+   "ipa": "/ˈhaɪˌlaɪtɪŋ tɛkst əˈloʊn dɪz ˈlɪtəl tɪ ˌɪmˈpruv lɔŋtərm ˈlərnɪŋ/",
+   "am": "/audio/C1000/C1000_06-2-02.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Trộn nhiều dạng bài khác nhau trong một buổi học giúp học tốt hơn.",
+   "en": "Mixing different types of problems in one session improves learning.",
+   "ipa": "/ˈmɪksɪŋ ˈdɪfərənt taɪps əv ˈprɑbləmz ɪn wən ˈsɛʃən ˌɪmˈpruvz ˈlərnɪŋ/",
+   "am": "/audio/C1000/C1000_06-2-03.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Kỹ thuật Feynman nghĩa là giải thích một chủ đề bằng lời đơn giản.",
+   "en": "The Feynman technique means explaining a topic in simple words.",
+   "ipa": "/ðə ˈfeɪnmən tɛkˈnik minz ɪkˈspleɪnɪŋ ə ˈtɑpɪk ɪn ˈsɪmpəl wərdz/",
+   "am": "/audio/C1000/C1000_06-2-04.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Dạy người khác là một cách mạnh mẽ để hiểu sâu hơn chính bài của mình.",
+   "en": "Teaching others is a powerful way to deepen your own understanding.",
+   "ipa": "/ˈtiʧɪŋ ˈəðərz ɪz ə ˈpaʊərfəl weɪ tɪ ˈdipən jʊr oʊn ˌəndərˈstændɪŋ/",
+   "am": "/audio/C1000/C1000_06-2-05.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Đặt câu hỏi tại sao và như thế nào giúp bạn hiểu bài sâu hơn.",
+   "en": "Asking why and how questions helps you understand material more deeply.",
+   "ipa": "/ˈæskɪŋ waɪ ənd haʊ ˈkwɛsʧənz hɛlps ju ˌəndərˈstænd məˈtɪriəl mɔr ˈdipli/",
+   "am": "/audio/C1000/C1000_06-2-06.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Tóm tắt một chương bằng lời của mình cho thấy bạn thật sự hiểu những gì.",
+   "en": "Summarizing a chapter in your own words shows what you really understood.",
+   "ipa": "/ˈsəmərˌaɪzɪŋ ə ˈʧæptər ɪn jʊr oʊn wərdz ʃoʊz wət ju ˈrɪli ˌəndərˈstʊd/",
+   "am": "/audio/C1000/C1000_06-2-07.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Ví dụ giải mẫu giúp người mới học cách giải các dạng bài mới.",
+   "en": "Worked examples help beginners learn how to solve new types of problems.",
+   "ipa": "/wərkt ɪgˈzæmpəlz hɛlp bɪˈgɪnərz lərn haʊ tɪ sɑlv nu taɪps əv ˈprɑbləmz/",
+   "am": "/audio/C1000/C1000_06-2-08.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Làm đề thi thử giúp học sinh quen với áp lực thời gian.",
+   "en": "Practice exams help students get used to time pressure.",
+   "ipa": "/ˈpræktɪs ɪgˈzæmz hɛlp ˈstudənts gɪt juzd tɪ taɪm ˈprɛʃər/",
+   "am": "/audio/C1000/C1000_06-2-09.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Sai lầm rất hữu ích vì chúng chỉ ra chính xác điều bạn cần sửa.",
+   "en": "Mistakes are useful because they show exactly what you need to fix.",
+   "ipa": "/mɪˈsteɪks ər ˈjusfəl bɪˈkəz ðeɪ ʃoʊ ɪgˈzæktli wət ju nid tɪ fɪks/",
+   "am": "/audio/C1000/C1000_06-2-10.mp3",
+   "bang": 2
+  },
+  {
+   "vi": "Nghe thật nhiều nội dung dễ hiểu giúp bạn học một ngôn ngữ.",
+   "en": "Listening to lots of understandable content helps you learn a language.",
+   "ipa": "/ˈlɪsənɪŋ tɪ lɑts əv ˌəndərˈstændəbəl ˈkɑntɛnt hɛlps ju lərn ə ˈlæŋgwɪʤ/",
+   "am": "/audio/C1000/C1000_06-3-01.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Học từ theo cụm hữu ích hơn học từng từ riêng lẻ.",
+   "en": "Learning words in phrases is more useful than learning single words.",
+   "ipa": "/ˈlərnɪŋ wərdz ɪn ˈfreɪzɪz ɪz mɔr ˈjusfəl ðən ˈlərnɪŋ ˈsɪŋgəl wərdz/",
+   "am": "/audio/C1000/C1000_06-3-02.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Khoảng hai nghìn từ thông dụng nhất chiếm phần lớn lời nói hằng ngày.",
+   "en": "The most common two thousand words cover most of everyday speech.",
+   "ipa": "/ðə moʊst ˈkɑmən tu ˈθaʊzənd wərdz ˈkəvər moʊst əv ˈɛvriˈdeɪ spiʧ/",
+   "am": "/audio/C1000/C1000_06-3-03.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Nói nhại nghĩa là lặp lại lời người nói ngay sau khi nghe.",
+   "en": "Shadowing means repeating a speaker's words right after hearing them.",
+   "ipa": "/ˈʃædoʊɪŋ minz rɪˈpitɪŋ ə ˈspikərz wərdz raɪt ˈæftər ˈhirɪŋ ðɛm/",
+   "am": "/audio/C1000/C1000_06-3-04.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Luyện nói thường xuyên giúp bạn tự tin hơn với một ngôn ngữ mới.",
+   "en": "Practicing speaking regularly builds confidence in a new language.",
+   "ipa": "/ˈpræktɪsɪŋ ˈspikɪŋ ˈrɛgjələrli bɪldz ˈkɑnfədɛns ɪn ə nu ˈlæŋgwɪʤ/",
+   "am": "/audio/C1000/C1000_06-3-05.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Mắc lỗi khi nói là một phần bình thường của việc học ngôn ngữ.",
+   "en": "Making mistakes when speaking is a normal part of learning a language.",
+   "ipa": "/ˈmeɪkɪŋ mɪˈsteɪks wɪn ˈspikɪŋ ɪz ə ˈnɔrməl pɑrt əv ˈlərnɪŋ ə ˈlæŋgwɪʤ/",
+   "am": "/audio/C1000/C1000_06-3-06.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Trẻ em thường học phát âm của ngôn ngữ mới dễ hơn người lớn.",
+   "en": "Children often learn the pronunciation of a new language more easily than adults.",
+   "ipa": "/ˈʧɪldrən ˈɔfən lərn ðə prəˌnənsiˈeɪʃən əv ə nu ˈlæŋgwɪʤ mɔr ˈizəli ðən ˈædəlts/",
+   "am": "/audio/C1000/C1000_06-3-07.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Người lớn thường tiến bộ nhanh hơn trẻ em ở giai đoạn đầu.",
+   "en": "Adults often make faster progress than children in the early stages.",
+   "ipa": "/ˈædəlts ˈɔfən meɪk ˈfæstər ˈprɑˌgrɛs ðən ˈʧɪldrən ɪn ðə ˈərli ˈsteɪʤɪz/",
+   "am": "/audio/C1000/C1000_06-3-08.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Sách phân cấp độ được viết bằng từ đơn giản dành cho người học ngôn ngữ.",
+   "en": "Graded readers are books written with simple words for language learners.",
+   "ipa": "/ˈgreɪdɪd ˈridərz ər bʊks ˈrɪtən wɪθ ˈsɪmpəl wərdz fər ˈlæŋgwɪʤ ˈlərnərz/",
+   "am": "/audio/C1000/C1000_06-3-09.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Học một ngôn ngữ cũng giúp bạn hiểu văn hoá của người nói ngôn ngữ đó.",
+   "en": "Learning a language also teaches you about the culture of its speakers.",
+   "ipa": "/ˈlərnɪŋ ə ˈlæŋgwɪʤ ˈɔlsoʊ ˈtiʧɪz ju əˈbaʊt ðə ˈkəlʧər əv ɪts ˈspikərz/",
+   "am": "/audio/C1000/C1000_06-3-10.mp3",
+   "bang": 3
+  },
+  {
+   "vi": "Thanh thiếu niên cần ngủ khoảng tám đến mười tiếng mỗi đêm.",
+   "en": "Teenagers need about eight to ten hours of sleep each night.",
+   "ipa": "/ˈtiˌneɪʤərz nid əˈbaʊt eɪt tɪ tɛn aʊərz əv slip iʧ naɪt/",
+   "am": "/audio/C1000/C1000_06-4-01.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Thức trắng đêm trước kỳ thi thường làm kết quả thi kém đi.",
+   "en": "Staying up all night before an exam usually lowers test performance.",
+   "ipa": "/steɪɪŋ əp ɔl naɪt ˌbiˈfɔr ən ɪgˈzæm ˈjuʒəwəli loʊərz tɛst pərˈfɔrməns/",
+   "am": "/audio/C1000/C1000_06-4-02.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Quá căng thẳng trước kỳ thi có thể khiến ta khó suy nghĩ mạch lạc.",
+   "en": "Feeling very stressed before an exam can make it harder to think clearly.",
+   "ipa": "/ˈfilɪŋ ˈvɛri strɛst ˌbiˈfɔr ən ɪgˈzæm kən meɪk ɪt ˈhɑrdər tɪ θɪŋk ˈklɪrli/",
+   "am": "/audio/C1000/C1000_06-4-03.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Để điện thoại xa tầm tay giúp giảm sự xao nhãng khi học.",
+   "en": "Keeping your phone out of reach reduces distractions while studying.",
+   "ipa": "/ˈkipɪŋ jʊr foʊn aʊt əv riʧ rɪˈdusɪz dɪˈstrækʃənz waɪl ˈstədiɪŋ/",
+   "am": "/audio/C1000/C1000_06-4-04.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Vừa học vừa làm việc khác, như xem video, làm giảm hiệu quả học.",
+   "en": "Multitasking while studying, like watching videos, reduces learning.",
+   "ipa": "/ˈməltiˌtæskɪŋ waɪl ˈstədiɪŋ, laɪk ˈwɑʧɪŋ ˈvɪdioʊz, rɪˈdusɪz ˈlərnɪŋ/",
+   "am": "/audio/C1000/C1000_06-4-05.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Nghỉ ngắn trong những buổi học dài giúp duy trì sự chú ý.",
+   "en": "Taking short breaks during long study sessions helps maintain attention.",
+   "ipa": "/ˈteɪkɪŋ ʃɔrt breɪks ˈdʊrɪŋ lɔŋ ˈstədi ˈsɛʃənz hɛlps meɪnˈteɪn əˈtɛnʃən/",
+   "am": "/audio/C1000/C1000_06-4-06.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Uống đủ nước giúp bạn tỉnh táo và tập trung.",
+   "en": "Drinking enough water helps you stay alert and focused.",
+   "ipa": "/ˈdrɪŋkɪŋ ɪˈnəf ˈwɔtər hɛlps ju steɪ əˈlərt ənd ˈfoʊkɪst/",
+   "am": "/audio/C1000/C1000_06-4-07.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Nhạc có lời có thể khiến nhiều người đọc khó hơn.",
+   "en": "Background music with lyrics can make reading harder for many people.",
+   "ipa": "/ˈbækˌgraʊnd ˈmjuzɪk wɪθ ˈlɪrɪks kən meɪk ˈrɛdɪŋ ˈhɑrdər fər ˈmɛni ˈpipəl/",
+   "am": "/audio/C1000/C1000_06-4-08.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Học ở cùng một chỗ mỗi ngày có thể giúp hình thành thói quen.",
+   "en": "Studying in the same place every day can help build a habit.",
+   "ipa": "/ˈstədiɪŋ ɪn ðə seɪm pleɪs ˈɛvəri deɪ kən hɛlp bɪld ə ˈhæbət/",
+   "am": "/audio/C1000/C1000_06-4-09.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Bác sĩ mắt khuyên nên nhìn ra xa mỗi hai mươi phút khi làm việc với màn hình.",
+   "en": "Eye doctors advise looking far away every twenty minutes during screen work.",
+   "ipa": "/aɪ ˈdɑktərz ədˈvaɪz ˈlʊkɪŋ fɑr əˈweɪ ˈɛvəri ˈtwɛnti ˈmɪnəts ˈdʊrɪŋ skrin wərk/",
+   "am": "/audio/C1000/C1000_06-4-10.mp3",
+   "bang": 4
+  },
+  {
+   "vi": "Tư duy phát triển là niềm tin rằng năng lực có thể tiến bộ nhờ nỗ lực.",
+   "en": "A growth mindset is the belief that abilities can improve with effort.",
+   "ipa": "/ə groʊθ ˈmaɪndˌsɛt ɪz ðə bɪˈlif ðət əˈbɪləˌtiz kən ˌɪmˈpruv wɪθ ˈɛfərt/",
+   "am": "/audio/C1000/C1000_06-5-01.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Khen nỗ lực và cách làm thường giúp người học kiên trì cố gắng hơn.",
+   "en": "Praising effort and strategy often helps learners keep trying.",
+   "ipa": "/ˈpreɪzɪŋ ˈɛfərt ənd ˈstrætəʤi ˈɔfən hɛlps ˈlərnərz kip traɪɪŋ/",
+   "am": "/audio/C1000/C1000_06-5-02.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Mục tiêu rõ ràng, cụ thể tạo động lực cho người học hơn mục tiêu mơ hồ.",
+   "en": "Clear, specific goals motivate learners more than vague goals.",
+   "ipa": "/klɪr, spɪˈsɪfɪk goʊlz ˈmoʊtəˌveɪt ˈlərnərz mɔr ðən veɪg goʊlz/",
+   "am": "/audio/C1000/C1000_06-5-03.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Những thói quen nhỏ mỗi ngày cộng lại thành tiến bộ lớn sau một năm.",
+   "en": "Small daily habits add up to large progress over a year.",
+   "ipa": "/smɔl ˈdeɪli ˈhæbəts æd əp tɪ lɑrʤ ˈprɑˌgrɛs ˈoʊvər ə jɪr/",
+   "am": "/audio/C1000/C1000_06-5-04.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Sự tò mò giúp việc học và ghi nhớ thông tin mới dễ hơn.",
+   "en": "Curiosity makes it easier to learn and remember new information.",
+   "ipa": "/ˌkjʊriˈɑsəti meɪks ɪt ˈiziər tɪ lərn ənd rɪˈmɛmbər nu ˌɪnˌfɔrˈmeɪʃən/",
+   "am": "/audio/C1000/C1000_06-5-05.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Việc học hơi khó một chút thường được nhớ lâu hơn việc học dễ dàng.",
+   "en": "Learning that feels slightly difficult often lasts longer than easy learning.",
+   "ipa": "/ˈlərnɪŋ ðət filz ˈslaɪtli ˈdɪfəkəlt ˈɔfən læsts ˈlɔŋgər ðən ˈizi ˈlərnɪŋ/",
+   "am": "/audio/C1000/C1000_06-5-06.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "So sánh với chính mình trước đây thường tạo động lực hơn so sánh với người khác.",
+   "en": "Comparing yourself with your past self is often more motivating than comparing with others.",
+   "ipa": "/kəmˈpɛrɪŋ ˈjɔrsɛlf wɪθ jʊr pæst sɛlf ɪz ˈɔfən mɔr ˈmoʊtəˌveɪtɪŋ ðən kəmˈpɛrɪŋ wɪθ ˈəðərz/",
+   "am": "/audio/C1000/C1000_06-5-07.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Theo dõi tiến độ giúp bạn thấy mình tiến bộ và giữ động lực.",
+   "en": "Tracking your progress helps you see improvement and stay motivated.",
+   "ipa": "/ˈtrækɪŋ jʊr ˈprɑˌgrɛs hɛlps ju si ˌɪmˈpruvmənt ənd steɪ ˈmoʊtəˌveɪtəd/",
+   "am": "/audio/C1000/C1000_06-5-08.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Học cùng nhóm có thể giúp các thành viên giữ động lực và có trách nhiệm.",
+   "en": "Studying in a group can keep members motivated and accountable.",
+   "ipa": "/ˈstədiɪŋ ɪn ə grup kən kip ˈmɛmbərz ˈmoʊtəˌveɪtəd ənd əˈkaʊntəbəl/",
+   "am": "/audio/C1000/C1000_06-5-09.mp3",
+   "bang": 5
+  },
+  {
+   "vi": "Khổng Tử dạy rằng học mà không suy nghĩ là uổng công.",
+   "en": "Confucius taught that learning without thinking is wasted effort.",
+   "ipa": "/kənfˈjuʃəs tɔt ðət ˈlərnɪŋ wɪˈθaʊt ˈθɪŋkɪŋ ɪz ˈweɪstɪd ˈɛfərt/",
+   "am": "/audio/C1000/C1000_06-5-10.mp3",
+   "bang": 5
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "id": "18-1",
+ "ten": "Bài 18 · Bảng 1 · Khái niệm kinh tế cơ bản",
+ "tenEn": "Basic Economic Ideas",
+ "boTen": "1000 câu",
+ "kieu": "vi-en",
+ "dong": [
+  {
+   "vi": "Kinh tế học nghiên cứu cách con người sử dụng nguồn lực khan hiếm.",
+   "en": "Economics studies how people use limited resources.",
+   "ipa": "/ˌɛkəˈnɑmɪks ˈstədiz haʊ ˈpipəl juz ˈlɪmɪtɪd ˈrisɔrsɪz/",
+   "am": "/audio/C1000/C1000_18-1-01.mp3"
+  },
+  {
+   "vi": "Khi cầu tăng mà cung không đổi, giá thường tăng lên.",
+   "en": "When demand rises and supply stays the same, prices usually go up.",
+   "ipa": "/wɪn dɪˈmænd ˈraɪzɪz ənd səˈplaɪ steɪz ðə seɪm, ˈpraɪsɪz ˈjuʒəwəli goʊ əp/",
+   "am": "/audio/C1000/C1000_18-1-02.mp3"
+  },
+  {
+   "vi": "Khi cung lớn hơn cầu, giá thường giảm xuống.",
+   "en": "When supply is greater than demand, prices usually fall.",
+   "ipa": "/wɪn səˈplaɪ ɪz ˈgreɪtər ðən dɪˈmænd, ˈpraɪsɪz ˈjuʒəwəli fɔl/",
+   "am": "/audio/C1000/C1000_18-1-03.mp3"
+  },
+  {
+   "vi": "Lạm phát là khi mức giá chung tăng lên theo thời gian.",
+   "en": "Inflation is when the general level of prices rises over time.",
+   "ipa": "/ˌɪnˈfleɪʃən ɪz wɪn ðə ˈʤɛnərəl ˈlɛvəl əv ˈpraɪsɪz ˈraɪzɪz ˈoʊvər taɪm/",
+   "am": "/audio/C1000/C1000_18-1-04.mp3"
+  },
+  {
+   "vi": "Lạm phát cao làm giảm sức mua của đồng tiền.",
+   "en": "High inflation reduces the buying power of money.",
+   "ipa": "/haɪ ˌɪnˈfleɪʃən rɪˈdusɪz ðə baɪɪŋ paʊər əv ˈməni/",
+   "am": "/audio/C1000/C1000_18-1-05.mp3"
+  },
+  {
+   "vi": "Tổng sản phẩm quốc nội đo giá trị hàng hoá và dịch vụ của một nước.",
+   "en": "Gross domestic product measures the value of a country's goods and services.",
+   "ipa": "/groʊs dəˈmɛstɪk ˈprɑdəkt ˈmɛʒərz ðə ˈvælju əv ə ˈkəntriz gʊdz ənd ˈsərvɪsɪz/",
+   "am": "/audio/C1000/C1000_18-1-06.mp3"
+  },
+  {
+   "vi": "Chi phí cơ hội là giá trị của lựa chọn tốt nhất mà bạn bỏ qua.",
+   "en": "Opportunity cost is the value of the best choice you give up.",
+   "ipa": "/ˌɑpərˈtunəti kɔst ɪz ðə ˈvælju əv ðə bɛst ʧɔɪs ju gɪv əp/",
+   "am": "/audio/C1000/C1000_18-1-07.mp3"
+  },
+  {
+   "vi": "Cạnh tranh thường giúp người tiêu dùng có giá thấp hơn và chất lượng tốt hơn.",
+   "en": "Competition often gives consumers lower prices and better quality.",
+   "ipa": "/ˌkɑmpəˈtɪʃən ˈɔfən gɪvz kənˈsumərz loʊər ˈpraɪsɪz ənd ˈbɛtər ˈkwɑləti/",
+   "am": "/audio/C1000/C1000_18-1-08.mp3"
+  },
+  {
+   "vi": "Thương mại quốc tế cho phép mỗi nước tập trung vào thế mạnh của mình.",
+   "en": "International trade lets each country focus on what it does best.",
+   "ipa": "/ˌɪnərˈnæʃənɑl treɪd lɛts iʧ ˈkəntri ˈfoʊkɪs ɔn wət ɪt dɪz bɛst/",
+   "am": "/audio/C1000/C1000_18-1-09.mp3"
+  },
+  {
+   "vi": "Thất nghiệp xảy ra khi người muốn làm việc không tìm được việc.",
+   "en": "Unemployment happens when people who want to work cannot find jobs.",
+   "ipa": "/ˌənɪmˈplɔɪmənt ˈhæpənz wɪn ˈpipəl hu wɔnt tɪ wərk ˈkænɑt faɪnd ʤɑbz/",
+   "am": "/audio/C1000/C1000_18-1-10.mp3"
+  }
+ ]
+}

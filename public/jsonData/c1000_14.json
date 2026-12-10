@@ -1,0 +1,2477 @@
+[
+ {
+  "id": "c1000-14-1",
+  "ListenList": [],
+  "typeSets": [
+   "A1"
+  ],
+  "SEO": {
+   "seo": {
+    "metaTitle": "Bảng 1 · Máy tính hoạt động thế nào",
+    "metaDescription": "1000 câu: nghe tiếng Việt, nói tiếng Anh",
+    "keywords": [
+     "1000 câu tiếng Anh"
+    ]
+   }
+  },
+  "HDTB": {
+   "IF": {
+    "IFname": "Bảng 1 · Máy tính hoạt động thế nào",
+    "IFdes": "Bài 14 · Công nghệ, internet & an toàn mạng",
+    "IF-audiocode": "C1000_14-1"
+   },
+   "HD": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 1 · Máy tính hoạt động thế nào",
+     "HD-03": "Bài 14 · Công nghệ, internet & an toàn mạng",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Máy tính lưu mọi thông tin dưới dạng các số một và số không.",
+     "HD-03": "A computer stores all information as ones and zeros.",
+     "HD-04": "/ə kəmˈpjutər stɔrz ɔl ˌɪnˌfɔrˈmeɪʃən ɛz wənz ənd ˈzɪroʊz/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Bộ xử lý là bộ phận của máy tính thực hiện các lệnh.",
+     "HD-03": "The processor is the part of a computer that follows instructions.",
+     "HD-04": "/ðə ˈprɑˌsɛsər ɪz ðə pɑrt əv ə kəmˈpjutər ðət ˈfɑloʊz ˌɪnˈstrəkʃənz/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Bộ nhớ giữ dữ liệu tạm thời, còn bộ lưu trữ giữ tệp cả khi đã tắt nguồn.",
+     "HD-03": "Memory holds data temporarily, while storage keeps files after the power is off.",
+     "HD-04": "/ˈmɛməri hoʊldz ˈdætə ˌtɛmpərˈɛrəli, waɪl ˈstɔrɪʤ kips faɪlz ˈæftər ðə paʊər ɪz ɔf/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Phần mềm là tập hợp các lệnh cho phần cứng biết phải làm gì.",
+     "HD-03": "Software is a set of instructions that tells hardware what to do.",
+     "HD-04": "/ˈsɔfˌwɛr ɪz ə sɛt əv ˌɪnˈstrəkʃənz ðət tɛlz ˈhɑrdˌwɛr wət tɪ du/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Hệ điều hành quản lý phần cứng và chạy các chương trình khác.",
+     "HD-03": "An operating system manages the hardware and runs other programs.",
+     "HD-04": "/ən ˈɔpərˌeɪtɪŋ ˈsɪstəm ˈmænɪʤɪz ðə ˈhɑrdˌwɛr ənd rənz ˈəðər ˈproʊˌgræmz/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Bàn phím và chuột là thiết bị nhập liệu cho máy tính.",
+     "HD-03": "A keyboard and a mouse are input devices for a computer.",
+     "HD-04": "/ə ˈkiˌbɔrd ənd ə maʊs ər ˈɪnˌpʊt dɪˈvaɪsɪz fər ə kəmˈpjutər/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Điện thoại thông minh là một chiếc máy tính nhỏ có điện thoại, máy ảnh và cảm biến.",
+     "HD-03": "A smartphone is a small computer with a phone, camera and sensors.",
+     "HD-04": "/ə ˈsmɑrtˌfoʊn ɪz ə smɔl kəmˈpjutər wɪθ ə foʊn, ˈkæmərə ənd ˈsɛnsərz/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Cập nhật phần mềm thường xuyên giúp sửa lỗi và vá các lỗ hổng bảo mật.",
+     "HD-03": "Updating software regularly fixes errors and closes security holes.",
+     "HD-04": "/ˈəpˌdeɪtɪŋ ˈsɔfˌwɛr ˈrɛgjələrli ˈfɪksɪz ˈɛrərz ənd ˈkloʊzɪz sɪˈkjʊrəti hoʊlz/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Trí tuệ nhân tạo cho phép máy tính học các quy luật từ lượng dữ liệu lớn.",
+     "HD-03": "Artificial intelligence lets computers learn patterns from large amounts of data.",
+     "HD-04": "/ˌɑrtəˈfɪʃəl ˌɪnˈtɛləʤəns lɛts kəmˈpjutərz lərn ˈpætərnz frəm lɑrʤ əˈmaʊnts əv ˈdætə/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Những máy tính điện tử đầu tiên to bằng cả một căn phòng.",
+     "HD-03": "The first electronic computers were as big as a whole room.",
+     "HD-04": "/ðə fərst ˌɪˌlɛkˈtrɑnɪk kəmˈpjutərz wər ɛz bɪg ɛz ə hoʊl rum/"
+    }
+   ],
+   "TB": [],
+   "TV": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 1 · Máy tính hoạt động thế nào",
+     "HD-03": "Bài 14 · Công nghệ, internet & an toàn mạng",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Máy tính lưu mọi thông tin dưới dạng các số một và số không.",
+     "HD-03": "A computer stores all information as ones and zeros.",
+     "HD-04": "/ə kəmˈpjutər stɔrz ɔl ˌɪnˌfɔrˈmeɪʃən ɛz wənz ənd ˈzɪroʊz/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Bộ xử lý là bộ phận của máy tính thực hiện các lệnh.",
+     "HD-03": "The processor is the part of a computer that follows instructions.",
+     "HD-04": "/ðə ˈprɑˌsɛsər ɪz ðə pɑrt əv ə kəmˈpjutər ðət ˈfɑloʊz ˌɪnˈstrəkʃənz/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Bộ nhớ giữ dữ liệu tạm thời, còn bộ lưu trữ giữ tệp cả khi đã tắt nguồn.",
+     "HD-03": "Memory holds data temporarily, while storage keeps files after the power is off.",
+     "HD-04": "/ˈmɛməri hoʊldz ˈdætə ˌtɛmpərˈɛrəli, waɪl ˈstɔrɪʤ kips faɪlz ˈæftər ðə paʊər ɪz ɔf/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Phần mềm là tập hợp các lệnh cho phần cứng biết phải làm gì.",
+     "HD-03": "Software is a set of instructions that tells hardware what to do.",
+     "HD-04": "/ˈsɔfˌwɛr ɪz ə sɛt əv ˌɪnˈstrəkʃənz ðət tɛlz ˈhɑrdˌwɛr wət tɪ du/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Hệ điều hành quản lý phần cứng và chạy các chương trình khác.",
+     "HD-03": "An operating system manages the hardware and runs other programs.",
+     "HD-04": "/ən ˈɔpərˌeɪtɪŋ ˈsɪstəm ˈmænɪʤɪz ðə ˈhɑrdˌwɛr ənd rənz ˈəðər ˈproʊˌgræmz/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Bàn phím và chuột là thiết bị nhập liệu cho máy tính.",
+     "HD-03": "A keyboard and a mouse are input devices for a computer.",
+     "HD-04": "/ə ˈkiˌbɔrd ənd ə maʊs ər ˈɪnˌpʊt dɪˈvaɪsɪz fər ə kəmˈpjutər/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Điện thoại thông minh là một chiếc máy tính nhỏ có điện thoại, máy ảnh và cảm biến.",
+     "HD-03": "A smartphone is a small computer with a phone, camera and sensors.",
+     "HD-04": "/ə ˈsmɑrtˌfoʊn ɪz ə smɔl kəmˈpjutər wɪθ ə foʊn, ˈkæmərə ənd ˈsɛnsərz/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Cập nhật phần mềm thường xuyên giúp sửa lỗi và vá các lỗ hổng bảo mật.",
+     "HD-03": "Updating software regularly fixes errors and closes security holes.",
+     "HD-04": "/ˈəpˌdeɪtɪŋ ˈsɔfˌwɛr ˈrɛgjələrli ˈfɪksɪz ˈɛrərz ənd ˈkloʊzɪz sɪˈkjʊrəti hoʊlz/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Trí tuệ nhân tạo cho phép máy tính học các quy luật từ lượng dữ liệu lớn.",
+     "HD-03": "Artificial intelligence lets computers learn patterns from large amounts of data.",
+     "HD-04": "/ˌɑrtəˈfɪʃəl ˌɪnˈtɛləʤəns lɛts kəmˈpjutərz lərn ˈpætərnz frəm lɑrʤ əˈmaʊnts əv ˈdætə/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Những máy tính điện tử đầu tiên to bằng cả một căn phòng.",
+     "HD-03": "The first electronic computers were as big as a whole room.",
+     "HD-04": "/ðə fərst ˌɪˌlɛkˈtrɑnɪk kəmˈpjutərz wər ɛz bɪg ɛz ə hoʊl rum/"
+    }
+   ],
+   "IPA": []
+  },
+  "charactor": [
+   {
+    "type": "A1",
+    "fsp": "Máy tính lưu mọi thông tin dưới dạng các số một và số không.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Thiền Tâm Đức",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "A computer stores all information as ones and zeros."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Máy tính lưu mọi thông tin dưới dạng các số một và số không.",
+      "id": "C1000_14-1-01"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Bộ xử lý là bộ phận của máy tính thực hiện các lệnh.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Mỹ Duyên",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "The processor is the part of a computer that follows instructions."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Bộ xử lý là bộ phận của máy tính thực hiện các lệnh.",
+      "id": "C1000_14-1-02"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Bộ nhớ giữ dữ liệu tạm thời, còn bộ lưu trữ giữ tệp cả khi đã tắt nguồn.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Mai Anh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Memory holds data temporarily, while storage keeps files after the power is off."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Bộ nhớ giữ dữ liệu tạm thời, còn bộ lưu trữ giữ tệp cả khi đã tắt nguồn.",
+      "id": "C1000_14-1-03"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Phần mềm là tập hợp các lệnh cho phần cứng biết phải làm gì.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Adam",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Software is a set of instructions that tells hardware what to do."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Phần mềm là tập hợp các lệnh cho phần cứng biết phải làm gì.",
+      "id": "C1000_14-1-04"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Hệ điều hành quản lý phần cứng và chạy các chương trình khác.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Minh Đức",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "An operating system manages the hardware and runs other programs."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Hệ điều hành quản lý phần cứng và chạy các chương trình khác.",
+      "id": "C1000_14-1-05"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Bàn phím và chuột là thiết bị nhập liệu cho máy tính.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Kim Thanh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "A keyboard and a mouse are input devices for a computer."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Bàn phím và chuột là thiết bị nhập liệu cho máy tính.",
+      "id": "C1000_14-1-06"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Điện thoại thông minh là một chiếc máy tính nhỏ có điện thoại, máy ảnh và cảm biến.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Ngọc Huyền",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "A smartphone is a small computer with a phone, camera and sensors."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Điện thoại thông minh là một chiếc máy tính nhỏ có điện thoại, máy ảnh và cảm biến.",
+      "id": "C1000_14-1-07"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Cập nhật phần mềm thường xuyên giúp sửa lỗi và vá các lỗ hổng bảo mật.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Minh Triết",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Updating software regularly fixes errors and closes security holes."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Cập nhật phần mềm thường xuyên giúp sửa lỗi và vá các lỗ hổng bảo mật.",
+      "id": "C1000_14-1-08"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Trí tuệ nhân tạo cho phép máy tính học các quy luật từ lượng dữ liệu lớn.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Phạm Tuyên",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Artificial intelligence lets computers learn patterns from large amounts of data."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Trí tuệ nhân tạo cho phép máy tính học các quy luật từ lượng dữ liệu lớn.",
+      "id": "C1000_14-1-09"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Những máy tính điện tử đầu tiên to bằng cả một căn phòng.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Thùy Dung",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "The first electronic computers were as big as a whole room."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Những máy tính điện tử đầu tiên to bằng cả một căn phòng.",
+      "id": "C1000_14-1-10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c1000-14-2",
+  "ListenList": [],
+  "typeSets": [
+   "A1"
+  ],
+  "SEO": {
+   "seo": {
+    "metaTitle": "Bảng 2 · Internet và web",
+    "metaDescription": "1000 câu: nghe tiếng Việt, nói tiếng Anh",
+    "keywords": [
+     "1000 câu tiếng Anh"
+    ]
+   }
+  },
+  "HDTB": {
+   "IF": {
+    "IFname": "Bảng 2 · Internet và web",
+    "IFdes": "Bài 14 · Công nghệ, internet & an toàn mạng",
+    "IF-audiocode": "C1000_14-2"
+   },
+   "HD": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 2 · Internet và web",
+     "HD-03": "Bài 14 · Công nghệ, internet & an toàn mạng",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Internet là một mạng khổng lồ kết nối các máy tính trên khắp thế giới.",
+     "HD-03": "The internet is a huge network that connects computers around the world.",
+     "HD-04": "/ðə ˈɪntərˌnɛt ɪz ə juʤ ˈnɛtˌwərk ðət kəˈnɛkts kəmˈpjutərz əraʊnd ðə wərld/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Các trang web được lưu trên những máy tính gọi là máy chủ.",
+     "HD-03": "Websites are stored on computers called servers.",
+     "HD-04": "/ˈwɛbˌsaɪts ər stɔrd ɔn kəmˈpjutərz kɔld ˈsərvərz/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Web chỉ là một trong nhiều dịch vụ chạy trên internet.",
+     "HD-03": "The web is only one of many services that run on the internet.",
+     "HD-04": "/ðə wɛb ɪz ˈoʊnli wən əv ˈmɛni ˈsərvɪsɪz ðət rən ɔn ðə ˈɪntərˌnɛt/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Các thiết bị trên internet tìm thấy nhau nhờ những địa chỉ dạng số.",
+     "HD-03": "Devices on the internet find each other using numerical addresses.",
+     "HD-04": "/dɪˈvaɪsɪz ɔn ðə ˈɪntərˌnɛt faɪnd iʧ ˈəðər ˈjuzɪŋ nuˈmɛrɪkəl ˈæˈdrɛsɪz/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Trình duyệt web là chương trình hiển thị các trang web.",
+     "HD-03": "A web browser is a program that displays web pages.",
+     "HD-04": "/ə wɛb ˈbraʊzər ɪz ə ˈproʊˌgræm ðət dɪˈspleɪz wɛb ˈpeɪʤɪz/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Công cụ tìm kiếm tìm trang web bằng cách tra một chỉ mục khổng lồ của web.",
+     "HD-03": "A search engine finds pages by searching a huge index of the web.",
+     "HD-04": "/ə sərʧ ˈɪnʤən faɪndz ˈpeɪʤɪz baɪ ˈsərʧɪŋ ə juʤ ˈɪndɛks əv ðə wɛb/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Phần lớn dữ liệu internet đi giữa các châu lục qua cáp dưới đáy biển.",
+     "HD-03": "Most internet data travels between continents through cables under the sea.",
+     "HD-04": "/moʊst ˈɪntərˌnɛt ˈdætə ˈtrævəlz bɪtˈwin ˈkɑntənənts θru ˈkeɪbəlz ˈəndər ðə si/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Wi-Fi dùng sóng vô tuyến để kết nối thiết bị mà không cần dây cáp.",
+     "HD-03": "Wi-Fi uses radio waves to connect devices without cables.",
+     "HD-04": "/ˈwaɪfaɪ ˈjuzɪz ˈreɪdiˌoʊ weɪvz tɪ kəˈnɛkt dɪˈvaɪsɪz wɪˈθaʊt ˈkeɪbəlz/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Lưu trữ đám mây giữ tệp của bạn trên máy chủ ở xa thay vì trên thiết bị.",
+     "HD-03": "Cloud storage keeps your files on remote servers instead of your device.",
+     "HD-04": "/klaʊd ˈstɔrɪʤ kips jʊr faɪlz ɔn rɪˈmoʊt ˈsərvərz ˌɪnˈstɛd əv jʊr dɪˈvaɪs/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Thư điện tử đi qua các máy chủ thư trước khi đến người nhận.",
+     "HD-03": "Email messages travel through mail servers before reaching the receiver.",
+     "HD-04": "/iˈmeɪl ˈmɛsɪʤɪz ˈtrævəl θru meɪl ˈsərvərz ˌbiˈfɔr ˈriʧɪŋ ðə rɪˈsivər/"
+    }
+   ],
+   "TB": [],
+   "TV": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 2 · Internet và web",
+     "HD-03": "Bài 14 · Công nghệ, internet & an toàn mạng",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Internet là một mạng khổng lồ kết nối các máy tính trên khắp thế giới.",
+     "HD-03": "The internet is a huge network that connects computers around the world.",
+     "HD-04": "/ðə ˈɪntərˌnɛt ɪz ə juʤ ˈnɛtˌwərk ðət kəˈnɛkts kəmˈpjutərz əraʊnd ðə wərld/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Các trang web được lưu trên những máy tính gọi là máy chủ.",
+     "HD-03": "Websites are stored on computers called servers.",
+     "HD-04": "/ˈwɛbˌsaɪts ər stɔrd ɔn kəmˈpjutərz kɔld ˈsərvərz/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Web chỉ là một trong nhiều dịch vụ chạy trên internet.",
+     "HD-03": "The web is only one of many services that run on the internet.",
+     "HD-04": "/ðə wɛb ɪz ˈoʊnli wən əv ˈmɛni ˈsərvɪsɪz ðət rən ɔn ðə ˈɪntərˌnɛt/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Các thiết bị trên internet tìm thấy nhau nhờ những địa chỉ dạng số.",
+     "HD-03": "Devices on the internet find each other using numerical addresses.",
+     "HD-04": "/dɪˈvaɪsɪz ɔn ðə ˈɪntərˌnɛt faɪnd iʧ ˈəðər ˈjuzɪŋ nuˈmɛrɪkəl ˈæˈdrɛsɪz/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Trình duyệt web là chương trình hiển thị các trang web.",
+     "HD-03": "A web browser is a program that displays web pages.",
+     "HD-04": "/ə wɛb ˈbraʊzər ɪz ə ˈproʊˌgræm ðət dɪˈspleɪz wɛb ˈpeɪʤɪz/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Công cụ tìm kiếm tìm trang web bằng cách tra một chỉ mục khổng lồ của web.",
+     "HD-03": "A search engine finds pages by searching a huge index of the web.",
+     "HD-04": "/ə sərʧ ˈɪnʤən faɪndz ˈpeɪʤɪz baɪ ˈsərʧɪŋ ə juʤ ˈɪndɛks əv ðə wɛb/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Phần lớn dữ liệu internet đi giữa các châu lục qua cáp dưới đáy biển.",
+     "HD-03": "Most internet data travels between continents through cables under the sea.",
+     "HD-04": "/moʊst ˈɪntərˌnɛt ˈdætə ˈtrævəlz bɪtˈwin ˈkɑntənənts θru ˈkeɪbəlz ˈəndər ðə si/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Wi-Fi dùng sóng vô tuyến để kết nối thiết bị mà không cần dây cáp.",
+     "HD-03": "Wi-Fi uses radio waves to connect devices without cables.",
+     "HD-04": "/ˈwaɪfaɪ ˈjuzɪz ˈreɪdiˌoʊ weɪvz tɪ kəˈnɛkt dɪˈvaɪsɪz wɪˈθaʊt ˈkeɪbəlz/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Lưu trữ đám mây giữ tệp của bạn trên máy chủ ở xa thay vì trên thiết bị.",
+     "HD-03": "Cloud storage keeps your files on remote servers instead of your device.",
+     "HD-04": "/klaʊd ˈstɔrɪʤ kips jʊr faɪlz ɔn rɪˈmoʊt ˈsərvərz ˌɪnˈstɛd əv jʊr dɪˈvaɪs/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Thư điện tử đi qua các máy chủ thư trước khi đến người nhận.",
+     "HD-03": "Email messages travel through mail servers before reaching the receiver.",
+     "HD-04": "/iˈmeɪl ˈmɛsɪʤɪz ˈtrævəl θru meɪl ˈsərvərz ˌbiˈfɔr ˈriʧɪŋ ðə rɪˈsivər/"
+    }
+   ],
+   "IPA": []
+  },
+  "charactor": [
+   {
+    "type": "A1",
+    "fsp": "Internet là một mạng khổng lồ kết nối các máy tính trên khắp thế giới.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Ngọc Linh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "The internet is a huge network that connects computers around the world."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Internet là một mạng khổng lồ kết nối các máy tính trên khắp thế giới.",
+      "id": "C1000_14-2-01"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Các trang web được lưu trên những máy tính gọi là máy chủ.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Thái Sơn",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Websites are stored on computers called servers."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Các trang web được lưu trên những máy tính gọi là máy chủ.",
+      "id": "C1000_14-2-02"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Web chỉ là một trong nhiều dịch vụ chạy trên internet.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Xuân Vĩnh",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "The web is only one of many services that run on the internet."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Web chỉ là một trong nhiều dịch vụ chạy trên internet.",
+      "id": "C1000_14-2-03"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Các thiết bị trên internet tìm thấy nhau nhờ những địa chỉ dạng số.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Thục Đoan",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Devices on the internet find each other using numerical addresses."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Các thiết bị trên internet tìm thấy nhau nhờ những địa chỉ dạng số.",
+      "id": "C1000_14-2-04"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Trình duyệt web là chương trình hiển thị các trang web.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Đoan Trang",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "A web browser is a program that displays web pages."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Trình duyệt web là chương trình hiển thị các trang web.",
+      "id": "C1000_14-2-05"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Công cụ tìm kiếm tìm trang web bằng cách tra một chỉ mục khổng lồ của web.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Đức Trí",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "A search engine finds pages by searching a huge index of the web."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Công cụ tìm kiếm tìm trang web bằng cách tra một chỉ mục khổng lồ của web.",
+      "id": "C1000_14-2-06"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Phần lớn dữ liệu internet đi giữa các châu lục qua cáp dưới đáy biển.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Thanh Bình",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Most internet data travels between continents through cables under the sea."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Phần lớn dữ liệu internet đi giữa các châu lục qua cáp dưới đáy biển.",
+      "id": "C1000_14-2-07"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Wi-Fi dùng sóng vô tuyến để kết nối thiết bị mà không cần dây cáp.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Mỹ Duyên",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Wi-Fi uses radio waves to connect devices without cables."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Wi-Fi dùng sóng vô tuyến để kết nối thiết bị mà không cần dây cáp.",
+      "id": "C1000_14-2-08"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Lưu trữ đám mây giữ tệp của bạn trên máy chủ ở xa thay vì trên thiết bị.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Quỳnh Anh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Cloud storage keeps your files on remote servers instead of your device."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Lưu trữ đám mây giữ tệp của bạn trên máy chủ ở xa thay vì trên thiết bị.",
+      "id": "C1000_14-2-09"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Thư điện tử đi qua các máy chủ thư trước khi đến người nhận.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Adam",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Email messages travel through mail servers before reaching the receiver."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Thư điện tử đi qua các máy chủ thư trước khi đến người nhận.",
+      "id": "C1000_14-2-10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c1000-14-3",
+  "ListenList": [],
+  "typeSets": [
+   "A1"
+  ],
+  "SEO": {
+   "seo": {
+    "metaTitle": "Bảng 3 · Mật khẩu và bảo vệ tài khoản",
+    "metaDescription": "1000 câu: nghe tiếng Việt, nói tiếng Anh",
+    "keywords": [
+     "1000 câu tiếng Anh"
+    ]
+   }
+  },
+  "HDTB": {
+   "IF": {
+    "IFname": "Bảng 3 · Mật khẩu và bảo vệ tài khoản",
+    "IFdes": "Bài 14 · Công nghệ, internet & an toàn mạng",
+    "IF-audiocode": "C1000_14-3"
+   },
+   "HD": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 3 · Mật khẩu và bảo vệ tài khoản",
+     "HD-03": "Bài 14 · Công nghệ, internet & an toàn mạng",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Mật khẩu mạnh thì dài và kết hợp chữ cái, chữ số và ký hiệu.",
+     "HD-03": "A strong password is long and mixes letters, numbers and symbols.",
+     "HD-04": "/ə strɔŋ ˈpæsˌwərd ɪz lɔŋ ənd ˈmɪksɪz ˈlɛtərz, ˈnəmbərz ənd ˈsɪmbəlz/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Một cụm mật khẩu dài gồm vài từ ngẫu nhiên thì rất khó đoán.",
+     "HD-03": "A long passphrase of several random words is hard to guess.",
+     "HD-04": "/ə lɔŋ ˈpæsˌfreɪz əv ˈsɛvərəl ˈrændəm wərdz ɪz hɑrd tɪ gɛs/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Dùng cùng một mật khẩu cho nhiều tài khoản là rất rủi ro.",
+     "HD-03": "Using the same password for many accounts is very risky.",
+     "HD-04": "/ˈjuzɪŋ ðə seɪm ˈpæsˌwərd fər ˈmɛni əˈkaʊnts ɪz ˈvɛri ˈrɪski/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Trình quản lý mật khẩu ghi nhớ an toàn một mật khẩu khác nhau cho mỗi tài khoản.",
+     "HD-03": "A password manager safely remembers a different password for each account.",
+     "HD-04": "/ə ˈpæsˌwərd ˈmænɪʤər ˈseɪfli rɪˈmɛmbərz ə ˈdɪfərənt ˈpæsˌwərd fər iʧ əˈkaʊnt/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Xác minh hai bước thêm một lớp kiểm tra thứ hai, chẳng hạn mã gửi về điện thoại.",
+     "HD-03": "Two-step verification adds a second check, such as a code on your phone.",
+     "HD-04": "/tustɛp ˌvɛrəfəˈkeɪʃən ædz ə ˈsɛkənd ʧɛk, səʧ ɛz ə koʊd ɔn jʊr foʊn/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Ngân hàng thật không bao giờ hỏi mật khẩu hay mã dùng một lần của bạn qua điện thoại.",
+     "HD-03": "Real banks never ask for your password or one-time code by phone.",
+     "HD-04": "/ril bæŋks ˈnɛvər æsk fər jʊr ˈpæsˌwərd ər wəntaɪm koʊd baɪ foʊn/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Biểu tượng ổ khoá trên trình duyệt nghĩa là kết nối đã được mã hoá.",
+     "HD-03": "A padlock icon in the browser means the connection is encrypted.",
+     "HD-04": "/ə ˈpæˌdlɑk ˈaɪkɑn ɪn ðə ˈbraʊzər minz ðə kəˈnɛkʃən ɪz ɪnˈkrɪptɪd/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Biểu tượng ổ khoá không chứng minh rằng trang web đó trung thực.",
+     "HD-03": "A padlock icon does not prove that a website is honest.",
+     "HD-04": "/ə ˈpæˌdlɑk ˈaɪkɑn dɪz nɑt pruv ðət ə ˈwɛbˌsaɪt ɪz ˈɑnəst/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Mạng Wi-Fi công cộng có thể kém an toàn hơn mạng riêng ở nhà bạn.",
+     "HD-03": "Public Wi-Fi networks can be less safe than your own home network.",
+     "HD-04": "/ˈpəblɪk ˈwaɪfaɪ ˈnɛtˌwərks kən bi lɛs seɪf ðən jʊr oʊn hoʊm ˈnɛtˌwərk/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Sao lưu tệp quan trọng giúp bảo vệ chúng nếu thiết bị bị mất hoặc hỏng.",
+     "HD-03": "Backing up important files protects them if your device is lost or broken.",
+     "HD-04": "/ˈbækɪŋ əp ˌɪmˈpɔrtənt faɪlz prəˈtɛkts ðɛm ɪf jʊr dɪˈvaɪs ɪz lɔst ər ˈbroʊkən/"
+    }
+   ],
+   "TB": [],
+   "TV": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 3 · Mật khẩu và bảo vệ tài khoản",
+     "HD-03": "Bài 14 · Công nghệ, internet & an toàn mạng",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Mật khẩu mạnh thì dài và kết hợp chữ cái, chữ số và ký hiệu.",
+     "HD-03": "A strong password is long and mixes letters, numbers and symbols.",
+     "HD-04": "/ə strɔŋ ˈpæsˌwərd ɪz lɔŋ ənd ˈmɪksɪz ˈlɛtərz, ˈnəmbərz ənd ˈsɪmbəlz/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Một cụm mật khẩu dài gồm vài từ ngẫu nhiên thì rất khó đoán.",
+     "HD-03": "A long passphrase of several random words is hard to guess.",
+     "HD-04": "/ə lɔŋ ˈpæsˌfreɪz əv ˈsɛvərəl ˈrændəm wərdz ɪz hɑrd tɪ gɛs/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Dùng cùng một mật khẩu cho nhiều tài khoản là rất rủi ro.",
+     "HD-03": "Using the same password for many accounts is very risky.",
+     "HD-04": "/ˈjuzɪŋ ðə seɪm ˈpæsˌwərd fər ˈmɛni əˈkaʊnts ɪz ˈvɛri ˈrɪski/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Trình quản lý mật khẩu ghi nhớ an toàn một mật khẩu khác nhau cho mỗi tài khoản.",
+     "HD-03": "A password manager safely remembers a different password for each account.",
+     "HD-04": "/ə ˈpæsˌwərd ˈmænɪʤər ˈseɪfli rɪˈmɛmbərz ə ˈdɪfərənt ˈpæsˌwərd fər iʧ əˈkaʊnt/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Xác minh hai bước thêm một lớp kiểm tra thứ hai, chẳng hạn mã gửi về điện thoại.",
+     "HD-03": "Two-step verification adds a second check, such as a code on your phone.",
+     "HD-04": "/tustɛp ˌvɛrəfəˈkeɪʃən ædz ə ˈsɛkənd ʧɛk, səʧ ɛz ə koʊd ɔn jʊr foʊn/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Ngân hàng thật không bao giờ hỏi mật khẩu hay mã dùng một lần của bạn qua điện thoại.",
+     "HD-03": "Real banks never ask for your password or one-time code by phone.",
+     "HD-04": "/ril bæŋks ˈnɛvər æsk fər jʊr ˈpæsˌwərd ər wəntaɪm koʊd baɪ foʊn/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Biểu tượng ổ khoá trên trình duyệt nghĩa là kết nối đã được mã hoá.",
+     "HD-03": "A padlock icon in the browser means the connection is encrypted.",
+     "HD-04": "/ə ˈpæˌdlɑk ˈaɪkɑn ɪn ðə ˈbraʊzər minz ðə kəˈnɛkʃən ɪz ɪnˈkrɪptɪd/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Biểu tượng ổ khoá không chứng minh rằng trang web đó trung thực.",
+     "HD-03": "A padlock icon does not prove that a website is honest.",
+     "HD-04": "/ə ˈpæˌdlɑk ˈaɪkɑn dɪz nɑt pruv ðət ə ˈwɛbˌsaɪt ɪz ˈɑnəst/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Mạng Wi-Fi công cộng có thể kém an toàn hơn mạng riêng ở nhà bạn.",
+     "HD-03": "Public Wi-Fi networks can be less safe than your own home network.",
+     "HD-04": "/ˈpəblɪk ˈwaɪfaɪ ˈnɛtˌwərks kən bi lɛs seɪf ðən jʊr oʊn hoʊm ˈnɛtˌwərk/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Sao lưu tệp quan trọng giúp bảo vệ chúng nếu thiết bị bị mất hoặc hỏng.",
+     "HD-03": "Backing up important files protects them if your device is lost or broken.",
+     "HD-04": "/ˈbækɪŋ əp ˌɪmˈpɔrtənt faɪlz prəˈtɛkts ðɛm ɪf jʊr dɪˈvaɪs ɪz lɔst ər ˈbroʊkən/"
+    }
+   ],
+   "IPA": []
+  },
+  "charactor": [
+   {
+    "type": "A1",
+    "fsp": "Mật khẩu mạnh thì dài và kết hợp chữ cái, chữ số và ký hiệu.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Quốc Tuấn",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "A strong password is long and mixes letters, numbers and symbols."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Mật khẩu mạnh thì dài và kết hợp chữ cái, chữ số và ký hiệu.",
+      "id": "C1000_14-3-01"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Một cụm mật khẩu dài gồm vài từ ngẫu nhiên thì rất khó đoán.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Kim Thanh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "A long passphrase of several random words is hard to guess."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Một cụm mật khẩu dài gồm vài từ ngẫu nhiên thì rất khó đoán.",
+      "id": "C1000_14-3-02"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Dùng cùng một mật khẩu cho nhiều tài khoản là rất rủi ro.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Trúc Ly",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Using the same password for many accounts is very risky."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Dùng cùng một mật khẩu cho nhiều tài khoản là rất rủi ro.",
+      "id": "C1000_14-3-03"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Trình quản lý mật khẩu ghi nhớ an toàn một mật khẩu khác nhau cho mỗi tài khoản.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Minh Triết",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "A password manager safely remembers a different password for each account."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Trình quản lý mật khẩu ghi nhớ an toàn một mật khẩu khác nhau cho mỗi tài khoản.",
+      "id": "C1000_14-3-04"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Xác minh hai bước thêm một lớp kiểm tra thứ hai, chẳng hạn mã gửi về điện thoại.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Thiện Minh",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Two-step verification adds a second check, such as a code on your phone."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Xác minh hai bước thêm một lớp kiểm tra thứ hai, chẳng hạn mã gửi về điện thoại.",
+      "id": "C1000_14-3-05"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Ngân hàng thật không bao giờ hỏi mật khẩu hay mã dùng một lần của bạn qua điện thoại.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Thùy Dung",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Real banks never ask for your password or one-time code by phone."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Ngân hàng thật không bao giờ hỏi mật khẩu hay mã dùng một lần của bạn qua điện thoại.",
+      "id": "C1000_14-3-06"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Biểu tượng ổ khoá trên trình duyệt nghĩa là kết nối đã được mã hoá.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Mai Anh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "A padlock icon in the browser means the connection is encrypted."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Biểu tượng ổ khoá trên trình duyệt nghĩa là kết nối đã được mã hoá.",
+      "id": "C1000_14-3-07"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Biểu tượng ổ khoá không chứng minh rằng trang web đó trung thực.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Thái Sơn",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "A padlock icon does not prove that a website is honest."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Biểu tượng ổ khoá không chứng minh rằng trang web đó trung thực.",
+      "id": "C1000_14-3-08"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Mạng Wi-Fi công cộng có thể kém an toàn hơn mạng riêng ở nhà bạn.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Hải Đăng",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Public Wi-Fi networks can be less safe than your own home network."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Mạng Wi-Fi công cộng có thể kém an toàn hơn mạng riêng ở nhà bạn.",
+      "id": "C1000_14-3-09"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Sao lưu tệp quan trọng giúp bảo vệ chúng nếu thiết bị bị mất hoặc hỏng.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Thục Đoan",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Backing up important files protects them if your device is lost or broken."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Sao lưu tệp quan trọng giúp bảo vệ chúng nếu thiết bị bị mất hoặc hỏng.",
+      "id": "C1000_14-3-10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c1000-14-4",
+  "ListenList": [],
+  "typeSets": [
+   "A1"
+  ],
+  "SEO": {
+   "seo": {
+    "metaTitle": "Bảng 4 · Lừa đảo, mã độc và tin giả",
+    "metaDescription": "1000 câu: nghe tiếng Việt, nói tiếng Anh",
+    "keywords": [
+     "1000 câu tiếng Anh"
+    ]
+   }
+  },
+  "HDTB": {
+   "IF": {
+    "IFname": "Bảng 4 · Lừa đảo, mã độc và tin giả",
+    "IFdes": "Bài 14 · Công nghệ, internet & an toàn mạng",
+    "IF-audiocode": "C1000_14-4"
+   },
+   "HD": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 4 · Lừa đảo, mã độc và tin giả",
+     "HD-03": "Bài 14 · Công nghệ, internet & an toàn mạng",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Tin nhắn lừa đảo giả danh các công ty đáng tin cậy để đánh cắp thông tin.",
+     "HD-03": "Phishing messages pretend to come from trusted companies to steal information.",
+     "HD-04": "/ˈfɪʃɪŋ ˈmɛsɪʤɪz priˈtɛnd tɪ kəm frəm ˈtrəstɪd ˈkəmpəˌniz tɪ stil ˌɪnˌfɔrˈmeɪʃən/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Kẻ lừa đảo thường tạo cảm giác gấp gáp để nạn nhân hành động mà không suy nghĩ.",
+     "HD-03": "Scammers often create a sense of urgency so victims act without thinking.",
+     "HD-04": "/ˈskæmərz ˈɔfən kriˈeɪt ə sɛns əv ˈərʤənsi soʊ ˈvɪktɪmz ækt wɪˈθaʊt ˈθɪŋkɪŋ/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Một lời mời chào tốt đến khó tin thường là lừa đảo.",
+     "HD-03": "An offer that seems too good to be true is usually a scam.",
+     "HD-04": "/ən ˈɔfər ðət simz tu gʊd tɪ bi tru ɪz ˈjuʒəwəli ə skæm/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Bấm vào đường liên kết lạ trong tin nhắn có thể cài phần mềm độc hại lên thiết bị của bạn.",
+     "HD-03": "Clicking unknown links in messages can install harmful software on your device.",
+     "HD-04": "/ˈklɪkɪŋ ənˈnoʊn lɪŋks ɪn ˈmɛsɪʤɪz kən ˌɪnˈstɔl ˈhɑrmfəl ˈsɔfˌwɛr ɔn jʊr dɪˈvaɪs/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Mã độc là phần mềm có hại có thể đánh cắp dữ liệu hoặc làm hỏng thiết bị.",
+     "HD-03": "Malware is harmful software that can steal data or damage devices.",
+     "HD-04": "/ˈmælˌwɛr ɪz ˈhɑrmfəl ˈsɔfˌwɛr ðət kən stil ˈdætə ər ˈdæmɪʤ dɪˈvaɪsɪz/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Mã độc tống tiền khoá các tệp của bạn và đòi tiền để mở khoá.",
+     "HD-03": "Ransomware locks your files and demands money to unlock them.",
+     "HD-04": "/ˈrænsəmˌwɛr lɑks jʊr faɪlz ənd dɪˈmændz ˈməni tɪ ənˈlɑk ðɛm/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Kẻ lừa đảo đôi khi giả làm người thân đang cần tiền gấp.",
+     "HD-03": "Scammers sometimes pretend to be relatives who urgently need money.",
+     "HD-04": "/ˈskæmərz ˈsəmˌtaɪmz priˈtɛnd tɪ bi ˈrɛlətɪvz hu ˈərʤəntli nid ˈməni/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Tin giả thường dùng tiêu đề gây sốc để khiến người ta chia sẻ thật nhanh.",
+     "HD-03": "Fake news often uses shocking headlines to make people share it quickly.",
+     "HD-04": "/feɪk nuz ˈɔfən ˈjuzɪz ˈʃɑkɪŋ ˈhɛˌdlaɪnz tɪ meɪk ˈpipəl ʃɛr ɪt ˈkwɪkli/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Đối chiếu nhiều nguồn đáng tin cậy giúp bạn phát hiện thông tin sai.",
+     "HD-03": "Checking several reliable sources helps you spot false information.",
+     "HD-04": "/ˈʧɛkɪŋ ˈsɛvərəl rɪˈlaɪəbəl ˈsɔrsəz hɛlps ju spɑt fɔls ˌɪnˌfɔrˈmeɪʃən/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Ngày nay, ảnh và video có thể bị máy tính chỉnh sửa hoặc làm giả rất giống thật.",
+     "HD-03": "Today, photos and videos can be edited or faked very convincingly by computers.",
+     "HD-04": "/təˈdeɪ, ˈfoʊˌtoʊz ənd ˈvɪdioʊz kən bi ˈɛdɪtɪd ər feɪkt ˈvɛri kənˈvɪnsɪŋli baɪ kəmˈpjutərz/"
+    }
+   ],
+   "TB": [],
+   "TV": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 4 · Lừa đảo, mã độc và tin giả",
+     "HD-03": "Bài 14 · Công nghệ, internet & an toàn mạng",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Tin nhắn lừa đảo giả danh các công ty đáng tin cậy để đánh cắp thông tin.",
+     "HD-03": "Phishing messages pretend to come from trusted companies to steal information.",
+     "HD-04": "/ˈfɪʃɪŋ ˈmɛsɪʤɪz priˈtɛnd tɪ kəm frəm ˈtrəstɪd ˈkəmpəˌniz tɪ stil ˌɪnˌfɔrˈmeɪʃən/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Kẻ lừa đảo thường tạo cảm giác gấp gáp để nạn nhân hành động mà không suy nghĩ.",
+     "HD-03": "Scammers often create a sense of urgency so victims act without thinking.",
+     "HD-04": "/ˈskæmərz ˈɔfən kriˈeɪt ə sɛns əv ˈərʤənsi soʊ ˈvɪktɪmz ækt wɪˈθaʊt ˈθɪŋkɪŋ/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Một lời mời chào tốt đến khó tin thường là lừa đảo.",
+     "HD-03": "An offer that seems too good to be true is usually a scam.",
+     "HD-04": "/ən ˈɔfər ðət simz tu gʊd tɪ bi tru ɪz ˈjuʒəwəli ə skæm/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Bấm vào đường liên kết lạ trong tin nhắn có thể cài phần mềm độc hại lên thiết bị của bạn.",
+     "HD-03": "Clicking unknown links in messages can install harmful software on your device.",
+     "HD-04": "/ˈklɪkɪŋ ənˈnoʊn lɪŋks ɪn ˈmɛsɪʤɪz kən ˌɪnˈstɔl ˈhɑrmfəl ˈsɔfˌwɛr ɔn jʊr dɪˈvaɪs/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Mã độc là phần mềm có hại có thể đánh cắp dữ liệu hoặc làm hỏng thiết bị.",
+     "HD-03": "Malware is harmful software that can steal data or damage devices.",
+     "HD-04": "/ˈmælˌwɛr ɪz ˈhɑrmfəl ˈsɔfˌwɛr ðət kən stil ˈdætə ər ˈdæmɪʤ dɪˈvaɪsɪz/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Mã độc tống tiền khoá các tệp của bạn và đòi tiền để mở khoá.",
+     "HD-03": "Ransomware locks your files and demands money to unlock them.",
+     "HD-04": "/ˈrænsəmˌwɛr lɑks jʊr faɪlz ənd dɪˈmændz ˈməni tɪ ənˈlɑk ðɛm/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Kẻ lừa đảo đôi khi giả làm người thân đang cần tiền gấp.",
+     "HD-03": "Scammers sometimes pretend to be relatives who urgently need money.",
+     "HD-04": "/ˈskæmərz ˈsəmˌtaɪmz priˈtɛnd tɪ bi ˈrɛlətɪvz hu ˈərʤəntli nid ˈməni/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Tin giả thường dùng tiêu đề gây sốc để khiến người ta chia sẻ thật nhanh.",
+     "HD-03": "Fake news often uses shocking headlines to make people share it quickly.",
+     "HD-04": "/feɪk nuz ˈɔfən ˈjuzɪz ˈʃɑkɪŋ ˈhɛˌdlaɪnz tɪ meɪk ˈpipəl ʃɛr ɪt ˈkwɪkli/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Đối chiếu nhiều nguồn đáng tin cậy giúp bạn phát hiện thông tin sai.",
+     "HD-03": "Checking several reliable sources helps you spot false information.",
+     "HD-04": "/ˈʧɛkɪŋ ˈsɛvərəl rɪˈlaɪəbəl ˈsɔrsəz hɛlps ju spɑt fɔls ˌɪnˌfɔrˈmeɪʃən/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Ngày nay, ảnh và video có thể bị máy tính chỉnh sửa hoặc làm giả rất giống thật.",
+     "HD-03": "Today, photos and videos can be edited or faked very convincingly by computers.",
+     "HD-04": "/təˈdeɪ, ˈfoʊˌtoʊz ənd ˈvɪdioʊz kən bi ˈɛdɪtɪd ər feɪkt ˈvɛri kənˈvɪnsɪŋli baɪ kəmˈpjutərz/"
+    }
+   ],
+   "IPA": []
+  },
+  "charactor": [
+   {
+    "type": "A1",
+    "fsp": "Tin nhắn lừa đảo giả danh các công ty đáng tin cậy để đánh cắp thông tin.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Ngọc Huyền",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Phishing messages pretend to come from trusted companies to steal information."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Tin nhắn lừa đảo giả danh các công ty đáng tin cậy để đánh cắp thông tin.",
+      "id": "C1000_14-4-01"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Kẻ lừa đảo thường tạo cảm giác gấp gáp để nạn nhân hành động mà không suy nghĩ.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Đức Trí",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Scammers often create a sense of urgency so victims act without thinking."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Kẻ lừa đảo thường tạo cảm giác gấp gáp để nạn nhân hành động mà không suy nghĩ.",
+      "id": "C1000_14-4-02"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Một lời mời chào tốt đến khó tin thường là lừa đảo.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Thiền Tâm Đức",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "An offer that seems too good to be true is usually a scam."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Một lời mời chào tốt đến khó tin thường là lừa đảo.",
+      "id": "C1000_14-4-03"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Bấm vào đường liên kết lạ trong tin nhắn có thể cài phần mềm độc hại lên thiết bị của bạn.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Mỹ Duyên",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Clicking unknown links in messages can install harmful software on your device."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Bấm vào đường liên kết lạ trong tin nhắn có thể cài phần mềm độc hại lên thiết bị của bạn.",
+      "id": "C1000_14-4-04"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Mã độc là phần mềm có hại có thể đánh cắp dữ liệu hoặc làm hỏng thiết bị.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Ngọc Linh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Malware is harmful software that can steal data or damage devices."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Mã độc là phần mềm có hại có thể đánh cắp dữ liệu hoặc làm hỏng thiết bị.",
+      "id": "C1000_14-4-05"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Mã độc tống tiền khoá các tệp của bạn và đòi tiền để mở khoá.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Adam",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Ransomware locks your files and demands money to unlock them."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Mã độc tống tiền khoá các tệp của bạn và đòi tiền để mở khoá.",
+      "id": "C1000_14-4-06"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Kẻ lừa đảo đôi khi giả làm người thân đang cần tiền gấp.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Minh Đức",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Scammers sometimes pretend to be relatives who urgently need money."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Kẻ lừa đảo đôi khi giả làm người thân đang cần tiền gấp.",
+      "id": "C1000_14-4-07"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Tin giả thường dùng tiêu đề gây sốc để khiến người ta chia sẻ thật nhanh.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Kim Thanh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Fake news often uses shocking headlines to make people share it quickly."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Tin giả thường dùng tiêu đề gây sốc để khiến người ta chia sẻ thật nhanh.",
+      "id": "C1000_14-4-08"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Đối chiếu nhiều nguồn đáng tin cậy giúp bạn phát hiện thông tin sai.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Đoan Trang",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Checking several reliable sources helps you spot false information."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Đối chiếu nhiều nguồn đáng tin cậy giúp bạn phát hiện thông tin sai.",
+      "id": "C1000_14-4-09"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Ngày nay, ảnh và video có thể bị máy tính chỉnh sửa hoặc làm giả rất giống thật.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Minh Triết",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Today, photos and videos can be edited or faked very convincingly by computers."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Ngày nay, ảnh và video có thể bị máy tính chỉnh sửa hoặc làm giả rất giống thật.",
+      "id": "C1000_14-4-10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c1000-14-5",
+  "ListenList": [],
+  "typeSets": [
+   "A1"
+  ],
+  "SEO": {
+   "seo": {
+    "metaTitle": "Bảng 5 · Thói quen số lành mạnh và quyền riêng tư",
+    "metaDescription": "1000 câu: nghe tiếng Việt, nói tiếng Anh",
+    "keywords": [
+     "1000 câu tiếng Anh"
+    ]
+   }
+  },
+  "HDTB": {
+   "IF": {
+    "IFname": "Bảng 5 · Thói quen số lành mạnh và quyền riêng tư",
+    "IFdes": "Bài 14 · Công nghệ, internet & an toàn mạng",
+    "IF-audiocode": "C1000_14-5"
+   },
+   "HD": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 5 · Thói quen số lành mạnh và quyền riêng tư",
+     "HD-03": "Bài 14 · Công nghệ, internet & an toàn mạng",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Mọi thứ đăng lên mạng đều có thể bị sao chép và tồn tại mãi mãi.",
+     "HD-03": "Anything posted online can be copied and may stay there forever.",
+     "HD-04": "/ˈɛniˌθɪŋ ˈpoʊstɪd ˈɔnˌlaɪn kən bi ˈkɑpid ənd meɪ steɪ ðɛr fərˈɛvər/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Công khai địa chỉ nhà trên mạng có thể đe doạ sự an toàn của bạn.",
+     "HD-03": "Sharing your home address publicly online can put your safety at risk.",
+     "HD-04": "/ˈʃɛrɪŋ jʊr hoʊm ˈæˌdrɛs ˈpəblɪkli ˈɔnˌlaɪn kən pʊt jʊr ˈseɪfti æt rɪsk/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Nhiều ứng dụng miễn phí kiếm tiền bằng cách thu thập và sử dụng dữ liệu cá nhân.",
+     "HD-03": "Many free apps make money by collecting and using personal data.",
+     "HD-04": "/ˈmɛni fri æps meɪk ˈməni baɪ kəˈlɛktɪŋ ənd ˈjuzɪŋ ˈpərsɪnəl ˈdætə/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Kiểm tra quyền truy cập của ứng dụng giúp bảo vệ vị trí, danh bạ và ảnh của bạn.",
+     "HD-03": "Checking app permissions helps protect your location, contacts and photos.",
+     "HD-04": "/ˈʧɛkɪŋ æp pərˈmɪʃənz hɛlps prəˈtɛkt jʊr loʊˈkeɪʃən, ˈkɑnˌtækts ənd ˈfoʊˌtoʊz/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Dùng màn hình vào đêm khuya có thể khiến bạn khó ngủ hơn.",
+     "HD-03": "Using screens late at night can make it harder to fall asleep.",
+     "HD-04": "/ˈjuzɪŋ skrinz leɪt æt naɪt kən meɪk ɪt ˈhɑrdər tɪ fɔl əsˈlip/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Thường xuyên rời mắt khỏi màn hình giúp giảm mỏi mắt.",
+     "HD-03": "Looking away from the screen regularly helps reduce tired eyes.",
+     "HD-04": "/ˈlʊkɪŋ əˈweɪ frəm ðə skrin ˈrɛgjələrli hɛlps rɪˈdus taɪərd aɪz/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Tổ chức Y tế Thế giới khuyên trẻ dưới một tuổi không nên xem màn hình.",
+     "HD-03": "The World Health Organization advises no screen time for babies under one year old.",
+     "HD-04": "/ðə wərld hɛlθ ˌɔrgənəˈzeɪʃən ædˈvaɪzɪz noʊ skrin taɪm fər ˈbeɪbiz ˈəndər wən jɪr oʊld/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Bắt nạt trên mạng có thể gây tổn hại nghiêm trọng và nên được báo cho một người lớn đáng tin cậy.",
+     "HD-03": "Cyberbullying can cause serious harm and should be reported to a trusted adult.",
+     "HD-04": "/ˈsaɪbərˌbʊliɪŋ kən kɔz ˈsɪriəs hɑrm ənd ʃʊd bi ˌriˈpɔrtəd tɪ ə ˈtrəstɪd ˈædəlt/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Người lạ trên mạng có thể nói dối về tuổi tác và danh tính của họ.",
+     "HD-03": "Strangers online may lie about their age and identity.",
+     "HD-04": "/ˈstreɪnʤərz ˈɔnˌlaɪn meɪ laɪ əˈbaʊt ðɛr eɪʤ ənd aɪˈdɛntəˌti/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Nhiều ứng dụng mạng xã hội được thiết kế để giữ người dùng lướt lâu hơn.",
+     "HD-03": "Many social media apps are designed to keep users scrolling longer.",
+     "HD-04": "/ˈmɛni ˈsoʊʃəl ˈmidiə æps ər dɪˈzaɪnd tɪ kip ˈjuzərz ˈskroʊlɪŋ ˈlɔŋgər/"
+    }
+   ],
+   "TB": [],
+   "TV": [
+    {
+     "HD-01": "X",
+     "HD-02": "Bảng 5 · Thói quen số lành mạnh và quyền riêng tư",
+     "HD-03": "Bài 14 · Công nghệ, internet & an toàn mạng",
+     "HD-04": null
+    },
+    {
+     "HD-01": "STT",
+     "HD-02": "Câu tiếng Việt",
+     "HD-03": "Câu tiếng Anh",
+     "HD-04": "IPA"
+    },
+    {
+     "HD-01": "1",
+     "HD-02": "Mọi thứ đăng lên mạng đều có thể bị sao chép và tồn tại mãi mãi.",
+     "HD-03": "Anything posted online can be copied and may stay there forever.",
+     "HD-04": "/ˈɛniˌθɪŋ ˈpoʊstɪd ˈɔnˌlaɪn kən bi ˈkɑpid ənd meɪ steɪ ðɛr fərˈɛvər/"
+    },
+    {
+     "HD-01": "2",
+     "HD-02": "Công khai địa chỉ nhà trên mạng có thể đe doạ sự an toàn của bạn.",
+     "HD-03": "Sharing your home address publicly online can put your safety at risk.",
+     "HD-04": "/ˈʃɛrɪŋ jʊr hoʊm ˈæˌdrɛs ˈpəblɪkli ˈɔnˌlaɪn kən pʊt jʊr ˈseɪfti æt rɪsk/"
+    },
+    {
+     "HD-01": "3",
+     "HD-02": "Nhiều ứng dụng miễn phí kiếm tiền bằng cách thu thập và sử dụng dữ liệu cá nhân.",
+     "HD-03": "Many free apps make money by collecting and using personal data.",
+     "HD-04": "/ˈmɛni fri æps meɪk ˈməni baɪ kəˈlɛktɪŋ ənd ˈjuzɪŋ ˈpərsɪnəl ˈdætə/"
+    },
+    {
+     "HD-01": "4",
+     "HD-02": "Kiểm tra quyền truy cập của ứng dụng giúp bảo vệ vị trí, danh bạ và ảnh của bạn.",
+     "HD-03": "Checking app permissions helps protect your location, contacts and photos.",
+     "HD-04": "/ˈʧɛkɪŋ æp pərˈmɪʃənz hɛlps prəˈtɛkt jʊr loʊˈkeɪʃən, ˈkɑnˌtækts ənd ˈfoʊˌtoʊz/"
+    },
+    {
+     "HD-01": "5",
+     "HD-02": "Dùng màn hình vào đêm khuya có thể khiến bạn khó ngủ hơn.",
+     "HD-03": "Using screens late at night can make it harder to fall asleep.",
+     "HD-04": "/ˈjuzɪŋ skrinz leɪt æt naɪt kən meɪk ɪt ˈhɑrdər tɪ fɔl əsˈlip/"
+    },
+    {
+     "HD-01": "6",
+     "HD-02": "Thường xuyên rời mắt khỏi màn hình giúp giảm mỏi mắt.",
+     "HD-03": "Looking away from the screen regularly helps reduce tired eyes.",
+     "HD-04": "/ˈlʊkɪŋ əˈweɪ frəm ðə skrin ˈrɛgjələrli hɛlps rɪˈdus taɪərd aɪz/"
+    },
+    {
+     "HD-01": "7",
+     "HD-02": "Tổ chức Y tế Thế giới khuyên trẻ dưới một tuổi không nên xem màn hình.",
+     "HD-03": "The World Health Organization advises no screen time for babies under one year old.",
+     "HD-04": "/ðə wərld hɛlθ ˌɔrgənəˈzeɪʃən ædˈvaɪzɪz noʊ skrin taɪm fər ˈbeɪbiz ˈəndər wən jɪr oʊld/"
+    },
+    {
+     "HD-01": "8",
+     "HD-02": "Bắt nạt trên mạng có thể gây tổn hại nghiêm trọng và nên được báo cho một người lớn đáng tin cậy.",
+     "HD-03": "Cyberbullying can cause serious harm and should be reported to a trusted adult.",
+     "HD-04": "/ˈsaɪbərˌbʊliɪŋ kən kɔz ˈsɪriəs hɑrm ənd ʃʊd bi ˌriˈpɔrtəd tɪ ə ˈtrəstɪd ˈædəlt/"
+    },
+    {
+     "HD-01": "9",
+     "HD-02": "Người lạ trên mạng có thể nói dối về tuổi tác và danh tính của họ.",
+     "HD-03": "Strangers online may lie about their age and identity.",
+     "HD-04": "/ˈstreɪnʤərz ˈɔnˌlaɪn meɪ laɪ əˈbaʊt ðɛr eɪʤ ənd aɪˈdɛntəˌti/"
+    },
+    {
+     "HD-01": "10",
+     "HD-02": "Nhiều ứng dụng mạng xã hội được thiết kế để giữ người dùng lướt lâu hơn.",
+     "HD-03": "Many social media apps are designed to keep users scrolling longer.",
+     "HD-04": "/ˈmɛni ˈsoʊʃəl ˈmidiə æps ər dɪˈzaɪnd tɪ kip ˈjuzərz ˈskroʊlɪŋ ˈlɔŋgər/"
+    }
+   ],
+   "IPA": []
+  },
+  "charactor": [
+   {
+    "type": "A1",
+    "fsp": "Mọi thứ đăng lên mạng đều có thể bị sao chép và tồn tại mãi mãi.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Phạm Tuyên",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Anything posted online can be copied and may stay there forever."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Mọi thứ đăng lên mạng đều có thể bị sao chép và tồn tại mãi mãi.",
+      "id": "C1000_14-5-01"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Công khai địa chỉ nhà trên mạng có thể đe doạ sự an toàn của bạn.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Thùy Dung",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Sharing your home address publicly online can put your safety at risk."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Công khai địa chỉ nhà trên mạng có thể đe doạ sự an toàn của bạn.",
+      "id": "C1000_14-5-02"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Nhiều ứng dụng miễn phí kiếm tiền bằng cách thu thập và sử dụng dữ liệu cá nhân.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Quỳnh Anh",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Many free apps make money by collecting and using personal data."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Nhiều ứng dụng miễn phí kiếm tiền bằng cách thu thập và sử dụng dữ liệu cá nhân.",
+      "id": "C1000_14-5-03"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Kiểm tra quyền truy cập của ứng dụng giúp bảo vệ vị trí, danh bạ và ảnh của bạn.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Thái Sơn",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Checking app permissions helps protect your location, contacts and photos."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Kiểm tra quyền truy cập của ứng dụng giúp bảo vệ vị trí, danh bạ và ảnh của bạn.",
+      "id": "C1000_14-5-04"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Dùng màn hình vào đêm khuya có thể khiến bạn khó ngủ hơn.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Xuân Vĩnh",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Using screens late at night can make it harder to fall asleep."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Dùng màn hình vào đêm khuya có thể khiến bạn khó ngủ hơn.",
+      "id": "C1000_14-5-05"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Thường xuyên rời mắt khỏi màn hình giúp giảm mỏi mắt.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Thục Đoan",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Looking away from the screen regularly helps reduce tired eyes."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Thường xuyên rời mắt khỏi màn hình giúp giảm mỏi mắt.",
+      "id": "C1000_14-5-06"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Tổ chức Y tế Thế giới khuyên trẻ dưới một tuổi không nên xem màn hình.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Trúc Ly",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "The World Health Organization advises no screen time for babies under one year old."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Tổ chức Y tế Thế giới khuyên trẻ dưới một tuổi không nên xem màn hình.",
+      "id": "C1000_14-5-07"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Bắt nạt trên mạng có thể gây tổn hại nghiêm trọng và nên được báo cho một người lớn đáng tin cậy.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Đức Trí",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Cyberbullying can cause serious harm and should be reported to a trusted adult."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Bắt nạt trên mạng có thể gây tổn hại nghiêm trọng và nên được báo cho một người lớn đáng tin cậy.",
+      "id": "C1000_14-5-08"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Người lạ trên mạng có thể nói dối về tuổi tác và danh tính của họ.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Thanh Bình",
+    "gender": "male",
+    "data": [
+     {
+      "qs": [
+       "Strangers online may lie about their age and identity."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Người lạ trên mạng có thể nói dối về tuổi tác và danh tính của họ.",
+      "id": "C1000_14-5-09"
+     }
+    ]
+   },
+   {
+    "type": "A1",
+    "fsp": "Nhiều ứng dụng mạng xã hội được thiết kế để giữ người dùng lướt lâu hơn.",
+    "img": "/ren-luyen/svg/c1000-14.svg",
+    "name": "Mỹ Duyên",
+    "gender": "female",
+    "data": [
+     {
+      "qs": [
+       "Many social media apps are designed to keep users scrolling longer."
+      ],
+      "aw": [
+       "Good"
+      ],
+      "submit": [
+       "FN01"
+      ],
+      "action": [
+       "FN01"
+      ]
+     }
+    ],
+    "submit": [
+     "FN01"
+    ],
+    "fspSets": [
+     {
+      "st": "Nhiều ứng dụng mạng xã hội được thiết kế để giữ người dùng lướt lâu hơn.",
+      "id": "C1000_14-5-10"
+     }
+    ]
+   }
+  ]
+ }
+]
