@@ -1737,3 +1737,22 @@ body:has(#NOPBAITAP) .tt-goc, body:has(.rl-phong) .tt-goc { display: none !impor
 .rl-chon .kt-h1 { margin-bottom: 4px; }
 .rl-bang-xem { margin-top: 18px; }
 .rl-bang-ten { font-size: 16px; margin: 0 0 8px; }
+
+/* ---------- #1241 Khối "Luyện 1000 câu" trên trang chủ (anh 27/12) ---------- */
+.kt-luyen { margin: 28px 0 8px; padding: 22px; border-radius: 22px; background: var(--kt-pine); color: #fff; }
+.kt-luyen-dau { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 16px; }
+.kt-luyen-dau h2 { margin: 0 0 4px; font-size: 26px; font-weight: 800; color: #fff; }
+.kt-luyen-dau p { margin: 0; max-width: 46em; opacity: .92; }
+.kt-luyen-dau .kt-btn--pri { background: #ffd23f; border-color: #ffd23f; color: #10201b !important; }
+.kt-luyen-luoi { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.kt-luyen-the { display: flex; flex-direction: column; gap: 6px; padding: 14px; border-radius: 16px; background: #fff; color: var(--kt-ink) !important; text-decoration: none; }
+.kt-luyen-the b { font-size: 17px; line-height: 1.25; }
+.kt-luyen-the span { font-size: 13.5px; color: var(--kt-muted); flex: 1; }
+.kt-luyen-the small { position: relative; display: block; font-size: 12.5px; font-weight: 700; color: var(--kt-pine); }
+.kt-luyen-the small i { display: block; height: 6px; border-radius: 99px; background: var(--kt-pine); margin-bottom: 6px; min-width: 6px; }
+.kt-luyen-the small em { font-style: normal; }
+.kt-luyen-the small.is-sap { color: var(--kt-muted); }
+.kt-luyen-the.is-khoa { opacity: .62; }
+a.kt-luyen-the:hover { box-shadow: 0 0 0 3px #ffd23f; }
+@media (max-width: 900px) { .kt-luyen-luoi { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .kt-luyen { margin: 18px -4px 6px; padding: 18px 16px; } .kt-luyen-luoi { grid-template-columns: 1fr; } }

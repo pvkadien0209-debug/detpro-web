@@ -12,6 +12,7 @@ import { LEVELS, bandOf } from "./unitData"; // #244
 import KtShell, { TopicThumb } from "./KtShell";
 import { VongDetLoading } from "./VongDet";
 import HomeVideos from "./HomeVideos";
+import HomeLuyen from "./HomeLuyen"; // #1241 khối Luyện 1000 câu, trên chuỗi video
 import HomeTour from "./HomeTour";
 import {
   loadUnitsIndex, readLastUnit, readUnitProgress, unitPath, audiencePath, PARTS, unitDoneCount, seriesProgress,
@@ -151,6 +152,7 @@ export default function HomeKnowledge() {
         )}
       </section>
 
+      <HomeLuyen />
       <HomeVideos />
       <p className="kt-guide-link">
         <Link to="/huong-dan">🎬 Xem thêm 7 video hướng dẫn: vì sao và làm thế nào cho hiệu quả →</Link>

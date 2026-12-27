@@ -17,7 +17,7 @@ export const NAV = [
   { key: "continue", to: null, label: "Học tiếp", Icon: PlayCircle },
   { key: "for", to: "/for", label: "Hoàn cảnh", Icon: Users },
   { key: "videos", to: "/videos", label: "Video", Icon: Clapperboard }, // #163
-  { key: "ren", to: "/ren-luyen", label: "Rèn luyện", Icon: Mic, mayTinh: true }, // #411 chỉ thanh trái máy tính
+  { key: "ren", to: "/luyen", label: "Luyện", Icon: Mic, ngoai: true }, // #1241 trỏ trang Luyện 1000 câu (trang tĩnh /luyen), hiện cả điện thoại; /ren-luyen cũ vẫn còn
   { key: "me", to: "/me", label: "Của tôi", Icon: BarChart3 },
   { key: "post", to: "/dang-bai", label: "Đăng bài", Icon: Megaphone }, // #178: mục thanh trái (điện thoại: biểu tượng ở thanh trên)
 ];
@@ -106,6 +106,9 @@ function SearchBox() {
   );
 }
 
+// #1241 mục trỏ trang tĩnh (ngoài bộ định tuyến Next) dùng thẻ <a> thường
+const Lk = ({ ngoai, to, ...p }) => (ngoai ? <a href={to} {...p} /> : <Link to={to} {...p} />);
+
 export default function KtShell({ active, children }) {
   useBodyClass("kt-shell");
   // Next.js: localStorage chỉ có ở trình duyệt → đọc sau khi trang hiện
@@ -138,10 +141,10 @@ export default function KtShell({ active, children }) {
       </header>
       <nav className="kt-rail" aria-label="Chính">
         {NAV.filter((n) => n.key !== "continue").map(({ key, label, Icon, ...n }) => (
-          <Link key={key} to={href({ key, ...n })} className={active === key ? "is-on" : ""} aria-current={active === key ? "page" : undefined}>
+          <Lk key={key} ngoai={n.ngoai} to={href({ key, ...n })} className={active === key ? "is-on" : ""} aria-current={active === key ? "page" : undefined}>
             <Icon size={22} aria-hidden="true" />
             {label}
-          </Link>
+          </Lk>
         ))}
       </nav>
       <main className="kt-page">
@@ -150,10 +153,10 @@ export default function KtShell({ active, children }) {
       </main>
       <nav className="kt-tabbar" aria-label="Chính">
         {NAV.filter((n) => n.key !== "post" && !n.mayTinh).map(({ key, label, Icon, ...n }) => (
-          <Link key={key} to={href({ key, ...n })} className={active === key ? "is-on" : ""} aria-current={active === key ? "page" : undefined}>
+          <Lk key={key} ngoai={n.ngoai} to={href({ key, ...n })} className={active === key ? "is-on" : ""} aria-current={active === key ? "page" : undefined}>
             <Icon size={22} aria-hidden="true" />
             {label}
-          </Link>
+          </Lk>
         ))}
       </nav>
     </div>

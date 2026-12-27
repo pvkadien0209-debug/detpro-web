@@ -12,6 +12,10 @@ const nextConfig = {
   outputFileTracingExcludes: {
     "/api/**": ["./public/jsonData/**"],
   },
+  // #1241 Luyện 1000 câu: trang tĩnh public/luyen/index.html phục vụ ở /luyen
+  async rewrites() {
+    return [{ source: "/luyen", destination: "/luyen/index.html" }];
+  },
   async redirects() {
     return [
       // U3-Q2 (#061): bài học 50 câu cũ → trang chủ đề
