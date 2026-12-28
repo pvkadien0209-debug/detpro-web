@@ -133,7 +133,6 @@ svg.ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;strok
     </div>
     <div class="tuy">
       <label class="cong"><input type="checkbox" id="tron-cau"> Trộn câu</label>
-      <label class="cong"><input type="checkbox" id="tu-sang"> Tự sang câu khi đạt từ 80%</label>
     </div>
     <div id="ds-nhom" class="ds-nhom"></div>
   </div>
@@ -164,6 +163,12 @@ svg.ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;strok
 .mic{width:84px;height:84px;border-radius:50%;background:var(--pine);color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px rgba(15,110,90,.35)}
 .mic svg{width:40px;height:40px;stroke-width:2.2}
 .mic.dang{background:var(--red);animation:dap 1.2s infinite}
+.mic-hang{display:flex;align-items:center;justify-content:center;gap:18px;width:100%}
+.mic-hang .nut{min-width:76px;min-height:48px}
+.mic-hang .nut[disabled]{opacity:.35}
+.mic-nhan{font-size:13px;font-weight:700;color:var(--pine);text-align:center;margin-top:4px}
+.ghi{width:100%;min-height:52px;border:1.5px dashed var(--line);border-radius:14px;padding:10px 12px;font-size:16px;line-height:1.4;text-align:center;color:var(--ink)}
+.ghi:empty::before{content:attr(data-trong);color:var(--mute);font-size:14px}
 @keyframes dap{50%{box-shadow:0 0 0 16px rgba(194,65,12,.15)}}
 .nghe-duoc{min-height:28px;text-align:center;color:var(--mute);font-size:17px}
 .go{display:flex;gap:8px;width:100%}
@@ -199,11 +204,16 @@ svg.ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;strok
     </div>
     <p class="de" id="l-de"></p>
     <div class="mic-khu" id="l-mic-khu">
-      <div class="nghe-duoc" id="l-nghe-duoc">Bấm micro rồi nói câu tiếng Anh</div>
-      <button class="mic" id="mic" aria-label="Nói câu tiếng Anh"><svg class="ic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>
+      <div class="nghe-duoc" id="l-nghe-duoc">Bấm Đọc rồi nói câu tiếng Anh · xong bấm OK</div>
+      <div class="ghi" id="l-ghi" data-trong="Chữ máy nghe được sẽ hiện ở đây"></div>
+      <div class="mic-hang" id="l-mic-hang">
+        <button class="nut vien" id="mic-xoa" disabled>Xoá</button>
+        <div><button class="mic" id="mic" aria-label="Đọc"><svg class="ic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button><div class="mic-nhan" id="mic-nhan">Đọc</div></div>
+        <button class="nut chinh" id="mic-ok" disabled>OK</button>
+      </div>
       <div class="go an" id="l-go"><input id="o-go" placeholder="Gõ câu tiếng Anh…" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="nut chinh" id="gui-go">Gửi</button></div>
       <button class="go-lk" id="doi-go">Gõ thay vì nói</button>
-      <div class="phim" id="l-phim">Phím: Cách = nói · Enter = câu sau · R = nghe lại · H = gợi ý</div>
+      <div class="phim" id="l-phim">Phím: Cách = Đọc/dừng · Enter = OK / câu sau · Del = Xoá · R = nghe lại · H = gợi ý</div>
     </div>
     <div class="kq an" id="l-kq"></div>
   </div>
@@ -357,7 +367,7 @@ function veNha(){veHom();
   document.querySelectorAll("[data-cd]").forEach(b=>b.onclick=()=>moCd(+b.dataset.cd));
 }
 
-function moCd(i){cd=D.chuDe[i];datHash(cd.ma);chon.clear();moNhanh.clear();$("cd-ten").textContent=cd.ten;$("tron-cau").checked=!!S.tron;$("tu-sang").checked=!!S.tuSang;veCd();di("cd")}
+function moCd(i){cd=D.chuDe[i];datHash(cd.ma);chon.clear();moNhanh.clear();$("cd-ten").textContent=cd.ten;$("tron-cau").checked=!!S.tron;veCd();di("cd")}
 function veCd(){
   const l=luotCd(),da=Object.keys(l).length,tg=Object.values(l).reduce((a,b)=>a+b,0);
   $("cd-tong").innerHTML=`<span><b>${da}</b>/${cd.bai.length} bài đã luyện</span><span><b>${tg}</b> lượt</span><span><b>${(S.lichSu.filter(x=>x.cd===cd.ma).length)}</b> buổi</span>`;
@@ -377,7 +387,6 @@ $("chon-tiep").onclick=()=>{const l=luotCd();let b=cd.bai.findIndex((_,i)=>!l[i]
 $("chon-yeu").onclick=()=>{const l=luotCd();let m=1e9,b=0;cd.bai.forEach((_,i)=>{if((l[i]||0)<m){m=l[i]||0;b=i}});chon.clear();chon.add(b);veCd()};
 $("bo-chon").onclick=()=>{chon.clear();veCd()};
 $("tron-cau").onchange=e=>{S.tron=e.target.checked;luu()};
-$("tu-sang").onchange=e=>{S.tuSang=e.target.checked;luu()};
 const cauKho=()=>Object.entries(S.gan).filter(([k,p])=>k.startsWith(cd.ma+":")&&p<80).map(([k])=>+k.split(":")[1]).sort((a,b)=>a-b);
 $("cau-kho").onclick=()=>{const ds=cauKho();if(!ds.length){$("cau-kho").textContent="Chưa có câu khó";setTimeout(veCd,1500);return}batDau([],ds)};
 $("bat-dau").onclick=()=>batDau([...chon].sort((a,b)=>a-b));
@@ -403,7 +412,7 @@ function veCau(giu){
   if(c[7]){$("l-hinh").innerHTML=`<img alt="" src="${HINH_GOC}${esc(c[7])}" onerror="this.parentNode.classList.add('an')">`;$("l-hinh").classList.remove("an")}else{$("l-hinh").innerHTML="";$("l-hinh").classList.add("an")}
   $("l-de").textContent=c[0];$("l-de").classList.toggle("mo",nghe);
   $("l-nghe-hang").classList.toggle("an",!nghe);$("hien-chu").classList.toggle("an",!nghe);
-  if(!giu){$("l-kq").classList.add("an");$("l-kq").parentNode.classList.remove("co-kq");$("l-mic-khu").classList.remove("an");$("l-nghe-duoc").textContent=coMic?"Bấm micro rồi nói câu tiếng Anh":"Gõ câu tiếng Anh rồi Gửi";$("o-go").value=""}
+  if(!giu){$("l-kq").classList.add("an");$("l-kq").parentNode.classList.remove("co-kq");$("l-mic-khu").classList.remove("an");$("l-nghe-duoc").textContent=coMic?"Bấm Đọc rồi nói câu tiếng Anh · xong bấm OK":"Gõ câu tiếng Anh rồi Gửi";$("o-go").value="";xoaGhi()}
   if(nghe)docVi(c);
 }
 $("hien-chu").onclick=()=>$("l-de").classList.remove("mo");
@@ -428,19 +437,26 @@ const mau=p=>p>=80?"var(--pine)":p>=50?"#b7791f":"var(--red)";
 /* micro */
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;let coMic=!!SR,rec=null,dangNghe=false;
 if(!coMic)batGo();
-function batGo(){coMic=false;$("mic").classList.add("an");$("doi-go").classList.add("an");$("l-go").classList.remove("an")}
+function batGo(){coMic=false;$("l-mic-hang").classList.add("an");$("l-ghi").classList.add("an");$("doi-go").classList.add("an");$("l-go").classList.remove("an")}
 $("doi-go").onclick=()=>{dungMic();batGo();$("o-go").focus()};
-function dungMic(){try{rec&&rec.abort()}catch{}dangNghe=false;$("mic").classList.remove("dang")}
-$("mic").onclick=()=>{if(dangNghe){try{rec.stop()}catch{}return}
-  dungDoc();rec=new SR();rec.lang="en-US";rec.interimResults=true;rec.maxAlternatives=3;let cuoi=[],tam="";
-  rec.onresult=e=>{tam="";cuoi=[];for(const r of e.results){if(r.isFinal)cuoi.push([...r].map(x=>x.transcript));else tam+=r[0].transcript}
-    $("l-nghe-duoc").textContent=(cuoi.map(a=>a[0]).join(" ")+" "+tam).trim()||"…"};
-  rec.onerror=e=>{if(e.error==="not-allowed"||e.error==="service-not-allowed"||e.error==="audio-capture"){batGo();$("l-nghe-duoc").textContent="Micro không dùng được ở đây — gõ câu tiếng Anh"}};
-  rec.onend=()=>{dangNghe=false;$("mic").classList.remove("dang");
-    const ung=cuoi.length?cuoi[0].map((_,k)=>cuoi.map(a=>a[k]||a[0]).join(" ")):(tam?[tam]:[]);
-    if(ung.length)cham(ung.reduce((t,x)=>khop(x,cauN()[1])>khop(t,cauN()[1])?x:t));
-    else if(coMic)$("l-nghe-duoc").textContent="Chưa nghe được — bấm micro nói lại"};
-  try{rec.start();dangNghe=true;$("mic").classList.add("dang");$("l-nghe-duoc").textContent="Đang nghe…"}catch{batGo()}};
+/* Đọc = nghe và ghi chữ đã chốt (không chữ tạm) · Xoá = ghi lại từ đầu · OK = chấm */
+let ghi=[],choCham=false;
+function veGhi(){$("l-ghi").textContent=ghi.join(" ");const co=ghi.length>0;$("mic-xoa").disabled=!co&&!dangNghe;$("mic-ok").disabled=!co;
+  $("mic").classList.toggle("dang",dangNghe);$("mic-nhan").textContent=dangNghe?"Đang nghe · bấm để dừng":"Đọc"}
+function dungMic(){choCham=false;try{rec&&rec.abort()}catch{}rec=null;dangNghe=false;veGhi()}
+function xoaGhi(){dungMic();ghi=[];veGhi()}
+function batNghe(){dungDoc();huySang();const r=new SR();rec=r;r.lang="en-US";r.continuous=true;r.interimResults=false;r.maxAlternatives=3;let da=0;
+  r.onresult=e=>{if(rec!==r)return;const muc=cauN()[1];
+    for(let i=Math.max(da,e.resultIndex);i<e.results.length;i++){const kq=e.results[i];if(!kq.isFinal)continue;
+      const tot=[...kq].map(x=>x.transcript.trim()).reduce((t,x)=>khop(x,muc)>khop(t,muc)?x:t);if(tot)ghi.push(tot);da=i+1}
+    veGhi()};
+  r.onerror=e=>{if(rec!==r)return;if(e.error==="not-allowed"||e.error==="service-not-allowed"||e.error==="audio-capture"){batGo();$("l-nghe-duoc").textContent="Micro không dùng được ở đây — gõ câu tiếng Anh"}};
+  r.onend=()=>{if(rec!==r)return;rec=null;dangNghe=false;veGhi();
+    if(choCham){choCham=false;if(ghi.length)cham(ghi.join(" "))}};
+  try{r.start();dangNghe=true;veGhi()}catch{batGo()}}
+$("mic").onclick=()=>{if(dangNghe){try{rec.stop()}catch{}return}batNghe()};
+$("mic-xoa").onclick=xoaGhi;
+$("mic-ok").onclick=()=>{if(dangNghe&&rec){choCham=true;try{rec.stop()}catch{dungMic();if(ghi.length)cham(ghi.join(" "))}}else if(ghi.length)cham(ghi.join(" "))};
 $("gui-go").onclick=()=>{const t=$("o-go").value.trim();if(t)cham(t)};
 $("o-go").onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();$("gui-go").click()}};
 
@@ -456,11 +472,10 @@ function cham(noi){
     <div class="ban">Bạn nói: ${esc(noi)}</div>
     <div class="hang"><button class="nut vien" id="nghe-mau" title="Nghe câu tiếng Anh mẫu"><svg class="ic" viewBox="0 0 24 24"><path d="M11 5L6 9H2v6h4l5 4V5zM15.5 8.5a5 5 0 0 1 0 7"/></svg>Câu mẫu</button><button class="nut vien" id="nghe-cham" title="Nghe chậm">Chậm</button></div>
     <div class="hang"><button class="nut vien" id="noi-lai">Nói lại</button><button class="nut chinh" id="cau-sau">${L.n+1<L.q.length?"Câu sau":"Xem kết quả"} →</button></div>
-    <div class="ban" id="dem-sang"></div>`;
+`;
   $("l-kq").classList.remove("an");$("l-kq").parentNode.classList.add("co-kq");
-  $("noi-lai").onclick=()=>veCau();$("cau-sau").onclick=cauSau;$("cau-sau").focus();
+  $("noi-lai").onclick=()=>veCau();$("cau-sau").onclick=cauSau;
   $("nghe-mau").onclick=()=>{huySang();docAnh(c[1])};$("nghe-cham").onclick=()=>{huySang();docAnh(c[1],true)};
-  if(S.tuSang&&p>=80){$("dem-sang").textContent="Đạt — tự sang câu sau…";henSang=setTimeout(cauSau,1500)}
 }
 function cauSau(){huySang();if(L.n+1<L.q.length){L.n++;veCau()}else ketThuc()}
 $("thoat").onclick=()=>{huySang();if(L.kq.length&&!xacNhan.dang){xacNhan.dang=1;$("l-dem").textContent="Bấm ✕ lần nữa để thoát (lượt chưa xong không tính)";setTimeout(()=>{xacNhan.dang=0;veCau(true)},2500);return}di("cd");veCd()};
@@ -468,7 +483,10 @@ const xacNhan={dang:0};
 
 addEventListener("keydown",e=>{if($("v-luyen").classList.contains("an")||!$("lop").classList.contains("an")||e.target.tagName==="INPUT")return;
   const k=e.key.toLowerCase();
-  if(e.key===" "&&coMic&&!$("l-mic-khu").classList.contains("an")){e.preventDefault();$("mic").click()}
+  const dangHoi=coMic&&!$("l-mic-khu").classList.contains("an");
+  if(e.key===" "&&dangHoi){e.preventDefault();$("mic").click()}
+  else if(e.key==="Enter"&&dangHoi&&ghi.length){e.preventDefault();$("mic-ok").click()}
+  else if((e.key==="Delete"||e.key==="Backspace")&&dangHoi){e.preventDefault();xoaGhi()}
   else if(e.key==="Enter"&&!$("l-kq").classList.contains("an")){e.preventDefault();cauSau()}
   else if(k==="r"){docVi(cauN())}else if(k==="h"){moGoiY()}});
 
