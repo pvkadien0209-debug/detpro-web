@@ -157,8 +157,12 @@ svg.ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;strok
 .hinh img{width:100%;height:100%;object-fit:contain}
 .de{margin-top:auto!important;font-size:clamp(22px,5.8vw,30px);line-height:1.3;font-weight:700;text-align:center;margin:0}
 .de.mo{filter:blur(9px);user-select:none}
-.nghe-hang{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
-.nghe-hang .nut{min-height:40px;font-size:14px}
+.da{text-align:center;margin:-4px 0 0;padding:10px 12px;border-radius:14px;background:var(--soft)}
+.da b{display:block;font-size:clamp(17px,4.6vw,22px);line-height:1.35;color:var(--pine)}
+.da i{display:block;font-style:normal;font-size:13.5px;color:var(--mute);margin-top:4px}
+.nghe-hang{display:flex;justify-content:center;gap:6px;flex-wrap:nowrap;flex:none}
+.nghe-hang .nut{min-height:38px;font-size:13.5px;padding:0 11px;white-space:nowrap;gap:5px}
+.nghe-hang .nut svg{width:17px;height:17px}
 .mic-khu{display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:auto}
 .mic{width:84px;height:84px;border-radius:50%;background:var(--pine);color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px rgba(15,110,90,.35)}
 .mic svg{width:40px;height:40px;stroke-width:2.2}
@@ -201,8 +205,10 @@ svg.ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;strok
     <div class="nghe-hang" id="l-nghe-hang">
       <button class="nut vien" id="nghe-lai"><svg class="ic" viewBox="0 0 24 24"><path d="M11 5L6 9H2v6h4l5 4V5zM15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg>Nghe lại</button>
       <button class="nut vien" id="hien-chu">Hiện chữ</button>
+      <button class="nut vien" id="hien-da">Đáp án</button>
     </div>
     <p class="de" id="l-de"></p>
+    <div class="da an" id="l-da"></div>
     <div class="mic-khu" id="l-mic-khu">
       <div class="nghe-duoc" id="l-nghe-duoc">Bấm Đọc rồi nói câu tiếng Anh · xong bấm OK</div>
       <div class="ghi" id="l-ghi" data-trong="Chữ máy nghe được sẽ hiện ở đây"></div>
@@ -411,11 +417,13 @@ function veCau(giu){
   // hình gợi ý RIÊNG của từng câu (c[7], không bắt buộc) — câu không có hình thì không hiện khung hình
   if(c[7]){$("l-hinh").innerHTML=`<img alt="" src="${HINH_GOC}${esc(c[7])}" onerror="this.parentNode.classList.add('an')">`;$("l-hinh").classList.remove("an")}else{$("l-hinh").innerHTML="";$("l-hinh").classList.add("an")}
   $("l-de").textContent=c[0];$("l-de").classList.toggle("mo",nghe);
-  $("l-nghe-hang").classList.toggle("an",!nghe);$("hien-chu").classList.toggle("an",!nghe);
+  $("nghe-lai").classList.toggle("an",!nghe);$("hien-chu").classList.toggle("an",!nghe);$("hien-chu").textContent="Hiện chữ";
+  $("l-da").classList.add("an");$("l-da").innerHTML=`<b>${esc(c[1])}</b><i>${esc(c[2])}</i>`;$("hien-da").textContent="Đáp án";$("hien-da").classList.remove("an");
   if(!giu){$("l-kq").classList.add("an");$("l-kq").parentNode.classList.remove("co-kq");$("l-mic-khu").classList.remove("an");$("l-nghe-duoc").textContent=coMic?"Bấm Đọc rồi nói câu tiếng Anh · xong bấm OK":"Gõ câu tiếng Anh rồi Gửi";$("o-go").value="";xoaGhi()}
   if(nghe)docVi(c);
 }
-$("hien-chu").onclick=()=>$("l-de").classList.remove("mo");
+$("hien-chu").onclick=()=>{const mo=$("l-de").classList.toggle("mo");$("hien-chu").textContent=mo?"Hiện chữ":"Ẩn chữ"};
+$("hien-da").onclick=()=>{const an=$("l-da").classList.toggle("an");$("hien-da").textContent=an?"Đáp án":"Ẩn đáp án";if(!an)L.gy.add(L.q[L.n])};
 $("nghe-lai").onclick=()=>docVi(cauN());
 
 /* âm thanh tiếng Việt: mp3 của bộ → mp3 trong DetPro → giọng máy */
@@ -428,8 +436,55 @@ function docVi(c){dungDoc();const nguon=[`${AM_GOC}${c[3]}.mp3`];let i=0;
 function docMay(t){try{const u=new SpeechSynthesisUtterance(t);u.lang="vi-VN";u.rate=1;speechSynthesis.speak(u)}catch{}}
 
 /* so khớp */
+/* chuẩn hoá để chấm: số viết bằng chữ / bằng số, năm, %, thứ tự, viết tắt, chính tả Anh–Mỹ */
+const SO1={zero:0,oh:0,one:1,two:2,three:3,four:4,five:5,six:6,seven:7,eight:8,nine:9,ten:10,eleven:11,twelve:12,thirteen:13,fourteen:14,fifteen:15,sixteen:16,seventeen:17,eighteen:18,nineteen:19};
+const SO10={twenty:20,thirty:30,forty:40,fourty:40,fifty:50,sixty:60,seventy:70,eighty:80,ninety:90};
+const SON={hundred:100,thousand:1e3,million:1e6,billion:1e9,trillion:1e12};
+const THU={first:1,second:2,third:3,fourth:4,fifth:5,sixth:6,seventh:7,eighth:8,ninth:9,tenth:10,eleventh:11,twelfth:12,thirteenth:13,fourteenth:14,fifteenth:15,sixteenth:16,seventeenth:17,eighteenth:18,nineteenth:19,twentieth:20,thirtieth:30,fortieth:40,fiftieth:50,sixtieth:60,seventieth:70,eightieth:80,ninetieth:90,hundredth:100,thousandth:1000};
+const CHU={labour:"labor",colour:"color",colours:"colors",favourite:"favorite",centre:"center",centres:"centers",metre:"meter",metres:"meters",litre:"liter",litres:"liters",kilometre:"kilometer",kilometres:"kilometers",centimetre:"centimeter",centimetres:"centimeters",programme:"program",organisation:"organization",behaviour:"behavior",neighbour:"neighbor",neighbours:"neighbors",travelling:"traveling",okay:"ok",degrees:"degree",km:"kilometers",cm:"centimeters",kg:"kilograms",wifi:"wi fi",email:"email",cannot:"can not"};
+function tuGoc(w){
+  return String(w).toLowerCase().replace(/[’`]/g,"'")
+    .replace(/(\d),(?=\d{3}(\D|$))/g,"$1")
+    .replace(/%/g," percent").replace(/°\s*c\b/g," degree celsius").replace(/°\s*f\b/g," degree fahrenheit").replace(/°/g," degree")
+    .replace(/\be-mail/g,"email").replace(/\bwi-fi\b/g,"wi fi")
+    .replace(/\b(\d+)(st|nd|rd|th)\b/g," #$1 ")
+    .replace(/\bcan't\b/g,"can not").replace(/\bwon't\b/g,"will not").replace(/n't\b/g," not")
+    .replace(/'re\b/g," are").replace(/'m\b/g," am").replace(/'ve\b/g," have").replace(/'ll\b/g," will").replace(/'d\b/g," would")
+    .replace(/(\d)\.(\d)/g,"$1§$2").replace(/[^\p{L}\p{N}#§' ]+/gu," ").replace(/§/g,".")
+    .split(/\s+/).map(t=>t.replace(/^'+|'+$/g,"")).filter(Boolean)
+    .flatMap(t=>THU[t]!=null?["#"+THU[t]]:(CHU[t]!=null?CHU[t].split(" "):[t]));
+}
+function tach(s){
+  const raw=[];String(s||"").trim().split(/\s+/).forEach((w,i)=>tuGoc(w).forEach(t=>raw.push({t,i})));
+  const laSo=t=>t in SO1||t in SO10||t in SON||/^\d+(\.\d+)?$/.test(t);
+  const ra=[];
+  for(let j=0;j<raw.length;){
+    const t=raw[j].t,ke=raw[j+1]&&raw[j+1].t;
+    if(!(laSo(t)||(t==="a"&&ke in SON))){ra.push({t,a:raw[j].i,b:raw[j].i});j++;continue}
+    const a=raw[j].i;let b=a,nhom=[],tong=0,cur=0,co=false,loai="";
+    const dong=()=>{if(co)nhom.push(tong+cur);tong=0;cur=0;co=false;loai=""};
+    while(j<raw.length){
+      const x=raw[j].t,n1=raw[j+1]&&raw[j+1].t,n2=raw[j+2]&&raw[j+2].t;
+      if(x==="a"&&n1 in SON&&!co){cur=1;co=true;loai="don"}
+      else if(/^\d+(\.\d+)?$/.test(x)){dong();cur=parseFloat(x);co=true;loai="so"}
+      else if(x in SO1){const v=SO1[x];
+        if(co&&(loai==="don"||loai==="so"||loai==="muoi1"||(loai==="chuc"&&v>=10)))dong();
+        cur+=v;co=true;loai=loai==="chuc"&&v<10?"don":(v>=10?"muoi1":"don")}
+      else if(x in SO10){if(co&&loai!=="nhan")dong();cur+=SO10[x];co=true;loai="chuc"}
+      else if(x in SON){const m=SON[x];if(!co){cur=1;co=true}
+        if(m===100)cur=(cur||1)*100;else{tong+=(cur||1)*m;cur=0}loai="nhan"}
+      else if(x==="and"&&co&&n1==="a"&&n2==="half"){cur+=.5;j+=2;b=raw[j].i;j++;loai="nhan";continue}
+      else if(x==="and"&&co&&loai==="nhan"&&(n1 in SO1||n1 in SO10)){}
+      else break;
+      b=raw[j].i;j++}
+    dong();
+    if(nhom.length===2&&nhom.every(v=>Number.isInteger(v)&&v>=10&&v<100)&&nhom[0]>=11&&nhom[0]<=20)nhom=[nhom[0]*100+nhom[1]];
+    nhom.forEach(v=>ra.push({t:String(v),a,b}));
+  }
+  return ra;
+}
 const chuan=s=>String(s||"").toLowerCase().replace(/[’']/g,"'").replace(/[^\p{L}\p{N}' ]+/gu," ").replace(/\s+/g," ").trim();
-function khop(a,b){a=chuan(a).replace(/ /g,"");b=chuan(b).replace(/ /g,"");if(!a||!b)return 0;if(a===b)return 100;if(a.length<2||b.length<2)return 0;
+function khop(a,b){a=tach(a).map(x=>x.t).join("");b=tach(b).map(x=>x.t).join("");if(!a||!b)return 0;if(a===b)return 100;if(a.length<2||b.length<2)return 0;
   const m=new Map();for(let i=0;i<a.length-1;i++){const g=a.substr(i,2);m.set(g,(m.get(g)||0)+1)}let n=0;for(let i=0;i<b.length-1;i++){const g=b.substr(i,2),c=m.get(g)||0;if(c>0){m.set(g,c-1);n++}}
   return Math.round(2*n/(a.length+b.length-2)*100)}
 const mau=p=>p>=80?"var(--pine)":p>=50?"#b7791f":"var(--red)";
@@ -461,14 +516,14 @@ $("gui-go").onclick=()=>{const t=$("o-go").value.trim();if(t)cham(t)};
 $("o-go").onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();$("gui-go").click()}};
 
 function cham(noi){
-  const c=cauN(),p=khop(noi,c[1]),id=L.q[L.n],tu=new Set(chuan(noi).split(" "));
+  const c=cauN(),p=khop(noi,c[1]),id=L.q[L.n],coNoi=new Set(tach(noi).map(x=>x.t)),thieu=new Set();tach(c[1]).forEach(x=>{if(!coNoi.has(x.t))for(let i=x.a;i<=x.b;i++)thieu.add(i)});
   const truoc=L.kq.findIndex(x=>x.id===id);
   if(truoc<0){const h=homNay();S.ngay[h]=(S.ngay[h]||0)+1}
   S.gan[cd.ma+":"+id]=p;const rec1={id,p,noi,gy:L.gy.has(id)};if(truoc>=0)L.kq[truoc].p<p&&(L.kq[truoc]=rec1);else L.kq.push(rec1);
   S.tot[cd.ma+":"+id]=Math.max(S.tot[cd.ma+":"+id]||0,p);luu();
-  $("l-de").classList.remove("mo");$("l-mic-khu").classList.add("an");
+  $("l-de").classList.remove("mo");$("l-mic-khu").classList.add("an");$("l-da").classList.add("an");$("hien-da").classList.add("an");$("hien-chu").classList.add("an");
   $("l-kq").innerHTML=`<div class="pct" style="color:${mau(p)}">${p}%</div>
-    <div class="dung">${c[1].split(" ").map(w=>tu.has(chuan(w))?esc(w):`<u>${esc(w)}</u>`).join(" ")}</div><div class="ipa">${esc(c[2])}</div>
+    <div class="dung">${c[1].trim().split(/\s+/).map((w,i)=>thieu.has(i)?`<u>${esc(w)}</u>`:esc(w)).join(" ")}</div><div class="ipa">${esc(c[2])}</div>
     <div class="ban">Bạn nói: ${esc(noi)}</div>
     <div class="hang"><button class="nut vien" id="nghe-mau" title="Nghe câu tiếng Anh mẫu"><svg class="ic" viewBox="0 0 24 24"><path d="M11 5L6 9H2v6h4l5 4V5zM15.5 8.5a5 5 0 0 1 0 7"/></svg>Câu mẫu</button><button class="nut vien" id="nghe-cham" title="Nghe chậm">Chậm</button></div>
     <div class="hang"><button class="nut vien" id="noi-lai">Nói lại</button><button class="nut chinh" id="cau-sau">${L.n+1<L.q.length?"Câu sau":"Xem kết quả"} →</button></div>
